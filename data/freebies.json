@@ -10,13 +10,14 @@
     "end_at": "2026-12-14T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-09T05:27:47Z",
+    "fetched_at": "2026-12-09T05:43:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
       "original_price": "$8.99",
       "is_f2p_conversion": false,
-      "claim_channel": "manual"
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/6b16dd6860538.jpg"
     }
   },
   {
@@ -30,13 +31,14 @@
     "end_at": "2026-12-10T16:00:00Z",
     "source": "epic_api",
     "confidence": "medium",
-    "fetched_at": "2026-12-09T05:27:36Z",
+    "fetched_at": "2026-12-09T05:43:01Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
       "original_price": "¥ 56.00",
       "is_f2p_conversion": false,
-      "claim_channel": "manual"
+      "claim_channel": "manual",
+      "image": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png"
     }
   },
   {
@@ -50,13 +52,161 @@
     "end_at": "2026-12-14T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-09T05:27:47Z",
+    "fetched_at": "2026-12-09T05:43:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
       "original_price": "$8.99",
       "is_f2p_conversion": false,
-      "claim_channel": "manual"
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/6b16def33d391.jpg"
+    }
+  },
+  {
+    "id": "indiegala-3340",
+    "platform": "indiegala",
+    "title": "ANCIENT EVIL",
+    "url": "https://www.gamerpower.com/open/ancient-evil-pc-giveaway",
+    "free_type": "key",
+    "status": "active",
+    "start_at": "2026-10-26T11:04:23Z",
+    "end_at": null,
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-09T05:43:13Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$4.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/69024dade7c16.jpg"
+    }
+  },
+  {
+    "id": "indiegala-3324",
+    "platform": "indiegala",
+    "title": "Battle Ram",
+    "url": "https://www.gamerpower.com/open/battle-ram-pc-giveaway",
+    "free_type": "key",
+    "status": "active",
+    "start_at": "2026-09-02T09:51:31Z",
+    "end_at": null,
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-09T05:43:13Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$29.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/68efabd65f913.jpg"
+    }
+  },
+  {
+    "id": "indiegala-3328",
+    "platform": "indiegala",
+    "title": "Best Plumber",
+    "url": "https://www.gamerpower.com/open/best-plumber-pc-giveaway",
+    "free_type": "key",
+    "status": "active",
+    "start_at": "2026-09-25T13:41:01Z",
+    "end_at": null,
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-09T05:43:13Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$29.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/68f40b259de93.jpg"
+    }
+  },
+  {
+    "id": "indiegala-3331",
+    "platform": "indiegala",
+    "title": "Last Room",
+    "url": "https://www.gamerpower.com/open/last-room-pc-giveaway",
+    "free_type": "key",
+    "status": "active",
+    "start_at": "2026-10-19T11:58:10Z",
+    "end_at": null,
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-09T05:43:13Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$29.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/68f91bd81c328.jpg"
+    }
+  },
+  {
+    "id": "indiegala-3316",
+    "platform": "indiegala",
+    "title": "Leaper",
+    "url": "https://www.gamerpower.com/open/leaper-pc-giveaway",
+    "free_type": "key",
+    "status": "active",
+    "start_at": "2026-08-26T07:55:48Z",
+    "end_at": null,
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-09T05:43:13Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$4.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/68e6513c31514.jpg"
+    }
+  },
+  {
+    "id": "indiegala-3346",
+    "platform": "indiegala",
+    "title": "My Darkest Witch",
+    "url": "https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway",
+    "free_type": "key",
+    "status": "active",
+    "start_at": "2026-10-30T13:33:46Z",
+    "end_at": null,
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-09T05:43:13Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$4.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/69061997da81d.jpg"
+    }
+  },
+  {
+    "id": "indiegala-3334",
+    "platform": "indiegala",
+    "title": "Mysterious House",
+    "url": "https://www.gamerpower.com/open/mysterious-house-pc-giveaway",
+    "free_type": "key",
+    "status": "active",
+    "start_at": "2026-11-27T08:53:52Z",
+    "end_at": null,
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-09T05:43:13Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$0.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/68fcca241e9d0.jpg"
     }
   },
   {
@@ -70,13 +220,14 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-09T05:27:47Z",
+    "fetched_at": "2026-12-09T05:43:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
       "original_price": "$2.00",
       "is_f2p_conversion": false,
-      "claim_channel": "manual"
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/63c6f67bb9c8b.jpg"
     }
   },
   {
@@ -90,73 +241,14 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-09T05:27:47Z",
+    "fetched_at": "2026-12-09T05:43:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
       "original_price": "$6.99",
       "is_f2p_conversion": false,
-      "claim_channel": "manual"
-    }
-  },
-  {
-    "id": "other-3340",
-    "platform": "other",
-    "title": "ANCIENT EVIL",
-    "url": "https://www.gamerpower.com/open/ancient-evil-pc-giveaway",
-    "free_type": "key",
-    "status": "active",
-    "start_at": "2026-10-26T11:04:23Z",
-    "end_at": null,
-    "source": "gamerpower",
-    "confidence": "low",
-    "fetched_at": "2026-12-09T05:27:47Z",
-    "extra": {
-      "app_id": null,
-      "sub_id": null,
-      "original_price": "$4.99",
-      "is_f2p_conversion": false,
-      "claim_channel": "manual"
-    }
-  },
-  {
-    "id": "other-3324",
-    "platform": "other",
-    "title": "Battle Ram",
-    "url": "https://www.gamerpower.com/open/battle-ram-pc-giveaway",
-    "free_type": "key",
-    "status": "active",
-    "start_at": "2026-09-02T09:51:31Z",
-    "end_at": null,
-    "source": "gamerpower",
-    "confidence": "low",
-    "fetched_at": "2026-12-09T05:27:47Z",
-    "extra": {
-      "app_id": null,
-      "sub_id": null,
-      "original_price": "$29.99",
-      "is_f2p_conversion": false,
-      "claim_channel": "manual"
-    }
-  },
-  {
-    "id": "other-3328",
-    "platform": "other",
-    "title": "Best Plumber",
-    "url": "https://www.gamerpower.com/open/best-plumber-pc-giveaway",
-    "free_type": "key",
-    "status": "active",
-    "start_at": "2026-09-25T13:41:01Z",
-    "end_at": null,
-    "source": "gamerpower",
-    "confidence": "low",
-    "fetched_at": "2026-12-09T05:27:47Z",
-    "extra": {
-      "app_id": null,
-      "sub_id": null,
-      "original_price": "$29.99",
-      "is_f2p_conversion": false,
-      "claim_channel": "manual"
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg"
     }
   },
   {
@@ -170,13 +262,14 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-09T05:27:47Z",
+    "fetched_at": "2026-12-09T05:43:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
       "original_price": "$24.99",
       "is_f2p_conversion": false,
-      "claim_channel": "manual"
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/69567c4ee0fa3.jpg"
     }
   },
   {
@@ -190,93 +283,14 @@
     "end_at": "2026-12-10T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-09T05:27:47Z",
+    "fetched_at": "2026-12-09T05:43:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
       "original_price": "$2.99",
       "is_f2p_conversion": false,
-      "claim_channel": "manual"
-    }
-  },
-  {
-    "id": "other-3331",
-    "platform": "other",
-    "title": "Last Room",
-    "url": "https://www.gamerpower.com/open/last-room-pc-giveaway",
-    "free_type": "key",
-    "status": "active",
-    "start_at": "2026-10-19T11:58:10Z",
-    "end_at": null,
-    "source": "gamerpower",
-    "confidence": "low",
-    "fetched_at": "2026-12-09T05:27:47Z",
-    "extra": {
-      "app_id": null,
-      "sub_id": null,
-      "original_price": "$29.99",
-      "is_f2p_conversion": false,
-      "claim_channel": "manual"
-    }
-  },
-  {
-    "id": "other-3316",
-    "platform": "other",
-    "title": "Leaper",
-    "url": "https://www.gamerpower.com/open/leaper-pc-giveaway",
-    "free_type": "key",
-    "status": "active",
-    "start_at": "2026-08-26T07:55:48Z",
-    "end_at": null,
-    "source": "gamerpower",
-    "confidence": "low",
-    "fetched_at": "2026-12-09T05:27:47Z",
-    "extra": {
-      "app_id": null,
-      "sub_id": null,
-      "original_price": "$4.99",
-      "is_f2p_conversion": false,
-      "claim_channel": "manual"
-    }
-  },
-  {
-    "id": "other-3346",
-    "platform": "other",
-    "title": "My Darkest Witch",
-    "url": "https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway",
-    "free_type": "key",
-    "status": "active",
-    "start_at": "2026-10-30T13:33:46Z",
-    "end_at": null,
-    "source": "gamerpower",
-    "confidence": "low",
-    "fetched_at": "2026-12-09T05:27:47Z",
-    "extra": {
-      "app_id": null,
-      "sub_id": null,
-      "original_price": "$4.99",
-      "is_f2p_conversion": false,
-      "claim_channel": "manual"
-    }
-  },
-  {
-    "id": "other-3334",
-    "platform": "other",
-    "title": "Mysterious House",
-    "url": "https://www.gamerpower.com/open/mysterious-house-pc-giveaway",
-    "free_type": "key",
-    "status": "active",
-    "start_at": "2026-11-27T08:53:52Z",
-    "end_at": null,
-    "source": "gamerpower",
-    "confidence": "low",
-    "fetched_at": "2026-12-09T05:27:47Z",
-    "extra": {
-      "app_id": null,
-      "sub_id": null,
-      "original_price": "$0.99",
-      "is_f2p_conversion": false,
-      "claim_channel": "manual"
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/6b119473de1d9.jpg"
     }
   },
   {
@@ -290,13 +304,14 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-09T05:27:47Z",
+    "fetched_at": "2026-12-09T05:43:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
       "original_price": "$1.99",
       "is_f2p_conversion": false,
-      "claim_channel": "manual"
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/689aece93310e.jpg"
     }
   },
   {
@@ -310,13 +325,14 @@
     "end_at": null,
     "source": "keylol",
     "confidence": "low",
-    "fetched_at": "2026-12-09T05:27:43Z",
+    "fetched_at": "2026-12-09T05:43:09Z",
     "extra": {
       "app_id": "2987320",
       "sub_id": null,
       "original_price": null,
       "is_f2p_conversion": true,
-      "claim_channel": "page"
+      "claim_channel": "page",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2987320/header.jpg?t=1794407687"
     }
   },
   {
@@ -330,13 +346,14 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-09T05:27:47Z",
+    "fetched_at": "2026-12-09T05:43:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
       "original_price": "$9.99",
       "is_f2p_conversion": false,
-      "claim_channel": "manual"
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/6a59119a8eb8d.jpg"
     }
   },
   {
@@ -350,13 +367,14 @@
     "end_at": null,
     "source": "keylol",
     "confidence": "low",
-    "fetched_at": "2026-12-09T05:27:39Z",
+    "fetched_at": "2026-12-09T05:43:04Z",
     "extra": {
       "app_id": "1282110",
       "sub_id": null,
       "original_price": null,
       "is_f2p_conversion": true,
-      "claim_channel": "page"
+      "claim_channel": "page",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282110/header.jpg?t=1796672158"
     }
   },
   {
@@ -370,13 +388,14 @@
     "end_at": null,
     "source": "keylol",
     "confidence": "low",
-    "fetched_at": "2026-12-09T05:27:38Z",
+    "fetched_at": "2026-12-09T05:43:03Z",
     "extra": {
       "app_id": "1221830",
       "sub_id": null,
       "original_price": null,
       "is_f2p_conversion": true,
-      "claim_channel": "page"
+      "claim_channel": "page",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1221830/header.jpg?t=1796672194"
     }
   }
 ]

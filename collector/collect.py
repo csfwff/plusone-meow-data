@@ -209,6 +209,7 @@ def make_item(
     sub_id: Optional[str] = None,
     original_price: Optional[str] = None,
     is_f2p_conversion: bool = False,
+    image: Optional[str] = None,
 ) -> Dict[str, Any]:
     return {
         "id": f"{platform}-{uid}",
@@ -228,6 +229,7 @@ def make_item(
             "original_price": original_price,
             "is_f2p_conversion": is_f2p_conversion,
             "claim_channel": claim_channel,
+            "image": image,
         },
     }
 
@@ -332,6 +334,7 @@ class SteamSource:
             app_id=app_id,
             sub_id=sub_id,
             original_price=_fmt_price(price.get("initial"), price.get("currency")),
+            image=data.get("header_image") or (data.get("capsule_image") or None),
         )
 
 
@@ -405,7 +408,28 @@ class EpicSource:
             start_at=start_at,
             end_at=end_at,
             original_price=_fmt_price(total.get("originalPrice"), total.get("currencyCode")),
+            image=self._image(element),
         )
+
+    @staticmethod
+    def _image(element: Dict[str, Any]) -> Optional[str]:
+        """Epic 的商品图在 keyImages 里，优先宽的横图，竖图/缩略图兜底。"""
+        images = element.get("keyImages") or []
+        preferred = (
+            "OfferImageWide",
+            "DieselStoreFrontWide",
+            "Thumbnail",
+            "DieselStoreFrontTall",
+            "OfferImageTall",
+        )
+        for wanted in preferred:
+            for image in images:
+                if image.get("type") == wanted and image.get("url"):
+                    return image["url"]
+        for image in images:
+            if image.get("url"):
+                return image["url"]
+        return None
 
     @staticmethod
     def _active_promo(promotions: Any, now: datetime) -> Optional[Dict[str, Any]]:
@@ -534,6 +558,7 @@ class KeylolSource:
             sub_id=sub_id,
             original_price=_fmt_price(price.get("initial"), price.get("currency")),
             is_f2p_conversion=is_free and discount != 100,
+            image=data.get("header_image"),
         )
 
 def _tag(block: str, tag: str) -> Optional[str]:
@@ -611,6 +636,9 @@ class GamerPowerSource:
             platform = "gog"
         elif "itch.io" in lowered:
             platform = "itch"
+        # IndieGala 的 platforms 字段只写 "PC, DRM-Free"，门店名只在标题里
+        elif "indiegala" in text:
+            platform = "indiegala"
         else:
             platform = "other"
 
@@ -627,7 +655,6 @@ class GamerPowerSource:
             free_type = "keep"
         else:
             free_type = "unknown"
-
         uid = str(entry.get("id") or "")
         if not uid:
             return None
@@ -644,6 +671,7 @@ class GamerPowerSource:
             start_at=_parse_dt(entry.get("published_date")),
             end_at=_parse_dt(entry.get("end_date")),
             original_price=(entry.get("worth") or "").strip() or None,
+            image=entry.get("image") or entry.get("thumbnail"),
         )
 
 
