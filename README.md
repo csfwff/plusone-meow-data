@@ -40,13 +40,34 @@ collector/requirements.txt  只有 requests
     "sub_id": "1268275",
     "original_price": null,
     "is_f2p_conversion": true,
-    "claim_channel": "api"
+    "claim_channel": "api",
+    "image": "https://cdn.akamai.steamstatic.com/steam/apps/2073620/header.jpg"
   }
 }
 ```
 
+`platform` 现在是：`steam` / `epic` / `gog` / `itch` / `indiegala` / `other`。
+`extra.image` 是封面图 URL，取不到就是缺失字段（App 会留空，不显示占位）。
+
 `free_type` 五值：`keep` / `limited` / `key` / `dlc` / `unknown`。
 `confidence` 三值：`high` / `medium` / `low`，**只有 `keep + high` 才会在 App 里出现自动入库按钮**。
+
+## 采集源
+
+| 源 | 覆盖 | 判据 |
+|---|---|---|
+| `steam_api` | Steam `-100%` 限免 + DLC | `discount_percent == 100 且 final == 0` |
+| `epic_api` | Epic 每周免费 | `discountPrice == 0` 且在促销时间窗内 |
+| `keylol` | 社区线索 → 回查 Steam | 必须 `appdetails` 命中才升级 confidence |
+| `gamerpower` | GOG / itch.io / IndieGala / 手机端等聚合 | 只做信息补全，`confidence` 恒为 `low` |
+
+两个已知的坑（别再踩）：
+
+1. **不能拿 Epic 每周免费接口当过滤器**。Epic 还有「发行商限免」（例如 Zi / Julai），
+   那些赠品不进 `freeGamesPromotions`，用一手源过滤会把真数据全删掉。
+2. **IndieGala 的门店名只在标题里**，`platforms` 字段只写 `PC, DRM-Free`，
+   所以平台识别要同时看标题和描述。
+
 
 ## 本地跑
 
