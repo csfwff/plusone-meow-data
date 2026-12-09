@@ -1,5 +1,25 @@
 [
   {
+    "id": "epic-3873",
+    "platform": "epic",
+    "title": "Julai",
+    "url": "https://www.gamerpower.com/open/julai-epic-games-giveaway",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2026-12-07T11:23:04Z",
+    "end_at": "2026-12-14T23:59:00Z",
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-09T05:27:47Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$8.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual"
+    }
+  },
+  {
     "id": "epic-strange-antiquities-e37660",
     "platform": "epic",
     "title": "Strange Antiquities",
@@ -10,11 +30,271 @@
     "end_at": "2026-12-10T16:00:00Z",
     "source": "epic_api",
     "confidence": "medium",
-    "fetched_at": "2026-12-09T03:06:36Z",
+    "fetched_at": "2026-12-09T05:27:36Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
       "original_price": "¥ 56.00",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual"
+    }
+  },
+  {
+    "id": "epic-3874",
+    "platform": "epic",
+    "title": "Zi",
+    "url": "https://www.gamerpower.com/open/zi-epic-games-giveaway",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2026-12-07T11:29:39Z",
+    "end_at": "2026-12-14T23:59:00Z",
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-09T05:27:47Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$8.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual"
+    }
+  },
+  {
+    "id": "itch-2204",
+    "platform": "itch",
+    "title": "Dual Chroma: Academy Carols",
+    "url": "https://www.gamerpower.com/open/dual-chroma-academy-carols-itch-io-giveaway",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2023-01-17T20:26:51Z",
+    "end_at": null,
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-09T05:27:47Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$2.00",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual"
+    }
+  },
+  {
+    "id": "itch-3861",
+    "platform": "itch",
+    "title": "Rulebound",
+    "url": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2026-11-27T18:10:28Z",
+    "end_at": "2026-12-31T23:59:00Z",
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-09T05:27:47Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$6.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual"
+    }
+  },
+  {
+    "id": "other-3340",
+    "platform": "other",
+    "title": "ANCIENT EVIL",
+    "url": "https://www.gamerpower.com/open/ancient-evil-pc-giveaway",
+    "free_type": "key",
+    "status": "active",
+    "start_at": "2026-10-26T11:04:23Z",
+    "end_at": null,
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-09T05:27:47Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$4.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual"
+    }
+  },
+  {
+    "id": "other-3324",
+    "platform": "other",
+    "title": "Battle Ram",
+    "url": "https://www.gamerpower.com/open/battle-ram-pc-giveaway",
+    "free_type": "key",
+    "status": "active",
+    "start_at": "2026-09-02T09:51:31Z",
+    "end_at": null,
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-09T05:27:47Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$29.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual"
+    }
+  },
+  {
+    "id": "other-3328",
+    "platform": "other",
+    "title": "Best Plumber",
+    "url": "https://www.gamerpower.com/open/best-plumber-pc-giveaway",
+    "free_type": "key",
+    "status": "active",
+    "start_at": "2026-09-25T13:41:01Z",
+    "end_at": null,
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-09T05:27:47Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$29.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual"
+    }
+  },
+  {
+    "id": "other-3446",
+    "platform": "other",
+    "title": "GigaBash",
+    "url": "https://www.gamerpower.com/open/gigabash-pc-giveaway",
+    "free_type": "unknown",
+    "status": "active",
+    "start_at": "2026-01-01T08:53:18Z",
+    "end_at": null,
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-09T05:27:47Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$24.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual"
+    }
+  },
+  {
+    "id": "other-3870",
+    "platform": "other",
+    "title": "Hidden around the World",
+    "url": "https://www.gamerpower.com/open/hidden-around-the-world-mobile-giveaway",
+    "free_type": "unknown",
+    "status": "active",
+    "start_at": "2026-12-03T11:10:27Z",
+    "end_at": "2026-12-10T23:59:00Z",
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-09T05:27:47Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$2.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual"
+    }
+  },
+  {
+    "id": "other-3331",
+    "platform": "other",
+    "title": "Last Room",
+    "url": "https://www.gamerpower.com/open/last-room-pc-giveaway",
+    "free_type": "key",
+    "status": "active",
+    "start_at": "2026-10-19T11:58:10Z",
+    "end_at": null,
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-09T05:27:47Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$29.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual"
+    }
+  },
+  {
+    "id": "other-3316",
+    "platform": "other",
+    "title": "Leaper",
+    "url": "https://www.gamerpower.com/open/leaper-pc-giveaway",
+    "free_type": "key",
+    "status": "active",
+    "start_at": "2026-08-26T07:55:48Z",
+    "end_at": null,
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-09T05:27:47Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$4.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual"
+    }
+  },
+  {
+    "id": "other-3346",
+    "platform": "other",
+    "title": "My Darkest Witch",
+    "url": "https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway",
+    "free_type": "key",
+    "status": "active",
+    "start_at": "2026-10-30T13:33:46Z",
+    "end_at": null,
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-09T05:27:47Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$4.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual"
+    }
+  },
+  {
+    "id": "other-3334",
+    "platform": "other",
+    "title": "Mysterious House",
+    "url": "https://www.gamerpower.com/open/mysterious-house-pc-giveaway",
+    "free_type": "key",
+    "status": "active",
+    "start_at": "2026-11-27T08:53:52Z",
+    "end_at": null,
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-09T05:27:47Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$0.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual"
+    }
+  },
+  {
+    "id": "other-3251",
+    "platform": "other",
+    "title": "Sharknado VR",
+    "url": "https://www.gamerpower.com/open/sharknado-vr-rift-giveaway",
+    "free_type": "unknown",
+    "status": "active",
+    "start_at": "2025-08-12T03:27:37Z",
+    "end_at": null,
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-09T05:27:47Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$1.99",
       "is_f2p_conversion": false,
       "claim_channel": "manual"
     }
@@ -30,13 +310,33 @@
     "end_at": null,
     "source": "keylol",
     "confidence": "low",
-    "fetched_at": "2026-12-09T03:06:43Z",
+    "fetched_at": "2026-12-09T05:27:43Z",
     "extra": {
       "app_id": "2987320",
       "sub_id": null,
       "original_price": null,
       "is_f2p_conversion": true,
       "claim_channel": "page"
+    }
+  },
+  {
+    "id": "steam-3716",
+    "platform": "steam",
+    "title": "Dwarven Realms",
+    "url": "https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway",
+    "free_type": "key",
+    "status": "active",
+    "start_at": "2026-07-16T13:15:06Z",
+    "end_at": null,
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-09T05:27:47Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$9.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual"
     }
   },
   {
@@ -50,7 +350,7 @@
     "end_at": null,
     "source": "keylol",
     "confidence": "low",
-    "fetched_at": "2026-12-09T03:06:39Z",
+    "fetched_at": "2026-12-09T05:27:39Z",
     "extra": {
       "app_id": "1282110",
       "sub_id": null,
@@ -70,7 +370,7 @@
     "end_at": null,
     "source": "keylol",
     "confidence": "low",
-    "fetched_at": "2026-12-09T03:06:37Z",
+    "fetched_at": "2026-12-09T05:27:38Z",
     "extra": {
       "app_id": "1221830",
       "sub_id": null,

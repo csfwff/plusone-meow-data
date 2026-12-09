@@ -554,6 +554,135 @@ def _extract_game_names(title: str) -> List[str]:
     return cleaned[:2]
 
 
+# ---------------------------------------------------------------- GamerPower
+
+
+class GamerPowerSource:
+    """
+    聚合源：GamerPower。一个接口覆盖 GOG / itch.io / IndieGala / Ubisoft / 手机端等，
+    正好补上 §6.2 里"其余源全部推 M5"那一块。
+
+    定位是**信息补全**，不是一手判据：
+    - confidence 一律 low；
+    - claim_channel 一律 manual（App 里不会出现自动入库按钮，只给"去领取"）；
+    - 与 Steam / Epic 一手源重复的条目会被标题去重掉（见 merge）。
+
+    `status=active` 是它自己的判断，不能全信（例如它把下周才开的 Epic 赠品也标成 active），
+    所以 App 侧只当"有这么个东西"，时间窗以点击后看到的页面为准。
+    """
+
+    name = "gamerpower"
+    URL = "https://www.gamerpower.com/api/giveaways?type=game&status=active"
+
+    KEY_STORES = ("indiegala", "fanatical", "prime gaming", "humble")
+
+    def __init__(self, session: requests.Session, epic_titles: Optional[set] = None):
+        self.session = session
+        # 仅用于日志/调试：Epic 每周免费的标题集合。
+        # **不能拿它当过滤器**——Epic 还有"发行商限免"（例如 Zi / Julai），
+        # 那类赠品根本不进 freeGamesPromotions，一手接口永远不会返回它们。
+        self.epic_titles = epic_titles or set()
+
+    def collect(self) -> List[Dict[str, Any]]:
+        data = get_json(self.session, self.URL)
+        if not isinstance(data, list):
+            return []
+        print(f"  gamerpower: 候选 {len(data)} 条")
+        items: List[Dict[str, Any]] = []
+        for entry in data:
+            item = self._build(entry)
+            if item:
+                items.append(item)
+        return items
+
+    def _build(self, entry: Dict[str, Any]) -> Optional[Dict[str, Any]]:
+        raw_title = (entry.get("title") or "").strip()
+        if not raw_title:
+            return None
+        platforms = entry.get("platforms") or ""
+        lowered = platforms.lower()
+        text = f"{raw_title} {entry.get('description') or ''}".lower()
+
+        if "epic games store" in lowered:
+            platform = "epic"
+        elif "steam" in lowered:
+            platform = "steam"
+        elif "gog" in lowered:
+            platform = "gog"
+        elif "itch.io" in lowered:
+            platform = "itch"
+        else:
+            platform = "other"
+
+        cleaned_title = _clean_gp_title(raw_title)
+
+        # 注意：这里**不**用 Epic 一手源过滤。
+        # Epic 除每周免费外还有"发行商限免"（Zi / Julai 属于这类），
+        # freeGamesPromotions 不会返回它们；一刀切会误杀真数据。
+        # 与 Epic 每周免费重复的条目，靠 merge() 的标题去重解决（一手源优先）。
+
+        if any(store in text for store in self.KEY_STORES) or "key" in text:
+            free_type = "key"
+        elif platform in ("epic", "steam", "gog", "itch"):
+            free_type = "keep"
+        else:
+            free_type = "unknown"
+
+        uid = str(entry.get("id") or "")
+        if not uid:
+            return None
+
+        return make_item(
+            platform=platform,
+            uid=uid,
+            title=cleaned_title,
+            url=entry.get("open_giveaway_url") or entry.get("gamerpower_url") or "",
+            free_type=free_type,
+            source=self.name,
+            confidence="low",
+            claim_channel="manual",
+            start_at=_parse_dt(entry.get("published_date")),
+            end_at=_parse_dt(entry.get("end_date")),
+            original_price=(entry.get("worth") or "").strip() or None,
+        )
+
+
+RE_GP_PARENS = re.compile(r"\s*[\(\[](?P<inner>[^\)\]]*)[\)\]]", re.IGNORECASE)
+GP_STORE_WORDS = (
+    "epic games", "steam", "gog", "itch.io", "indiegala",
+    "ubisoft", "prime gaming", "drm-free", "humble",
+    # 平台/设备后缀也一并去掉，否则标题会变成 "GigaBash (Stove)"、"Sharknado VR (Rift)"
+    "stove", "rift", "oculus", "quest", "vive", "mobile", "android", "ios",
+    "ps4", "ps5", "xbox", "switch",
+)
+RE_GP_TRAILING = re.compile(r"\s*\b(giveaway|key)\b\s*$", re.IGNORECASE)
+
+
+def _clean_gp_title(title: str) -> str:
+    """"Dwarven Realms (Steam) Key" → "Dwarven Realms"；"Zi (Epic Games) Giveaway" → "Zi"。"""
+
+    def strip_store(match: "re.Match[str]") -> str:
+        inner = match.group("inner").lower()
+        return "" if any(word in inner for word in GP_STORE_WORDS) else match.group(0)
+
+    cleaned = RE_GP_PARENS.sub(strip_store, title)
+    for _ in range(2):  # "… Giveaway Key" 这种连续后缀
+        cleaned = RE_GP_TRAILING.sub("", cleaned)
+    return cleaned.strip() or title
+
+
+def _parse_dt(value: Optional[str]) -> Optional[datetime]:
+    """GamerPower 用 "2026-12-14 23:59:00"（UTC，无时区标记）。"""
+    if not value or value == "N/A":
+        return None
+    for fmt in ("%Y-%m-%d %H:%M:%S", "%Y-%m-%d"):
+        try:
+            return datetime.strptime(value.strip(), fmt).replace(tzinfo=timezone.utc)
+        except ValueError:
+            continue
+    return None
+
+
 # ---------------------------------------------------------------- 合并与写出
 
 
@@ -568,8 +697,20 @@ def business_hash(items: List[Dict[str, Any]]) -> str:
     return hashlib.sha256(blob.encode("utf-8")).hexdigest()
 
 
+SOURCE_RANK = {"steam_api": 4, "epic_api": 3, "keylol": 2, "gamerpower": 1}
+
+
+def norm_title(title: str) -> str:
+    """标题归一化：小写、去掉门店后缀与标点，用来跨源去重。"""
+    value = title.lower()
+    value = re.sub(r"\((epic games|steam|gog|itch\.io|indiegala|ubisoft|prime gaming)[^)]*\)", " ", value)
+    value = re.sub(r"\bgiveaway\b", " ", value)
+    value = re.sub(r"[^\w\u4e00-\u9fff]+", "", value)
+    return value
+
+
 def merge(*groups: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
-    """去重：platform + 平台唯一 ID 优先；后者覆盖前者由字段优先级决定。"""
+    """去重：platform + 平台唯一 ID 优先；再按归一化标题做跨源去重（一手源优先）。"""
     merged: Dict[str, Dict[str, Any]] = {}
     rank = {"high": 3, "medium": 2, "low": 1}
     for group in groups:
@@ -586,7 +727,22 @@ def merge(*groups: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
                 existing["extra"]["sub_id"] = item["extra"]["sub_id"]
                 existing["confidence"] = item["confidence"]
                 existing["extra"]["claim_channel"] = item["extra"]["claim_channel"]
-    return sorted(merged.values(), key=lambda x: (x["platform"], x["title"]))
+
+    # 跨源标题去重：Epic API 已经给了 Strange Antiquities，GamerPower 就不该再来一条
+    deduped: List[Dict[str, Any]] = []
+    seen: Dict[str, Dict[str, Any]] = {}
+    for item in sorted(
+        merged.values(),
+        key=lambda i: -SOURCE_RANK.get(i.get("source", ""), 0),
+    ):
+        normalized = norm_title(item.get("title", ""))
+        if normalized and normalized in seen:
+            continue
+        if normalized:
+            seen[normalized] = item
+        deduped.append(item)
+
+    return sorted(deduped, key=lambda x: (x["platform"], x["title"]))
 
 
 def mark_expired(items: List[Dict[str, Any]], now: datetime) -> List[Dict[str, Any]]:
@@ -642,22 +798,34 @@ def main() -> int:
     args = parser.parse_args()
 
     session = requests.Session()
-    sources = [
-        ("steam", lambda: SteamSource(session).collect()),
-        ("epic", lambda: EpicSource(session).collect()),
-        ("keylol", lambda: KeylolSource(session).collect()),
-    ]
 
+    # 顺序有讲究：Epic 一手源先跑，它给出的标题用来过滤聚合源里的 Epic 条目
     results: List[List[Dict[str, Any]]] = []
-    for name, runner in sources:
-        if args.only and name != args.only:
-            continue
+
+    def run(name: str, runner) -> List[Dict[str, Any]]:
         print(f"-> {name}")
         try:
-            results.append(runner())
-        except Exception as exc:  # noqa: BLE001
-            # 单源异常不阻塞整体
+            return runner()
+        except Exception as exc:  # noqa: BLE001  单源异常不阻塞整体
             print(f"  ! {name} 整体失败：{exc}", file=sys.stderr)
+            return []
+
+    epic_items: List[Dict[str, Any]] = []
+    if not args.only or args.only == "steam":
+        results.append(run("steam", lambda: SteamSource(session).collect()))
+    if not args.only or args.only == "epic":
+        epic_items = run("epic", lambda: EpicSource(session).collect())
+        results.append(epic_items)
+    if not args.only or args.only == "keylol":
+        results.append(run("keylol", lambda: KeylolSource(session).collect()))
+    if not args.only or args.only == "gamerpower":
+        epic_titles = {norm_title(item["title"]) for item in epic_items}
+        results.append(
+            run(
+                "gamerpower",
+                lambda: GamerPowerSource(session, epic_titles if epic_items else None).collect(),
+            ),
+        )
 
     items = mark_expired(merge(*results), now_utc())
 
