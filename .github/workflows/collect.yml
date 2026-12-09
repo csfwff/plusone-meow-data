@@ -1,0 +1,54 @@
+name: collect
+
+# 每 30 分钟一轮（规格 §9）。concurrency 互斥，避免两轮互相覆盖 data/。
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "collector/**"
+      - ".github/workflows/collect.yml"
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install deps
+        run: pip install -r collector/requirements.txt
+
+      - name: Collect
+        id: collect
+        run: python collector/collect.py --out data
+
+      # Diff 降噪：业务字段哈希没变时脚本自己不写文件，这里再兜一层，
+      # 保证「没有真实变化就不提交」。
+      - name: Commit if changed
+        if: steps.collect.outputs.changed == 'true'
+        run: |
+          git config user.name "plusone-bot"
+          git config user.email "plusone-bot@users.noreply.github.com"
+          git add data/freebies.json data/version.json
+          if git diff --cached --quiet; then
+            echo "无变化，跳过提交"
+            exit 0
+          fi
+          git commit -m "chore(data): refresh freebies ($(date -u +%Y-%m-%dT%H:%MZ))"
+          git push

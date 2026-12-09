@@ -1,0 +1,82 @@
+[
+  {
+    "id": "epic-strange-antiquities-e37660",
+    "platform": "epic",
+    "title": "Strange Antiquities",
+    "url": "https://store.epicgames.com/zh-CN/p/strange-antiquities-e37660",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2026-12-03T16:00:00Z",
+    "end_at": "2026-12-10T16:00:00Z",
+    "source": "epic_api",
+    "confidence": "medium",
+    "fetched_at": "2026-12-09T03:06:36Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "¥ 56.00",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual"
+    }
+  },
+  {
+    "id": "steam-2987320",
+    "platform": "steam",
+    "title": "Animal Adventure: Rumble",
+    "url": "https://store.steampowered.com/app/2987320/",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": null,
+    "end_at": null,
+    "source": "keylol",
+    "confidence": "low",
+    "fetched_at": "2026-12-09T03:06:43Z",
+    "extra": {
+      "app_id": "2987320",
+      "sub_id": null,
+      "original_price": null,
+      "is_f2p_conversion": true,
+      "claim_channel": "page"
+    }
+  },
+  {
+    "id": "steam-1282110",
+    "platform": "steam",
+    "title": "Escape Initiative",
+    "url": "https://store.steampowered.com/app/1282110/",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": null,
+    "end_at": null,
+    "source": "keylol",
+    "confidence": "low",
+    "fetched_at": "2026-12-09T03:06:39Z",
+    "extra": {
+      "app_id": "1282110",
+      "sub_id": null,
+      "original_price": null,
+      "is_f2p_conversion": true,
+      "claim_channel": "page"
+    }
+  },
+  {
+    "id": "steam-1221830",
+    "platform": "steam",
+    "title": "Farmer Pug Dash",
+    "url": "https://store.steampowered.com/app/1221830/",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": null,
+    "end_at": null,
+    "source": "keylol",
+    "confidence": "low",
+    "fetched_at": "2026-12-09T03:06:37Z",
+    "extra": {
+      "app_id": "1221830",
+      "sub_id": null,
+      "original_price": null,
+      "is_f2p_conversion": true,
+      "claim_channel": "page"
+    }
+  }
+]

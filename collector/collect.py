@@ -1,0 +1,679 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+喜加一喵 · 采集端（M1 范围：Steam / Epic / Keylol）
+
+设计约束（来自规格 v0.6 §6）：
+- 每个源独立超时与降级，单源异常不阻塞整体；
+- Steam 的 -100% 判据必须是 `discount_percent == 100 且 final == 0`；
+- Epic 的免费判据必须是 `totalPrice.discountPrice == 0` **且**处于促销时间窗内，
+  绝不能用 `discountPercentage`（有折扣百分比为 0 但价格已归零的样本）；
+- Epic 的 URL 只能从 `offerMappings[0].pageSlug` 取：`productSlug` 是 null，
+  `urlSlug` 是裸 hex 不是 URL 段；
+- Keylol 只是线索源，必须回查 appdetails 才能升级 confidence。
+
+用法：
+    python collect.py --out data            # 正常产出 data/freebies.json + data/version.json
+    python collect.py --out data --dry-run  # 只打印，不写文件
+"""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import html
+import json
+import os
+import re
+import sys
+import time
+from dataclasses import dataclass, field
+from datetime import datetime, timedelta, timezone
+from typing import Any, Dict, Iterable, List, Optional
+
+try:
+    import requests
+except ImportError:  # pragma: no cover
+    print("需要 requests：pip install -r requirements.txt", file=sys.stderr)
+    raise
+
+# Windows 控制台默认 GBK，遇到「¥」会直接抛 UnicodeEncodeError；统一改成 UTF-8。
+for _stream in (sys.stdout, sys.stderr):
+    if hasattr(_stream, "reconfigure"):
+        _stream.reconfigure(encoding="utf-8", errors="replace")
+
+UA = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+)
+HEADERS = {"User-Agent": UA, "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8"}
+
+RETENTION_DAYS = 7
+TIMEOUT = 10
+RETRIES = 2
+
+
+# ---------------------------------------------------------------- 基础设施
+
+
+def now_utc() -> datetime:
+    return datetime.now(timezone.utc)
+
+
+def iso(dt: Optional[datetime]) -> Optional[str]:
+    if dt is None:
+        return None
+    return dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def parse_epoch(value: Optional[str]) -> Optional[datetime]:
+    if not value:
+        return None
+    for fmt in ("%Y-%m-%dT%H:%M:%SZ", "%Y-%m-%dT%H:%M:%S.%fZ"):
+        try:
+            return datetime.strptime(value, fmt).replace(tzinfo=timezone.utc)
+        except ValueError:
+            continue
+    try:
+        return datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+
+
+def get_json(session: requests.Session, url: str, **kwargs) -> Optional[Any]:
+    """带超时与有限重试的 GET。失败返回 None，绝不让单个源炸掉整轮。"""
+    last_error: Optional[Exception] = None
+    for attempt in range(RETRIES + 1):
+        try:
+            resp = session.get(url, headers=HEADERS, timeout=TIMEOUT, **kwargs)
+            if resp.status_code == 200:
+                return resp.json()
+            last_error = RuntimeError(f"HTTP {resp.status_code}")
+        except Exception as exc:  # noqa: BLE001
+            last_error = exc
+        if attempt < RETRIES:
+            time.sleep(1.5 * (attempt + 1))
+    print(f"  ! {url} 失败：{last_error}", file=sys.stderr)
+    return None
+
+
+def get_text(session: requests.Session, url: str, **kwargs) -> Optional[str]:
+    for attempt in range(RETRIES + 1):
+        try:
+            resp = session.get(url, headers=HEADERS, timeout=TIMEOUT, **kwargs)
+            if resp.status_code == 200:
+                return resp.text
+        except Exception as exc:  # noqa: BLE001
+            print(f"  ! {url} 失败：{exc}", file=sys.stderr)
+        if attempt < RETRIES:
+            time.sleep(1.5 * (attempt + 1))
+    return None
+
+
+# ---------------------------------------------------------------- 页面形态
+
+RE_SECTION_ADD_TO_CART = re.compile(r'id=["\']game_area_purchase_section_add_to_cart_(\d+)["\']')
+RE_FORM_ADD_TO_CART = re.compile(
+    r'<form[^>]*name=["\']add_to_cart_(\d+)["\'][^>]*>(.*?)</form>',
+    re.IGNORECASE | re.DOTALL,
+)
+RE_INPUT_SUBID = re.compile(r'name=["\']subid["\'][^>]*value=["\'](\d+)["\']', re.IGNORECASE)
+RE_INPUT_SUBID_REVERSED = re.compile(r'value=["\'](\d+)["\'][^>]*name=["\']subid["\']', re.IGNORECASE)
+RE_ADD_FREE_LICENSE = re.compile(r"AddFreeLicense\(\s*['\"]?(\d+)['\"]?")
+RE_DATA_PACKAGE = re.compile(r'data-(?:packageid|subid)=["\'](\d+)["\']', re.IGNORECASE)
+RE_FREE_SECTION = re.compile(r'id=["\']game_area_purchase_section_free_(\d+)["\']')
+RE_STEAM_RUN = re.compile(r"steam://run/(\d+)")
+
+# 噪音标题：试玩、Demo、原声、预告片都不是「喜加一」
+_NOISE_TITLE = re.compile(r"试玩|Demo|原声|Soundtrack|预告片|壁纸|Artbook|Beta|测试版", re.IGNORECASE)
+
+
+@dataclass
+class PageShape:
+    """商店页购买区形态。只当线索，不当许可——客户端还会再校验一次价格。"""
+
+    add_to_cart_sections: List[str] = field(default_factory=list)
+    form_sub_ids: List[str] = field(default_factory=list)
+    form_input_sub_ids: List[str] = field(default_factory=list)
+    add_free_license_args: List[str] = field(default_factory=list)
+    data_package_ids: List[str] = field(default_factory=list)
+    free_section_app_ids: List[str] = field(default_factory=list)
+    free_run_app_ids: List[str] = field(default_factory=list)
+
+    @property
+    def has_add_to_cart_form(self) -> bool:
+        return bool(self.add_to_cart_sections or self.form_sub_ids)
+
+    @property
+    def has_free_card(self) -> bool:
+        return bool(self.free_section_app_ids or self.free_run_app_ids)
+
+    def candidate_sub_ids(self) -> List[str]:
+        merged = (
+            self.add_free_license_args
+            + self.form_input_sub_ids
+            + self.form_sub_ids
+            + self.data_package_ids
+        )
+        seen, out = set(), []
+        for value in merged:
+            if value not in seen:
+                seen.add(value)
+                out.append(value)
+        return out
+
+
+def parse_page_shape(page: str) -> PageShape:
+    shape = PageShape()
+    shape.add_to_cart_sections = _dedupe(RE_SECTION_ADD_TO_CART.findall(page))
+    forms = RE_FORM_ADD_TO_CART.findall(page)
+    shape.form_sub_ids = _dedupe([m[0] for m in forms])
+    inner: List[str] = []
+    for _, block in forms:
+        # 只在 form 块内部找 subid：整页裸抓会抓到 DLC / 原声带的包号
+        inner += RE_INPUT_SUBID.findall(block)
+        inner += RE_INPUT_SUBID_REVERSED.findall(block)
+    shape.form_input_sub_ids = _dedupe(inner)
+    shape.add_free_license_args = _dedupe(RE_ADD_FREE_LICENSE.findall(page))
+    shape.data_package_ids = _dedupe(RE_DATA_PACKAGE.findall(page))
+    shape.free_section_app_ids = _dedupe(RE_FREE_SECTION.findall(page))
+    shape.free_run_app_ids = _dedupe(RE_STEAM_RUN.findall(page))
+    return shape
+
+
+def _dedupe(values: Iterable[str]) -> List[str]:
+    seen, out = set(), []
+    for value in values:
+        if value not in seen:
+            seen.add(value)
+            out.append(value)
+    return out
+
+
+# ---------------------------------------------------------------- 条目构造
+
+
+def make_item(
+    *,
+    platform: str,
+    uid: str,
+    title: str,
+    url: str,
+    free_type: str,
+    source: str,
+    confidence: str,
+    claim_channel: str,
+    start_at: Optional[datetime] = None,
+    end_at: Optional[datetime] = None,
+    app_id: Optional[str] = None,
+    sub_id: Optional[str] = None,
+    original_price: Optional[str] = None,
+    is_f2p_conversion: bool = False,
+) -> Dict[str, Any]:
+    return {
+        "id": f"{platform}-{uid}",
+        "platform": platform,
+        "title": title,
+        "url": url,
+        "free_type": free_type,
+        "status": "active",
+        "start_at": iso(start_at),
+        "end_at": iso(end_at),
+        "source": source,
+        "confidence": confidence,
+        "fetched_at": iso(now_utc()),
+        "extra": {
+            "app_id": app_id,
+            "sub_id": sub_id,
+            "original_price": original_price,
+            "is_f2p_conversion": is_f2p_conversion,
+            "claim_channel": claim_channel,
+        },
+    }
+
+
+# ---------------------------------------------------------------- Steam
+
+
+class SteamSource:
+    name = "steam_api"
+
+    def __init__(self, session: requests.Session):
+        self.session = session
+
+    def collect(self) -> List[Dict[str, Any]]:
+        app_ids = self._free_specials()
+        print(f"  steam: 候选 {len(app_ids)} 个")
+        items: List[Dict[str, Any]] = []
+        for app_id in app_ids[:40]:
+            item = self._build(app_id)
+            if item:
+                items.append(item)
+            time.sleep(0.4)  # 别把 Steam 打疼
+        return items
+
+    def _free_specials(self) -> List[str]:
+        """用商店搜索的 free specials 列表拿候选 appid。"""
+        url = (
+            "https://store.steampowered.com/search/results/"
+            "?query&start=0&count=100&specials=1&maxprice=free&infinite=1&cc=cn&l=schinese"
+        )
+        data = get_json(self.session, url)
+        if not isinstance(data, dict):
+            return []
+        page = data.get("results_html") or ""
+        return _dedupe(re.findall(r'data-ds-appid="(\d+)"', page))
+
+    def _build(self, app_id: str) -> Optional[Dict[str, Any]]:
+        details = get_json(
+            self.session,
+            f"https://store.steampowered.com/api/appdetails?appids={app_id}&cc=cn&l=schinese",
+        )
+        if not isinstance(details, dict):
+            return None
+        node = details.get(app_id) or {}
+        if not node.get("success"):
+            return None
+        data = node.get("data") or {}
+        price = data.get("price_overview") or {}
+        discount = int(price.get("discount_percent") or 0)
+        final = price.get("final")
+        # 唯一判据：真的 100% 且真的 0 元
+        if discount != 100 or final != 0:
+            return None
+
+        page = get_text(
+            self.session,
+            f"https://store.steampowered.com/app/{app_id}/?cc=cn&l=schinese",
+        )
+        shape = parse_page_shape(page or "")
+        sub_id = None
+        claim_channel = "manual"
+        confidence = "medium"
+
+        if shape.candidate_sub_ids():
+            sub_id = shape.candidate_sub_ids()[0]
+            claim_channel = "api"
+            confidence = "high"
+        else:
+            packages = data.get("packages") or []
+            # 只有在确认 -100% 的前提下才允许回落到 packages[]：
+            # 对常驻 F2P 页面，packages[] 会指向 Commercial License / 付费包。
+            if packages:
+                sub_id = str(packages[0])
+                claim_channel = "api"
+                confidence = "high"
+
+        if not shape.has_add_to_cart_form and not shape.has_free_card:
+            claim_channel = "manual"
+            confidence = "low"
+
+        # DLC / 原声带不进入自动入库集合（规格 §5.2），但仍值得显示
+        app_type = (data.get("type") or "game").lower()
+        if app_type == "dlc":
+            free_type = "dlc"
+            claim_channel = "manual"
+            confidence = "low"
+        elif app_type in ("game", "software"):
+            free_type = "keep"
+        else:
+            return None
+
+        return make_item(
+            platform="steam",
+            uid=app_id,
+            title=data.get("name") or f"App {app_id}",
+            url=f"https://store.steampowered.com/app/{app_id}/",
+            free_type=free_type,
+            source=self.name,
+            confidence=confidence,
+            claim_channel=claim_channel,
+            end_at=None,  # appdetails 没有截止时间；由页面/人工判断
+            app_id=app_id,
+            sub_id=sub_id,
+            original_price=_fmt_price(price.get("initial"), price.get("currency")),
+        )
+
+
+def _fmt_price(cents: Optional[int], currency: Optional[str]) -> Optional[str]:
+    if cents in (None, 0):
+        return None
+    symbol = {"CNY": "¥", "USD": "$", "EUR": "€"}.get(currency or "", "")
+    return f"{symbol} {cents / 100:.2f}".strip()
+
+
+# ---------------------------------------------------------------- Epic
+
+
+class EpicSource:
+    name = "epic_api"
+    ENDPOINT = (
+        "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions"
+        "?locale=zh-CN&country=CN"
+    )
+
+    def __init__(self, session: requests.Session):
+        self.session = session
+
+    def collect(self) -> List[Dict[str, Any]]:
+        data = get_json(self.session, self.ENDPOINT)
+        if not isinstance(data, dict):
+            return []
+        elements = (
+            (((data.get("data") or {}).get("Catalog") or {}).get("searchStore") or {}).get("elements")
+            or []
+        )
+        print(f"  epic: 候选 {len(elements)} 个")
+
+        now = now_utc()
+        items: List[Dict[str, Any]] = []
+        for element in elements:
+            item = self._build(element, now)
+            if item:
+                items.append(item)
+        return items
+
+    def _build(self, element: Dict[str, Any], now: datetime) -> Optional[Dict[str, Any]]:
+        total = ((element.get("price") or {}).get("totalPrice") or {})
+        if total.get("discountPrice") != 0:
+            return None
+
+        # 双层嵌套：promotions.promotionalOffers[0].promotionalOffers[0]
+        promo = self._active_promo(element.get("promotions"), now)
+        if promo is None:
+            return None
+        start_at = parse_epoch(promo.get("startDate"))
+        end_at = parse_epoch(promo.get("endDate"))
+        if promo.get("discountSetting", {}).get("discountPercentage") != 0:
+            return None
+
+        slug = self._page_slug(element)
+        if not slug:
+            return None
+
+        title = element.get("title") or "Epic 免费游戏"
+        return make_item(
+            platform="epic",
+            uid=slug,
+            title=title,
+            url=f"https://store.epicgames.com/zh-CN/p/{slug}",
+            free_type="keep",
+            source=self.name,
+            # Epic 没有可离线确证的包号，所以最高只能是 medium
+            confidence="medium",
+            claim_channel="manual",
+            start_at=start_at,
+            end_at=end_at,
+            original_price=_fmt_price(total.get("originalPrice"), total.get("currencyCode")),
+        )
+
+    @staticmethod
+    def _active_promo(promotions: Any, now: datetime) -> Optional[Dict[str, Any]]:
+        if not isinstance(promotions, dict):
+            return None
+        offers = promotions.get("promotionalOffers") or []
+        for group in offers:
+            for promo in group.get("promotionalOffers") or []:
+                start = parse_epoch(promo.get("startDate"))
+                end = parse_epoch(promo.get("endDate"))
+                # "今晚 0 点开始免费"的条目不能算成现在免费
+                if start and end and start <= now <= end:
+                    return promo
+        return None
+
+    @staticmethod
+    def _page_slug(element: Dict[str, Any]) -> Optional[str]:
+        mappings = element.get("offerMappings") or []
+        if mappings and isinstance(mappings, list):
+            slug = (mappings[0] or {}).get("pageSlug")
+            if slug:
+                return slug
+        catalog_ns = ((element.get("catalogNs") or {}).get("mappings") or [])
+        if catalog_ns and isinstance(catalog_ns, list):
+            slug = (catalog_ns[0] or {}).get("pageSlug")
+            if slug:
+                return slug
+        # productSlug 对免费游戏常是 null；urlSlug 是裸 hex，不可当路径用
+        return (element.get("productSlug") or "").split("/")[-1] or None
+
+
+# ---------------------------------------------------------------- Keylol
+
+
+class KeylolSource:
+    """社区线索源：只负责"可能有限免"，必须回查 appdetails 才能升级。"""
+
+    name = "keylol"
+    RSS = "https://keylol.com/forum.php?mod=rss&fid=319"
+    KEYWORDS = ("免费", "喜加一", "限免", "领取", "白嫖", "F2P", "转付费")
+
+    def __init__(self, session: requests.Session):
+        self.session = session
+
+    def collect(self) -> List[Dict[str, Any]]:
+        text = get_text(self.session, self.RSS)
+        if not text:
+            return []
+        entries = re.findall(r"<item>(.*?)</item>", text, re.DOTALL)
+        print(f"  keylol: 候选 {len(entries)} 条")
+        items: List[Dict[str, Any]] = []
+        for entry in entries:
+            title = _tag(entry, "title")
+            if not title or not any(k.lower() in title.lower() for k in self.KEYWORDS):
+                continue
+            for game_name in _extract_game_names(title):
+                item = self._resolve(game_name)
+                if item:
+                    items.append(item)
+                time.sleep(0.5)
+                if len(items) >= 12:
+                    return items
+        return items
+
+    def _resolve(self, game_name: str) -> Optional[Dict[str, Any]]:
+        search = get_json(
+            self.session,
+            "https://store.steampowered.com/api/storesearch/"
+            f"?term={requests.utils.quote(game_name)}&cc=cn&l=schinese",
+        )
+        if not isinstance(search, dict):
+            return None
+        candidates = search.get("items") or []
+        if not candidates:
+            return None
+        app_id = str(candidates[0].get("id") or "")
+        if not app_id:
+            return None
+
+        details = get_json(
+            self.session,
+            f"https://store.steampowered.com/api/appdetails?appids={app_id}&cc=cn&l=schinese",
+        )
+        if not isinstance(details, dict):
+            return None
+        node = details.get(app_id) or {}
+        if not node.get("success"):
+            return None
+        data = node.get("data") or {}
+
+        # 噪音过滤：试玩/Demo/原声/预告片不是「喜加一」，进了列表只会让人点空
+        app_type = (data.get("type") or "game").lower()
+        title = data.get("name") or game_name
+        if app_type not in ("game", "software"):
+            return None
+        if _NOISE_TITLE.search(title):
+            return None
+
+        price = data.get("price_overview") or {}
+        is_free = bool(data.get("is_free"))
+        discount = int(price.get("discount_percent") or 0)
+        if not (is_free or discount == 100):
+            return None
+
+        page = get_text(
+            self.session,
+            f"https://store.steampowered.com/app/{app_id}/?cc=cn&l=schinese",
+        )
+        shape = parse_page_shape(page or "")
+        sub_id = shape.candidate_sub_ids()[0] if shape.candidate_sub_ids() else None
+
+        # 解析得到包号才升级 high；否则保持 low（自然也就不会有自动入库按钮）
+        confidence = "high" if sub_id else "low"
+        claim_channel = "api" if sub_id else ("page" if shape.has_free_card else "manual")
+
+        return make_item(
+            platform="steam",
+            uid=app_id,
+            title=data.get("name") or game_name,
+            url=f"https://store.steampowered.com/app/{app_id}/",
+            free_type="keep",
+            source=self.name,
+            confidence=confidence,
+            claim_channel=claim_channel,
+            app_id=app_id,
+            sub_id=sub_id,
+            original_price=_fmt_price(price.get("initial"), price.get("currency")),
+            is_f2p_conversion=is_free and discount != 100,
+        )
+
+def _tag(block: str, tag: str) -> Optional[str]:
+    match = re.search(rf"<{tag}>(.*?)</{tag}>", block, re.DOTALL)
+    if not match:
+        return None
+    value = re.sub(r"<!\[CDATA\[(.*?)\]\]>", r"\1", match.group(1), flags=re.DOTALL)
+    return html.unescape(value.strip()) or None
+
+
+def _extract_game_names(title: str) -> List[str]:
+    names = re.findall(r"[《【\[]([^》】\]]+)[》】\]]", title)
+    cleaned = []
+    for name in names:
+        name = name.strip()
+        if 1 < len(name) <= 60:
+            cleaned.append(name)
+    return cleaned[:2]
+
+
+# ---------------------------------------------------------------- 合并与写出
+
+
+def business_hash(items: List[Dict[str, Any]]) -> str:
+    """hash 排除 fetched_at：只有条目新增/变更/过期时才变（规格 §5.4）。"""
+    stable = []
+    for item in sorted(items, key=lambda x: x["id"]):
+        copy = json.loads(json.dumps(item))
+        copy.pop("fetched_at", None)
+        stable.append(copy)
+    blob = json.dumps(stable, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    return hashlib.sha256(blob.encode("utf-8")).hexdigest()
+
+
+def merge(*groups: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    """去重：platform + 平台唯一 ID 优先；后者覆盖前者由字段优先级决定。"""
+    merged: Dict[str, Dict[str, Any]] = {}
+    rank = {"high": 3, "medium": 2, "low": 1}
+    for group in groups:
+        for item in group:
+            key = item["id"]
+            existing = merged.get(key)
+            if existing is None:
+                merged[key] = item
+                continue
+            better = rank.get(item["confidence"], 0) > rank.get(existing["confidence"], 0)
+            if better:
+                merged[key] = item
+            elif item["extra"].get("sub_id") and not existing["extra"].get("sub_id"):
+                existing["extra"]["sub_id"] = item["extra"]["sub_id"]
+                existing["confidence"] = item["confidence"]
+                existing["extra"]["claim_channel"] = item["extra"]["claim_channel"]
+    return sorted(merged.values(), key=lambda x: (x["platform"], x["title"]))
+
+
+def mark_expired(items: List[Dict[str, Any]], now: datetime) -> List[Dict[str, Any]]:
+    kept = []
+    for item in items:
+        end_at = parse_epoch(item.get("end_at"))
+        if end_at is not None and end_at < now:
+            item["status"] = "expired"
+            if end_at < now - timedelta(days=RETENTION_DAYS):
+                continue  # 过期 7 天后彻底删除
+        else:
+            item["status"] = "active"
+        kept.append(item)
+    return kept
+
+
+def write_outputs(out_dir: str, items: List[Dict[str, Any]]) -> Dict[str, str]:
+    os.makedirs(out_dir, exist_ok=True)
+    freebies_path = os.path.join(out_dir, "freebies.json")
+    version_path = os.path.join(out_dir, "version.json")
+
+    digest = business_hash(items)
+    previous_hash = None
+    if os.path.exists(version_path):
+        try:
+            with open(version_path, encoding="utf-8") as handle:
+                previous_hash = json.load(handle).get("hash")
+        except (OSError, json.JSONDecodeError):
+            previous_hash = None
+
+    if previous_hash == digest and os.path.exists(freebies_path):
+        print(f"业务字段无变化（hash={digest[:12]}），不写入，避免空提交")
+        return {"hash": digest, "changed": "false"}
+
+    with open(freebies_path, "w", encoding="utf-8") as handle:
+        json.dump(items, handle, ensure_ascii=False, indent=2)
+        handle.write("\n")
+
+    version = {"hash": digest, "count": len(items), "updated_at": iso(now_utc())}
+    with open(version_path, "w", encoding="utf-8") as handle:
+        json.dump(version, handle, ensure_ascii=False, indent=2)
+        handle.write("\n")
+
+    print(f"写出 {len(items)} 条，hash={digest[:12]}")
+    return {"hash": digest, "changed": "true"}
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="喜加一喵采集端")
+    parser.add_argument("--out", default="data", help="输出目录")
+    parser.add_argument("--dry-run", action="store_true", help="只打印结果，不写文件")
+    parser.add_argument("--only", default="", help="只跑某个源：steam/epic/keylol")
+    args = parser.parse_args()
+
+    session = requests.Session()
+    sources = [
+        ("steam", lambda: SteamSource(session).collect()),
+        ("epic", lambda: EpicSource(session).collect()),
+        ("keylol", lambda: KeylolSource(session).collect()),
+    ]
+
+    results: List[List[Dict[str, Any]]] = []
+    for name, runner in sources:
+        if args.only and name != args.only:
+            continue
+        print(f"-> {name}")
+        try:
+            results.append(runner())
+        except Exception as exc:  # noqa: BLE001
+            # 单源异常不阻塞整体
+            print(f"  ! {name} 整体失败：{exc}", file=sys.stderr)
+
+    items = mark_expired(merge(*results), now_utc())
+
+    if args.dry_run:
+        print(json.dumps(items, ensure_ascii=False, indent=2))
+        return 0
+
+    result = write_outputs(args.out, items)
+    # 给 Actions 用的输出
+    github_output = os.environ.get("GITHUB_OUTPUT")
+    if github_output:
+        with open(github_output, "a", encoding="utf-8") as handle:
+            handle.write(f"changed={result['changed']}\n")
+            handle.write(f"hash={result['hash']}\n")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
