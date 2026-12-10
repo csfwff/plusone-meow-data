@@ -636,6 +636,10 @@ class GamerPowerSource:
             platform = "gog"
         elif "itch.io" in lowered:
             platform = "itch"
+        elif "fanatical" in lowered or "fanatical" in text:
+            platform = "fanatical"
+        elif "fab" in lowered or "fab.com" in text:
+            platform = "fab"
         # IndieGala 的 platforms 字段只写 "PC, DRM-Free"，门店名只在标题里
         elif "indiegala" in text:
             platform = "indiegala"
