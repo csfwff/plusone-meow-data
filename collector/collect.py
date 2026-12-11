@@ -601,7 +601,11 @@ class GamerPowerSource:
     name = "gamerpower"
     URL = "https://www.gamerpower.com/api/giveaways?type=game&status=active"
 
-    KEY_STORES = ("indiegala", "fanatical", "prime gaming", "humble")
+    # 只有这些站点是"发 key"的。
+    # IndieGala 不在里面：它的 galaFreebies 是**直接进 IndieGala 库的 DRM-free 下载**
+    #（真机抓页面确认："go to your Library in the Showcase section"），
+    # 早先把它算进来导致所有 IG 条目都被误标成"领 Key"。
+    KEY_STORES = ("fanatical", "prime gaming", "humble")
 
     def __init__(self, session: requests.Session, epic_titles: Optional[set] = None):
         self.session = session
@@ -660,9 +664,13 @@ class GamerPowerSource:
         # 这类只能在 Epic 移动端领取，WebView 里点不出结果（Horn 就是这种）。
         is_mobile = any(k in lowered for k in ("android", "ios")) or "(mobile)" in text
 
-        if any(store in text for store in self.KEY_STORES) or "key" in text:
+        # 判据按证据来：明确说发 Steam key 才算 key，
+        # 否则凡是"进库"的平台（含 IndieGala 的 DRM-free 库）都算 keep。
+        if "steam key" in text or "steam-key" in text:
             free_type = "key"
-        elif platform in ("epic", "steam", "gog", "itch"):
+        elif any(store in text for store in self.KEY_STORES):
+            free_type = "key"
+        elif platform in ("epic", "steam", "gog", "itch", "indiegala", "stove", "fanatical"):
             free_type = "keep"
         else:
             free_type = "unknown"
