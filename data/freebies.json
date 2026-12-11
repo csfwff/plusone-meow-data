@@ -10,7 +10,7 @@
     "end_at": "2026-12-17T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T15:12:00Z",
+    "fetched_at": "2026-12-11T16:08:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -32,7 +32,7 @@
     "end_at": "2026-12-14T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T15:12:04Z",
+    "fetched_at": "2026-12-11T16:09:01Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -54,7 +54,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T15:12:03Z",
+    "fetched_at": "2026-12-11T16:09:00Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -76,7 +76,7 @@
     "end_at": "2026-12-17T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T15:12:00Z",
+    "fetched_at": "2026-12-11T16:08:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -98,7 +98,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T15:12:04Z",
+    "fetched_at": "2026-12-11T16:09:01Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -120,7 +120,7 @@
     "end_at": "2026-12-14T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T15:12:04Z",
+    "fetched_at": "2026-12-11T16:09:01Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -142,7 +142,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T15:12:06Z",
+    "fetched_at": "2026-12-11T16:09:03Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -164,7 +164,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T15:12:06Z",
+    "fetched_at": "2026-12-11T16:09:03Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -186,7 +186,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T15:12:06Z",
+    "fetched_at": "2026-12-11T16:09:03Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -208,7 +208,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T15:12:06Z",
+    "fetched_at": "2026-12-11T16:09:03Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -230,7 +230,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T15:12:07Z",
+    "fetched_at": "2026-12-11T16:09:03Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -252,7 +252,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T15:12:05Z",
+    "fetched_at": "2026-12-11T16:09:02Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -274,7 +274,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T15:12:05Z",
+    "fetched_at": "2026-12-11T16:09:02Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -296,7 +296,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T15:12:10Z",
+    "fetched_at": "2026-12-11T16:09:05Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -318,7 +318,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T15:12:05Z",
+    "fetched_at": "2026-12-11T16:09:02Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -326,6 +326,28 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
+      "is_mobile": false
+    }
+  },
+  {
+    "id": "itch-1482",
+    "platform": "itch",
+    "title": "Will Glow the Wisp (itchio)",
+    "url": "https://parttimeindie.itch.io/will-glow-the-wisp",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2026-12-11T10:38:44Z",
+    "end_at": "2027-01-05T23:59:59Z",
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-11T16:08:58Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$2.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/626ffdf25e02f.jpg",
       "is_mobile": false
     }
   },
@@ -340,7 +362,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T15:12:10Z",
+    "fetched_at": "2026-12-11T16:09:05Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -362,7 +384,7 @@
     "end_at": "2026-12-11T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T15:12:04Z",
+    "fetched_at": "2026-12-11T16:09:01Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -384,7 +406,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T15:12:07Z",
+    "fetched_at": "2026-12-11T16:09:04Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -406,7 +428,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T15:12:09Z",
+    "fetched_at": "2026-12-11T16:09:04Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -428,7 +450,7 @@
     "end_at": "2026-12-22T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T15:12:03Z",
+    "fetched_at": "2026-12-11T16:08:59Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
