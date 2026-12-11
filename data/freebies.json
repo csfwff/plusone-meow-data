@@ -10,7 +10,7 @@
     "end_at": "2026-12-14T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-10T07:04:46Z",
+    "fetched_at": "2026-12-11T00:32:00Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -31,7 +31,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-10T07:04:46Z",
+    "fetched_at": "2026-12-11T00:32:00Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -42,24 +42,24 @@
     }
   },
   {
-    "id": "epic-strange-antiquities-e37660",
+    "id": "epic-3879",
     "platform": "epic",
-    "title": "Strange Antiquities",
-    "url": "https://store.epicgames.com/zh-CN/p/strange-antiquities-e37660",
+    "title": "Skull and Bones Deluxe Edition",
+    "url": "https://www.gamerpower.com/open/skull-and-bones-deluxe-edition-epic-games-giveaway",
     "free_type": "keep",
     "status": "active",
-    "start_at": "2026-12-03T16:00:00Z",
-    "end_at": "2026-12-10T16:00:00Z",
-    "source": "epic_api",
-    "confidence": "medium",
-    "fetched_at": "2026-12-10T07:04:38Z",
+    "start_at": "2026-12-10T11:04:49Z",
+    "end_at": "2026-12-17T23:59:00Z",
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-11T00:32:00Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
-      "original_price": "¥ 56.00",
+      "original_price": "$39.99",
       "is_f2p_conversion": false,
       "claim_channel": "manual",
-      "image": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png"
+      "image": "https://www.gamerpower.com/offers/1b/6b1acda17369a.jpg"
     }
   },
   {
@@ -73,7 +73,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-10T07:04:46Z",
+    "fetched_at": "2026-12-11T00:32:00Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -94,7 +94,7 @@
     "end_at": "2026-12-14T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-10T07:04:46Z",
+    "fetched_at": "2026-12-11T00:32:00Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -115,7 +115,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-10T07:04:46Z",
+    "fetched_at": "2026-12-11T00:32:00Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -136,7 +136,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-10T07:04:46Z",
+    "fetched_at": "2026-12-11T00:32:00Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -157,7 +157,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-10T07:04:46Z",
+    "fetched_at": "2026-12-11T00:32:00Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -178,7 +178,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-10T07:04:46Z",
+    "fetched_at": "2026-12-11T00:32:00Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -199,7 +199,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-10T07:04:46Z",
+    "fetched_at": "2026-12-11T00:32:00Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -220,7 +220,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-10T07:04:46Z",
+    "fetched_at": "2026-12-11T00:32:00Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -241,7 +241,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-10T07:04:46Z",
+    "fetched_at": "2026-12-11T00:32:00Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -262,7 +262,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-10T07:04:46Z",
+    "fetched_at": "2026-12-11T00:32:00Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -283,7 +283,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-10T07:04:46Z",
+    "fetched_at": "2026-12-11T00:32:00Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -304,7 +304,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-10T07:04:46Z",
+    "fetched_at": "2026-12-11T00:32:00Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -315,24 +315,24 @@
     }
   },
   {
-    "id": "other-3870",
+    "id": "other-3880",
     "platform": "other",
-    "title": "Hidden around the World",
-    "url": "https://www.gamerpower.com/open/hidden-around-the-world-mobile-giveaway",
+    "title": "Horn",
+    "url": "https://www.gamerpower.com/open/horn-mobile-giveaway",
     "free_type": "unknown",
     "status": "active",
-    "start_at": "2026-12-03T11:10:27Z",
-    "end_at": "2026-12-10T23:59:00Z",
+    "start_at": "2026-12-10T11:19:19Z",
+    "end_at": "2026-12-17T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-10T07:04:46Z",
+    "fetched_at": "2026-12-11T00:32:00Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
-      "original_price": "$2.99",
+      "original_price": "N/A",
       "is_f2p_conversion": false,
       "claim_channel": "manual",
-      "image": "https://www.gamerpower.com/offers/1b/6b119473de1d9.jpg"
+      "image": "https://www.gamerpower.com/offers/1b/6b1ad107b29d4.jpg"
     }
   },
   {
@@ -346,7 +346,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-10T07:04:46Z",
+    "fetched_at": "2026-12-11T00:32:00Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -367,7 +367,7 @@
     "end_at": "2026-12-22T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-10T07:04:46Z",
+    "fetched_at": "2026-12-11T00:32:00Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -388,7 +388,7 @@
     "end_at": "2026-12-11T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-10T07:04:46Z",
+    "fetched_at": "2026-12-11T00:32:00Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -409,7 +409,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-10T07:04:46Z",
+    "fetched_at": "2026-12-11T00:32:00Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -430,7 +430,7 @@
     "end_at": null,
     "source": "keylol",
     "confidence": "low",
-    "fetched_at": "2026-12-10T07:04:44Z",
+    "fetched_at": "2026-12-11T00:31:59Z",
     "extra": {
       "app_id": "1282110",
       "sub_id": null,
@@ -451,7 +451,7 @@
     "end_at": null,
     "source": "keylol",
     "confidence": "low",
-    "fetched_at": "2026-12-10T07:04:43Z",
+    "fetched_at": "2026-12-11T00:31:58Z",
     "extra": {
       "app_id": "1221830",
       "sub_id": null,
