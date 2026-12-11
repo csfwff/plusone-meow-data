@@ -734,7 +734,8 @@ _URL_CACHE: Dict[str, str] = _load_url_cache()
 
 def resolve_store_url(session: requests.Session, url: str, timeout: int = 15) -> str:
     """把跳转链接跟到真实商店页；解析失败就原样返回（不能因此丢条目）。"""
-    if not url or "gamerpower.com" not in url:
+    hosts = ("gamerpower.com", "cheapshark.com")
+    if not url or not any(h in url for h in hosts):
         return url
 
     cached = _URL_CACHE.get(url)
@@ -749,7 +750,7 @@ def resolve_store_url(session: requests.Session, url: str, timeout: int = 15) ->
             resp = session.get(url, allow_redirects=True, timeout=timeout, stream=True)
             final = resp.url or ""
             resp.close()
-        if final and "gamerpower.com" not in final:
+        if final and not any(h in final for h in ("gamerpower.com", "cheapshark.com")):
             _URL_CACHE[url] = final
             return final
     except Exception as exc:  # 网络问题不该让整轮采集失败
@@ -859,7 +860,10 @@ def business_hash(items: List[Dict[str, Any]]) -> str:
     return hashlib.sha256(blob.encode("utf-8")).hexdigest()
 
 
-SOURCE_RANK = {"steam_api": 4, "epic_api": 3, "keylol": 2, "gamerpower": 1}
+# 同一款游戏被多个源同时收录时，谁的数据更可信就用谁的。
+# 注意 GamerPower 排在 CheapShark 之前：它的跳转能解析出**真实商品页**，
+# 而 cheapshark 的 redirect 是浏览器跳转，服务端跟不到（实测）。
+SOURCE_RANK = {"steam_api": 5, "epic_api": 4, "keylol": 3, "gamerpower": 2, "cheapshark": 1}
 
 
 def norm_title(title: str) -> str:
@@ -893,9 +897,14 @@ def merge(*groups: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
     # 跨源标题去重：Epic API 已经给了 Strange Antiquities，GamerPower 就不该再来一条
     deduped: List[Dict[str, Any]] = []
     seen: Dict[str, Dict[str, Any]] = {}
+    def _is_redirect(item: Dict[str, Any]) -> int:
+        """跳转页（gamerpower/cheapshark 自己的链接）排后面：能拿真实商品页就拿。"""
+        url = (item.get("url") or "").lower()
+        return 1 if ("gamerpower.com" in url or "cheapshark.com" in url) else 0
+
     for item in sorted(
         merged.values(),
-        key=lambda i: -SOURCE_RANK.get(i.get("source", ""), 0),
+        key=lambda i: (_is_redirect(i), -SOURCE_RANK.get(i.get("source", ""), 0)),
     ):
         normalized = norm_title(item.get("title", ""))
         if normalized and normalized in seen:
@@ -952,6 +961,108 @@ def write_outputs(out_dir: str, items: List[Dict[str, Any]]) -> Dict[str, str]:
     return {"hash": digest, "changed": "true"}
 
 
+class CheapSharkSource:
+    """
+    聚合源：CheapShark（官方公开 API，无需签名，但要求规范的 User-Agent）。
+
+    它给的是"当前售价 = 0"的条目，并且**自带 storeID 与 steamAppID**：
+    - storeID 直接说明平台，比从文案里猜准得多；
+    - steamAppID 能回查 Steam 中文名，用来满足"中文标题"。
+
+    定位同 GamerPower：线索源——confidence=low、claim_channel=manual，
+    判据仍以点开后的商店页为准。
+    """
+
+    name = "cheapshark"
+    URL = "https://www.cheapshark.com/api/1.0/deals?upperPrice=0&pageSize=60"
+
+    # CheapShark 的 storeID → 我们的平台名（只列我们认识的）
+    STORE_PLATFORM = {
+        "1": "steam",
+        "7": "gog",
+        "15": "fanatical",
+        "25": "epic",
+        "30": "indiegala",
+    }
+    KEEP_PLATFORMS = {"steam", "gog", "epic", "indiegala", "fanatical"}
+
+    def __init__(self, session: requests.Session):
+        self.session = session
+        self._zh_names: Dict[str, Optional[str]] = {}
+
+    def collect(self) -> List[Dict[str, Any]]:
+        data = get_json(self.session, self.URL)
+        if not isinstance(data, list):
+            return []
+        print(f"  cheapshark: 候选 {len(data)} 条")
+        items: List[Dict[str, Any]] = []
+        for deal in data:
+            item = self._build(deal)
+            if item:
+                items.append(item)
+        return items
+
+    def _build(self, deal: Dict[str, Any]) -> Optional[Dict[str, Any]]:
+        sale = str(deal.get("salePrice") or "")
+        if sale not in ("0.00", "0"):
+            return None
+
+        store = str(deal.get("storeID") or "")
+        platform = self.STORE_PLATFORM.get(store)
+        if not platform:
+            return None
+
+        title = (deal.get("title") or "").strip()
+        if not title:
+            return None
+
+        app_id = str(deal.get("steamAppID") or "").strip()
+        zh_name = self._steam_zh_name(app_id) if (platform == "steam" and app_id) else None
+
+        # Steam 有 steamAppID，可以直接拼出规范商品页——比它的 redirect 更可靠
+        # （cheapshark 的 redirect 是浏览器跳转，服务端 HEAD/GET 跟不到）
+        deal_id = deal.get("dealID") or ""
+        if platform == "steam" and app_id:
+            real_url = f"https://store.steampowered.com/app/{app_id}/"
+        else:
+            raw_url = f"https://www.cheapshark.com/redirect?dealID={deal_id}" if deal_id else ""
+            real_url = resolve_store_url(self.session, raw_url)
+
+        return make_item(
+            platform=platform,
+            uid=f"{store}-{deal.get('gameID') or deal_id}",
+            title=zh_name or title,
+            url=real_url,
+            free_type="keep" if platform in self.KEEP_PLATFORMS else "unknown",
+            source=self.name,
+            confidence="low",
+            claim_channel="manual",
+            original_price=(
+                f"{deal.get('normalPrice')} USD" if deal.get("normalPrice") else None
+            ),
+            image=deal.get("thumb"),
+        )
+
+    def _steam_zh_name(self, app_id: str) -> Optional[str]:
+        """Steam 的 schinese 名称；查过一次就记住，避免重复请求。"""
+        if app_id in self._zh_names:
+            return self._zh_names[app_id]
+        name: Optional[str] = None
+        try:
+            payload = get_json(
+                self.session,
+                f"https://store.steampowered.com/api/appdetails"
+                f"?appids={app_id}&cc=cn&l=schinese",
+            )
+            node = (payload or {}).get(app_id) or {}
+            if node.get("success"):
+                name = ((node.get("data") or {}).get("name") or "").strip() or None
+        except Exception:  # noqa: BLE001  查不到就用原名
+            name = None
+        self._zh_names[app_id] = name
+        return name
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="喜加一喵采集端")
     parser.add_argument("--out", default="data", help="输出目录")
@@ -960,6 +1071,10 @@ def main() -> int:
     args = parser.parse_args()
 
     session = requests.Session()
+    # CheapShark 明确要求可识别的 UA，否则直接 400
+    session.headers.update(
+        {"User-Agent": "PlusOneMeow/1.0 (+https://github.com/csfwff/plusone-meow-data)"}
+    )
 
     # 顺序有讲究：Epic 一手源先跑，它给出的标题用来过滤聚合源里的 Epic 条目
     results: List[List[Dict[str, Any]]] = []
@@ -988,6 +1103,9 @@ def main() -> int:
                 lambda: GamerPowerSource(session, epic_titles if epic_items else None).collect(),
             ),
         )
+
+    if not args.only or args.only == "cheapshark":
+        results.append(run("cheapshark", lambda: CheapSharkSource(session).collect()))
 
     items = mark_expired(merge(*results), now_utc())
 

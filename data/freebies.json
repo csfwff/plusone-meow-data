@@ -1,5 +1,27 @@
 [
   {
+    "id": "epic-25-318483",
+    "platform": "epic",
+    "title": "Dying Light: The Beast - Action Hero Essentials",
+    "url": "https://www.cheapshark.com/redirect?dealID=6hFDR4Hd44%2F4EA%2FfcS8JY4Y7p0FXzngu126sKjVHrwE%3D",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": null,
+    "end_at": null,
+    "source": "cheapshark",
+    "confidence": "low",
+    "fetched_at": "2026-12-11T14:45:03Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "9.99 USD",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://cdn1.epicgames.com/spt-assets/de233d312aff40918d6969f476912143/dying-light-the-beast-1fbao.jpg",
+      "is_mobile": false
+    }
+  },
+  {
     "id": "epic-3880",
     "platform": "epic",
     "title": "Horn",
@@ -10,7 +32,7 @@
     "end_at": "2026-12-17T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T05:18:33Z",
+    "fetched_at": "2026-12-11T14:44:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -32,7 +54,7 @@
     "end_at": "2026-12-14T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T05:18:33Z",
+    "fetched_at": "2026-12-11T14:44:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -54,7 +76,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T05:18:33Z",
+    "fetched_at": "2026-12-11T14:44:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -76,7 +98,7 @@
     "end_at": "2026-12-17T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T05:18:33Z",
+    "fetched_at": "2026-12-11T14:44:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -98,7 +120,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T05:18:33Z",
+    "fetched_at": "2026-12-11T14:44:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -120,7 +142,7 @@
     "end_at": "2026-12-14T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T05:18:33Z",
+    "fetched_at": "2026-12-11T14:44:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -142,7 +164,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T05:18:33Z",
+    "fetched_at": "2026-12-11T14:44:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -164,7 +186,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T05:18:33Z",
+    "fetched_at": "2026-12-11T14:44:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -186,7 +208,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T05:18:33Z",
+    "fetched_at": "2026-12-11T14:44:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -208,7 +230,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T05:18:33Z",
+    "fetched_at": "2026-12-11T14:44:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -230,7 +252,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T05:18:33Z",
+    "fetched_at": "2026-12-11T14:44:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -252,7 +274,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T05:18:33Z",
+    "fetched_at": "2026-12-11T14:44:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -274,7 +296,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T05:18:33Z",
+    "fetched_at": "2026-12-11T14:44:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -296,7 +318,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T05:18:33Z",
+    "fetched_at": "2026-12-11T14:44:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -318,7 +340,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T05:18:33Z",
+    "fetched_at": "2026-12-11T14:44:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -340,7 +362,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T05:18:33Z",
+    "fetched_at": "2026-12-11T14:44:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -362,7 +384,7 @@
     "end_at": "2026-12-11T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T05:18:33Z",
+    "fetched_at": "2026-12-11T14:44:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -384,7 +406,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T05:18:33Z",
+    "fetched_at": "2026-12-11T14:44:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -392,28 +414,6 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/6a59119a8eb8d.jpg",
-      "is_mobile": false
-    }
-  },
-  {
-    "id": "steam-1221830",
-    "platform": "steam",
-    "title": "Farmer Pug Dash",
-    "url": "https://store.steampowered.com/app/1221830/",
-    "free_type": "keep",
-    "status": "active",
-    "start_at": null,
-    "end_at": null,
-    "source": "keylol",
-    "confidence": "low",
-    "fetched_at": "2026-12-11T05:18:32Z",
-    "extra": {
-      "app_id": "1221830",
-      "sub_id": null,
-      "original_price": null,
-      "is_f2p_conversion": true,
-      "claim_channel": "page",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1221830/header.jpg?t=1796672194",
       "is_mobile": false
     }
   },
@@ -428,7 +428,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T05:18:33Z",
+    "fetched_at": "2026-12-11T14:44:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -450,7 +450,7 @@
     "end_at": "2026-12-22T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T05:18:33Z",
+    "fetched_at": "2026-12-11T14:44:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
