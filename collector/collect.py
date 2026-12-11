@@ -769,6 +769,7 @@ _HOST_PLATFORMS = (
     ("itch.io", "itch"),
     ("indiegala.com", "indiegala"),
     ("fanatical.com", "fanatical"),
+    ("onstove.com", "stove"),
     ("fab.com", "fab"),
 )
 
