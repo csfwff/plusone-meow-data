@@ -618,6 +618,7 @@ class GamerPowerSource:
             item = self._build(entry)
             if item:
                 items.append(item)
+        _save_url_cache(_URL_CACHE)
         return items
 
     def _build(self, entry: Dict[str, Any]) -> Optional[Dict[str, Any]]:
@@ -663,11 +664,24 @@ class GamerPowerSource:
         if not uid:
             return None
 
+        # 跟一次跳转，存真实商店页（结果有文件缓存，不会每轮重复请求）
+        raw_url = entry.get("open_giveaway_url") or entry.get("gamerpower_url") or ""
+        real_url = resolve_store_url(self.session, raw_url)
+
+        # 平台以真实域名优先：GamerPower 的 platforms 文案经常不写门店名
+        by_host = platform_from_url(real_url)
+        if by_host:
+            platform = by_host
+
+        # 跳过去只是商店首页/落地页时，链接没有价值，保留原始链接
+        if real_url != raw_url and not looks_like_product_page(real_url, platform):
+            real_url = raw_url
+
         return make_item(
             platform=platform,
             uid=uid,
             title=cleaned_title,
-            url=entry.get("open_giveaway_url") or entry.get("gamerpower_url") or "",
+            url=real_url,
             free_type=free_type,
             source=self.name,
             confidence="low",
@@ -677,6 +691,114 @@ class GamerPowerSource:
             original_price=(entry.get("worth") or "").strip() or None,
             image=entry.get("image") or entry.get("thumbnail"),
         )
+
+
+# ------------------------------------------------------- 跳转链接解析（GamerPower）
+#
+# GamerPower 的 `open_giveaway_url` 是它自己的跳转页（gamerpower.com/open/...），
+# 真正的商店页要靠 301 跟出来。以前把这个链接原样写进数据，带来两个问题：
+#   1. App 每次打开都要多跳一次，慢；
+#   2. **Epic 条目的 slug 解析不出来**（URL 是 gamerpower 的），
+#      领取页里"自动领取"按钮会消失（真机反馈过）。
+# 所以在采集端一次性跟到底，数据里存真实商店地址；结果缓存到文件，避免每轮重复请求。
+
+URL_CACHE_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".url_cache.json")
+
+
+def _load_url_cache() -> Dict[str, str]:
+    try:
+        with open(URL_CACHE_PATH, encoding="utf-8") as f:
+            data = json.load(f)
+            return data if isinstance(data, dict) else {}
+    except (OSError, ValueError):
+        return {}
+
+
+def _save_url_cache(cache: Dict[str, str]) -> None:
+    try:
+        with open(URL_CACHE_PATH, "w", encoding="utf-8") as f:
+            json.dump(cache, f, ensure_ascii=False, indent=0, sort_keys=True)
+    except OSError:
+        pass
+
+
+_URL_CACHE: Dict[str, str] = _load_url_cache()
+
+
+def resolve_store_url(session: requests.Session, url: str, timeout: int = 15) -> str:
+    """把跳转链接跟到真实商店页；解析失败就原样返回（不能因此丢条目）。"""
+    if not url or "gamerpower.com" not in url:
+        return url
+
+    cached = _URL_CACHE.get(url)
+    if cached:
+        return cached
+
+    try:
+        # HEAD 更省流量；个别站点不支持 HEAD，退化成 GET（只要头部，读完立刻关）
+        resp = session.head(url, allow_redirects=True, timeout=timeout)
+        final = resp.url or ""
+        if not final or final == url or "gamerpower.com" in final:
+            resp = session.get(url, allow_redirects=True, timeout=timeout, stream=True)
+            final = resp.url or ""
+            resp.close()
+        if final and "gamerpower.com" not in final:
+            _URL_CACHE[url] = final
+            return final
+    except Exception as exc:  # 网络问题不该让整轮采集失败
+        print(f"  gamerpower: 解析跳转失败 {url}: {exc}")
+    return url
+
+
+# 真实域名比 GamerPower 的 `platforms` 文案可靠：它能直接说明"页面到底在谁家"。
+# 例：Horn 的 platforms 写着别的，跳转后落在 store.epicgames.com，就该是 epic。
+_HOST_PLATFORMS = (
+    ("store.epicgames.com", "epic"),
+    ("epicgames.com", "epic"),
+    ("store.steampowered.com", "steam"),
+    ("steamcommunity.com", "steam"),
+    ("steampowered.com", "steam"),
+    ("gog.com", "gog"),
+    ("itch.io", "itch"),
+    ("indiegala.com", "indiegala"),
+    ("fanatical.com", "fanatical"),
+    ("fab.com", "fab"),
+)
+
+
+def platform_from_url(url: str) -> Optional[str]:
+    """按真实地址判断平台；认不出返回 None（调用方保留原判断）。"""
+    lowered = (url or "").lower()
+    for host, platform in _HOST_PLATFORMS:
+        if host in lowered:
+            return platform
+    return None
+
+
+def looks_like_product_page(url: str, platform: str) -> bool:
+    """
+    真实地址是不是**那个游戏**的页面，而不只是商店首页/落地页。
+    例：Horn 的跳转落在 `store.epicgames.com/mobile`，那不是商品页，
+    存下来等于给用户一个没用的链接——这种情况宁可保留原始链接。
+    """
+    from urllib.parse import urlparse
+
+    parsed = urlparse(url or "")
+    lowered = (url or "").lower()
+    path = (parsed.path or "").strip("/")
+
+    if platform == "steam":
+        return "/app/" in lowered
+    if platform == "epic":
+        return "/p/" in lowered
+    if platform == "gog":
+        return "/game/" in lowered
+    if platform == "itch":
+        # 形如 https://garagemonke.itch.io/rulebound：子域是作者，路径是游戏
+        return parsed.netloc.lower().endswith("itch.io") and bool(path)
+    if platform == "indiegala":
+        return parsed.netloc.lower().endswith("indiegala.com") and bool(path)
+    return True
 
 
 RE_GP_PARENS = re.compile(r"\s*[\(\[](?P<inner>[^\)\]]*)[\)\]]", re.IGNORECASE)
