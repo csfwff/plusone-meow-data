@@ -210,6 +210,7 @@ def make_item(
     original_price: Optional[str] = None,
     is_f2p_conversion: bool = False,
     image: Optional[str] = None,
+    is_mobile: bool = False,
 ) -> Dict[str, Any]:
     return {
         "id": f"{platform}-{uid}",
@@ -230,6 +231,7 @@ def make_item(
             "is_f2p_conversion": is_f2p_conversion,
             "claim_channel": claim_channel,
             "image": image,
+            "is_mobile": is_mobile,
         },
     }
 
@@ -654,6 +656,10 @@ class GamerPowerSource:
         # freeGamesPromotions 不会返回它们；一刀切会误杀真数据。
         # 与 Epic 每周免费重复的条目，靠 merge() 的标题去重解决（一手源优先）。
 
+        # 手游赠品：GamerPower 的 platforms 会写 "Android, iOS"。
+        # 这类只能在 Epic 移动端领取，WebView 里点不出结果（Horn 就是这种）。
+        is_mobile = any(k in lowered for k in ("android", "ios")) or "(mobile)" in text
+
         if any(store in text for store in self.KEY_STORES) or "key" in text:
             free_type = "key"
         elif platform in ("epic", "steam", "gog", "itch"):
@@ -690,6 +696,7 @@ class GamerPowerSource:
             end_at=_parse_dt(entry.get("end_date")),
             original_price=(entry.get("worth") or "").strip() or None,
             image=entry.get("image") or entry.get("thumbnail"),
+            is_mobile=is_mobile,
         )
 
 
