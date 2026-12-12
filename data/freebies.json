@@ -10,7 +10,7 @@
     "end_at": "2026-12-17T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T16:08:58Z",
+    "fetched_at": "2026-12-12T08:22:34Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -32,7 +32,7 @@
     "end_at": "2026-12-14T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T16:09:01Z",
+    "fetched_at": "2026-12-12T08:22:36Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -54,7 +54,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T16:09:00Z",
+    "fetched_at": "2026-12-12T08:22:35Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -76,7 +76,7 @@
     "end_at": "2026-12-17T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T16:08:58Z",
+    "fetched_at": "2026-12-12T08:22:34Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -91,14 +91,14 @@
     "id": "epic-3876",
     "platform": "epic",
     "title": "Wondering Heart",
-    "url": "https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway",
+    "url": "https://store.epicgames.com/p/wondering-heart-411758",
     "free_type": "keep",
     "status": "active",
     "start_at": "2026-12-09T20:50:37Z",
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T16:09:01Z",
+    "fetched_at": "2026-12-12T08:22:35Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -120,7 +120,7 @@
     "end_at": "2026-12-14T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T16:09:01Z",
+    "fetched_at": "2026-12-12T08:22:35Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -142,7 +142,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T16:09:03Z",
+    "fetched_at": "2026-12-12T08:22:37Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -164,7 +164,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T16:09:03Z",
+    "fetched_at": "2026-12-12T08:22:39Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -186,7 +186,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T16:09:03Z",
+    "fetched_at": "2026-12-12T08:22:37Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -208,7 +208,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T16:09:03Z",
+    "fetched_at": "2026-12-12T08:22:37Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -230,7 +230,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T16:09:03Z",
+    "fetched_at": "2026-12-12T08:22:39Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -252,7 +252,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T16:09:02Z",
+    "fetched_at": "2026-12-12T08:22:37Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -274,7 +274,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T16:09:02Z",
+    "fetched_at": "2026-12-12T08:22:36Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -296,7 +296,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T16:09:05Z",
+    "fetched_at": "2026-12-12T08:22:42Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -318,7 +318,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T16:09:02Z",
+    "fetched_at": "2026-12-12T08:22:36Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -340,7 +340,7 @@
     "end_at": "2027-01-05T23:59:59Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T16:08:58Z",
+    "fetched_at": "2026-12-12T08:22:34Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -362,7 +362,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T16:09:05Z",
+    "fetched_at": "2026-12-12T08:22:41Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -370,28 +370,6 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/689aece93310e.jpg",
-      "is_mobile": false
-    }
-  },
-  {
-    "id": "steam-1302",
-    "platform": "steam",
-    "title": "Call of Juarez: Gunslinger",
-    "url": "https://store.steampowered.com/agecheck/app/204450/",
-    "free_type": "keep",
-    "status": "active",
-    "start_at": "2026-12-09T13:10:38Z",
-    "end_at": "2026-12-11T23:59:00Z",
-    "source": "gamerpower",
-    "confidence": "low",
-    "fetched_at": "2026-12-11T16:09:01Z",
-    "extra": {
-      "app_id": null,
-      "sub_id": null,
-      "original_price": "$14.99",
-      "is_f2p_conversion": false,
-      "claim_channel": "manual",
-      "image": "https://www.gamerpower.com/offers/1b/61b24798b4c85.jpg",
       "is_mobile": false
     }
   },
@@ -406,7 +384,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T16:09:04Z",
+    "fetched_at": "2026-12-12T08:22:39Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -428,7 +406,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T16:09:04Z",
+    "fetched_at": "2026-12-12T08:22:40Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -450,7 +428,7 @@
     "end_at": "2026-12-22T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-11T16:08:59Z",
+    "fetched_at": "2026-12-12T08:22:35Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
