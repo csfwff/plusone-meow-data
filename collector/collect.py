@@ -881,7 +881,7 @@ def business_hash(items: List[Dict[str, Any]]) -> str:
 # 同一款游戏被多个源同时收录时，谁的数据更可信就用谁的。
 # 注意 GamerPower 排在 CheapShark 之前：它的跳转能解析出**真实商品页**，
 # 而 cheapshark 的 redirect 是浏览器跳转，服务端跟不到（实测）。
-SOURCE_RANK = {"steam_api": 7, "epic_api": 6, "fab_api": 5, "unity_api": 5, "keylol": 3, "gamerpower": 2, "cheapshark": 1}
+SOURCE_RANK = {"steam_api": 9, "epic_api": 8, "fab_api": 7, "unity_api": 7, "ubisoft_api": 7, "microsoft_api": 6, "keylol": 3, "gamerpower": 2, "cheapshark": 1}
 
 
 def norm_title(title: str) -> str:
@@ -1241,6 +1241,207 @@ class UnitySource:
         except Exception:  # noqa: BLE001
             return None
 
+class UbisoftSource:
+    """
+    一手源：Ubisoft 的免费赠品页 https://www.ubisoft.com/en-us/games/free
+
+    页面把数据塞在 `window.__PRELOADED_STATE__` 里。赠品和"试玩"共用一个类型，
+    所以过滤必须严格（照参考实现）：
+      placement == freeevents、type ∈ {gametrial, giveaway}、有 register.ubisoft.com 链接、
+      标题不含 trial/demo/beta/free week/early access、截止时间在未来且不超过 90 天。
+    """
+
+    name = "ubisoft_api"
+    URL = "https://www.ubisoft.com/en-us/games/free"
+    STATE_MARKER = "window.__PRELOADED_STATE__ = "
+    FEED_PLACEMENT = "freeevents"
+    GIVEAWAY_TYPES = ("gametrial", "giveaway")
+    SKIP_TOKENS = ("trial", "demo", "beta", "free week", "early access", "test server", "playtest")
+    MAX_WINDOW_DAYS = 90
+    CLAIM_HOST = "register.ubisoft.com"
+
+    def __init__(self, session: requests.Session):
+        self.session = session
+
+    def collect(self) -> List[Dict[str, Any]]:
+        try:
+            resp = self.session.get(
+                self.URL, timeout=30, headers={"Accept-Language": "en-US,en;q=0.9"}
+            )
+            resp.raise_for_status()
+            html = resp.text
+        except Exception as exc:  # noqa: BLE001
+            print(f"  ubisoft: 页面取不到：{exc}")
+            return []
+
+        state = self._extract_state(html)
+        entries = self._news_entries(state)
+        if not entries:
+            print("  ubisoft: 页面里没有 feed 数据")
+            return []
+
+        now = now_utc()
+        items: List[Dict[str, Any]] = []
+        skipped = 0
+        for entry in entries:
+            reason = self._reject_reason(entry, now)
+            if reason:
+                skipped += 1
+                continue
+            url = self._claim_link(entry)
+            slug = self._slug(url)
+            items.append(
+                make_item(
+                    platform="ubisoft",
+                    uid=slug or str(entry.get("title")),
+                    title=str(entry.get("title") or "Ubisoft giveaway").strip(),
+                    url=url,
+                    free_type="keep",
+                    source=self.name,
+                    confidence="high",
+                    claim_channel="manual",
+                    end_at=_parse_dt(entry.get("expirationDate")),
+                )
+            )
+        print(f"  ubisoft: 候选 {len(entries)} 条，收录 {len(items)} 条，过滤 {skipped} 条")
+        return items
+
+    def _extract_state(self, html: str) -> Dict[str, Any]:
+        if self.STATE_MARKER not in html:
+            return {}
+        start = html.index(self.STATE_MARKER) + len(self.STATE_MARKER)
+        end = html.find("</script>", start)
+        if end == -1:
+            return {}
+        try:
+            return json.loads(html[start:end].rstrip().rstrip(";"))
+        except Exception:  # noqa: BLE001
+            return {}
+
+    def _news_entries(self, state: Dict[str, Any]) -> List[Dict[str, Any]]:
+        blocks = state.get("NewsPersonalization") or {}
+        if not isinstance(blocks, dict):
+            return []
+        seen: Dict[str, Dict[str, Any]] = {}
+        for block in blocks.values():
+            for entry in ((block or {}).get("data") or {}).get("news") or []:
+                if isinstance(entry, dict):
+                    seen.setdefault(str(entry.get("newsId") or entry.get("title")), entry)
+        return list(seen.values())
+
+    def _claim_link(self, entry: Dict[str, Any]) -> str:
+        for link in entry.get("links") or []:
+            param = (link or {}).get("param") or ""
+            if self.CLAIM_HOST in param:
+                return param
+        return ""
+
+    def _slug(self, url: str) -> str:
+        path = url.split("?")[0].rstrip("/")
+        parts = [p for p in path.split("/") if p]
+        return parts[-1] if parts else ""
+
+    def _reject_reason(self, entry: Dict[str, Any], now) -> str:
+        if entry.get("placement") != self.FEED_PLACEMENT:
+            return "placement"
+        if str(entry.get("type") or "").strip().lower() not in self.GIVEAWAY_TYPES:
+            return "type"
+        url = self._claim_link(entry)
+        if not url:
+            return "no claim link"
+        haystack = f"{entry.get('title') or ''} {self._slug(url)}".lower()
+        if any(token in haystack for token in self.SKIP_TOKENS):
+            return "trial-like name"
+        ends = _parse_dt(entry.get("expirationDate"))
+        if not ends:
+            return "no end date"
+        if ends <= now:
+            return "ended"
+        if (ends - now).days > self.MAX_WINDOW_DAYS:
+            return "end date too far"
+        starts = _parse_dt(entry.get("publicationDate"))
+        if starts and starts > now:
+            return "not started"
+        return ""
+
+
+class MicrosoftSource:
+    """
+    微软商店没有"免费列表"接口，只能**验证**：
+    拿 GamerPower 里落在 microsoft.com / xbox.com 的条目，用商店价格接口核对
+    `msrp > 0 且 price == 0`（`Included` 是 Game Pass，免费游戏是标价 0，都不算赠品）。
+
+    接口：https://storeedgefd.dsx.mp.microsoft.com/v9.0/products/{12位商品ID}
+    """
+
+    name = "microsoft_api"
+    API = "https://storeedgefd.dsx.mp.microsoft.com/v9.0/products/{pid}"
+    HOSTS = ("microsoft.com", "xbox.com")
+
+    def __init__(self, session: requests.Session):
+        self.session = session
+
+    def verify(self, items: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+        """把命中微软域名、且确实"原价>0 现价 0"的条目升级成 platform=microsoft。"""
+        out: List[Dict[str, Any]] = []
+        for item in items:
+            url = item.get("url") or ""
+            if not any(h in url for h in self.HOSTS):
+                continue
+            pid = self._product_id(url)
+            if not pid:
+                continue
+            product = self._product(pid)
+            if not product:
+                continue
+            if not self._free_to_keep(product):
+                continue
+            item["platform"] = "microsoft"
+            item["source"] = self.name
+            item["confidence"] = "high"
+            item["free_type"] = "keep"
+            out.append(item)
+            print(f"  microsoft: 确认赠品 {product.get('title') or item.get('title')}")
+        return out
+
+    def _product_id(self, url: str) -> str:
+        path = url.split("?")[0].split("#")[0]
+        for part in reversed(path.strip("/").split("/")):
+            # 商店 ID 是 12 位数字+大写字母，例如 9NKX70BBCDRN
+            if len(part) == 12 and part.isalnum() and part.upper() == part:
+                return part
+        return ""
+
+    def _product(self, pid: str) -> Dict[str, Any]:
+        try:
+            data = get_json(
+                self.session,
+                self.API.format(pid=pid),
+                params={"market": "US", "locale": "en-us", "deviceFamily": "Windows.Xbox"},
+            )
+        except Exception as exc:  # noqa: BLE001
+            print(f"  microsoft: 查价失败 {pid}: {exc}")
+            return {}
+        body = (data or {}).get("Payload") or {}
+        sku = ((body.get("SkusSummary") or [{}])[0]) or {}
+        return {
+            "title": body.get("Title") or "",
+            "price": body.get("Price"),
+            "msrp": body.get("MSRP", sku.get("MSRP")),
+            "display_price": body.get("DisplayPrice") or "",
+        }
+
+    @staticmethod
+    def _free_to_keep(product: Dict[str, Any]) -> bool:
+        if str(product.get("display_price") or "").strip().lower() == "included":
+            return False
+        try:
+            msrp = float(product.get("msrp"))
+            price = float(product.get("price"))
+        except (TypeError, ValueError):
+            return False
+        return msrp > 0 and price == 0
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="喜加一喵采集端")
     parser.add_argument("--out", default="data", help="输出目录")
@@ -1288,6 +1489,12 @@ def main() -> int:
         results.append(run("fab", lambda: FabSource(session).collect()))
     if not args.only or args.only == "unity":
         results.append(run("unity", lambda: UnitySource(session).collect()))
+    if not args.only or args.only == "ubisoft":
+        results.append(run("ubisoft", lambda: UbisoftSource(session).collect()))
+    if not args.only or args.only == "microsoft":
+        # 微软没有免费列表，只能对已抓到的条目做价格核对
+        gp_items = results[-1] if results else []
+        results.append(run("microsoft", lambda: MicrosoftSource(session).verify(gp_items)))
 
     items = mark_expired(merge(*results), now_utc())
 
