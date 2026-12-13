@@ -10,7 +10,7 @@
     "end_at": "2026-12-17T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-13T02:35:13Z",
+    "fetched_at": "2026-12-13T02:58:50Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -18,7 +18,8 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/6b1ad107b29d4.jpg",
-      "is_mobile": true
+      "is_mobile": true,
+      "coupon": null
     }
   },
   {
@@ -32,7 +33,7 @@
     "end_at": "2026-12-14T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-13T02:35:13Z",
+    "fetched_at": "2026-12-13T02:58:50Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -40,7 +41,8 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/6b16dd6860538.jpg",
-      "is_mobile": false
+      "is_mobile": false,
+      "coupon": null
     }
   },
   {
@@ -54,7 +56,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-13T02:35:13Z",
+    "fetched_at": "2026-12-13T02:58:50Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -62,7 +64,8 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/6b1a077733ee3.jpg",
-      "is_mobile": false
+      "is_mobile": false,
+      "coupon": null
     }
   },
   {
@@ -76,7 +79,7 @@
     "end_at": "2026-12-17T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-13T02:35:13Z",
+    "fetched_at": "2026-12-13T02:58:50Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -84,7 +87,8 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/6b1acda17369a.jpg",
-      "is_mobile": false
+      "is_mobile": false,
+      "coupon": null
     }
   },
   {
@@ -98,7 +102,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-13T02:35:13Z",
+    "fetched_at": "2026-12-13T02:58:50Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -106,7 +110,8 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/6b1a056d75138.jpg",
-      "is_mobile": false
+      "is_mobile": false,
+      "coupon": null
     }
   },
   {
@@ -120,7 +125,7 @@
     "end_at": "2026-12-14T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-13T02:35:13Z",
+    "fetched_at": "2026-12-13T02:58:50Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -128,7 +133,8 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/6b16def33d391.jpg",
-      "is_mobile": false
+      "is_mobile": false,
+      "coupon": null
     }
   },
   {
@@ -142,7 +148,7 @@
     "end_at": "2026-12-15T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-13T02:35:20Z",
+    "fetched_at": "2026-12-13T02:58:57Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -150,7 +156,8 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://media.fab.com/image_previews/gallery_images/e59947d0-f90e-4a1e-b2a2-8f42a828d089/a2b0d864-b7bf-486b-a087-f98b68dbc05f.jpg",
-      "is_mobile": false
+      "is_mobile": false,
+      "coupon": null
     }
   },
   {
@@ -164,7 +171,7 @@
     "end_at": "2026-12-15T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-13T02:35:20Z",
+    "fetched_at": "2026-12-13T02:58:57Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -172,7 +179,8 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://media.fab.com/image_previews/gallery_images/ba3c6c4c-b008-4aa1-96e4-e0dd846f9473/a2df5e13-78ea-4014-b416-fd797261d7b9.jpg",
-      "is_mobile": false
+      "is_mobile": false,
+      "coupon": null
     }
   },
   {
@@ -186,7 +194,7 @@
     "end_at": "2026-12-15T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-13T02:35:20Z",
+    "fetched_at": "2026-12-13T02:58:57Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -194,7 +202,8 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://media.fab.com/image_previews/gallery_images/481e3c40-ad92-4a1b-9a36-991e767496ca/72e64eea-5a69-4d94-b1c3-db1f98f41c59.jpg",
-      "is_mobile": false
+      "is_mobile": false,
+      "coupon": null
     }
   },
   {
@@ -208,7 +217,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-13T02:35:13Z",
+    "fetched_at": "2026-12-13T02:58:50Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -216,7 +225,8 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/69024dade7c16.jpg",
-      "is_mobile": false
+      "is_mobile": false,
+      "coupon": null
     }
   },
   {
@@ -230,7 +240,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-13T02:35:13Z",
+    "fetched_at": "2026-12-13T02:58:50Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -238,7 +248,8 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/68efabd65f913.jpg",
-      "is_mobile": false
+      "is_mobile": false,
+      "coupon": null
     }
   },
   {
@@ -252,7 +263,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-13T02:35:13Z",
+    "fetched_at": "2026-12-13T02:58:50Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -260,7 +271,8 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/68f40b259de93.jpg",
-      "is_mobile": false
+      "is_mobile": false,
+      "coupon": null
     }
   },
   {
@@ -274,7 +286,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-13T02:35:13Z",
+    "fetched_at": "2026-12-13T02:58:50Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -282,7 +294,8 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/68f91bd81c328.jpg",
-      "is_mobile": false
+      "is_mobile": false,
+      "coupon": null
     }
   },
   {
@@ -296,7 +309,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-13T02:35:13Z",
+    "fetched_at": "2026-12-13T02:58:50Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -304,7 +317,8 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/68e6513c31514.jpg",
-      "is_mobile": false
+      "is_mobile": false,
+      "coupon": null
     }
   },
   {
@@ -318,7 +332,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-13T02:35:13Z",
+    "fetched_at": "2026-12-13T02:58:50Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -326,7 +340,8 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/69061997da81d.jpg",
-      "is_mobile": false
+      "is_mobile": false,
+      "coupon": null
     }
   },
   {
@@ -340,7 +355,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-13T02:35:13Z",
+    "fetched_at": "2026-12-13T02:58:50Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -348,7 +363,8 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/68fcca241e9d0.jpg",
-      "is_mobile": false
+      "is_mobile": false,
+      "coupon": null
     }
   },
   {
@@ -362,7 +378,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-13T02:35:13Z",
+    "fetched_at": "2026-12-13T02:58:50Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -370,7 +386,8 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/63c6f67bb9c8b.jpg",
-      "is_mobile": false
+      "is_mobile": false,
+      "coupon": null
     }
   },
   {
@@ -384,7 +401,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-13T02:35:13Z",
+    "fetched_at": "2026-12-13T02:58:50Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -392,7 +409,8 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
-      "is_mobile": false
+      "is_mobile": false,
+      "coupon": null
     }
   },
   {
@@ -406,7 +424,7 @@
     "end_at": "2027-01-05T23:59:59Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-13T02:35:13Z",
+    "fetched_at": "2026-12-13T02:58:50Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -414,7 +432,8 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/626ffdf25e02f.jpg",
-      "is_mobile": false
+      "is_mobile": false,
+      "coupon": null
     }
   },
   {
@@ -428,7 +447,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-13T02:35:13Z",
+    "fetched_at": "2026-12-13T02:58:50Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -436,7 +455,8 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/689aece93310e.jpg",
-      "is_mobile": false
+      "is_mobile": false,
+      "coupon": null
     }
   },
   {
@@ -450,7 +470,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-13T02:35:13Z",
+    "fetched_at": "2026-12-13T02:58:50Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -458,7 +478,8 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/6a59119a8eb8d.jpg",
-      "is_mobile": false
+      "is_mobile": false,
+      "coupon": null
     }
   },
   {
@@ -472,7 +493,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-13T02:35:13Z",
+    "fetched_at": "2026-12-13T02:58:50Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -480,7 +501,8 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/69567c4ee0fa3.jpg",
-      "is_mobile": false
+      "is_mobile": false,
+      "coupon": null
     }
   },
   {
@@ -494,7 +516,7 @@
     "end_at": "2026-12-22T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-13T02:35:13Z",
+    "fetched_at": "2026-12-13T02:58:50Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -502,7 +524,31 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/6b1a0b99b867e.jpg",
-      "is_mobile": false
+      "is_mobile": false,
+      "coupon": null
+    }
+  },
+  {
+    "id": "unity-aar-horror-sfx-pack-278809",
+    "platform": "unity",
+    "title": "AAR Horror SFX Pack",
+    "url": "https://assetstore.unity.com/packages/audio/sound-fx/aar-horror-sfx-pack-278809",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": null,
+    "end_at": null,
+    "source": "unity_api",
+    "confidence": "high",
+    "fetched_at": "2026-12-13T02:58:59Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": null,
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://assetstorev1-prd-cdn.unity3d.com/key-image/4f7704a9-c013-4575-b2cd-e01d9fd07a05.jpg?v=1",
+      "is_mobile": false,
+      "coupon": "AUDIOALCHEMYROOM"
     }
   }
 ]

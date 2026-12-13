@@ -211,6 +211,7 @@ def make_item(
     is_f2p_conversion: bool = False,
     image: Optional[str] = None,
     is_mobile: bool = False,
+    coupon: Optional[str] = None,
 ) -> Dict[str, Any]:
     return {
         "id": f"{platform}-{uid}",
@@ -232,6 +233,8 @@ def make_item(
             "claim_channel": claim_channel,
             "image": image,
             "is_mobile": is_mobile,
+            # Unity 这类"必须输入当周优惠码才 0 元"的条目，把码带出来给用户看
+            "coupon": coupon,
         },
     }
 
@@ -878,7 +881,7 @@ def business_hash(items: List[Dict[str, Any]]) -> str:
 # 同一款游戏被多个源同时收录时，谁的数据更可信就用谁的。
 # 注意 GamerPower 排在 CheapShark 之前：它的跳转能解析出**真实商品页**，
 # 而 cheapshark 的 redirect 是浏览器跳转，服务端跟不到（实测）。
-SOURCE_RANK = {"steam_api": 6, "epic_api": 5, "fab_api": 4, "keylol": 3, "gamerpower": 2, "cheapshark": 1}
+SOURCE_RANK = {"steam_api": 7, "epic_api": 6, "fab_api": 5, "unity_api": 5, "keylol": 3, "gamerpower": 2, "cheapshark": 1}
 
 
 def norm_title(title: str) -> str:
@@ -1155,6 +1158,89 @@ def _fab_image(listing: Dict[str, Any]) -> Optional[str]:
             return by_width[width]
     return next(iter(by_width.values()), None)
 
+class UnitySource:
+    """
+    一手源：Unity Asset Store 的「Publisher of the Week」（每周一个发行商全场免费）。
+
+    页面是**服务端渲染**的，直接解析即可：https://assetstore.unity.com/publisher-sale
+    判据必须三件齐备（照参考实现的思路）：当周优惠码 + 赠品标题 + 「free gift」的包链接。
+    只看到"价格 0"不算——这个活动是**靠优惠码**把价格打到 0 的。
+
+    领取不自动化：它的结算走 pay.unity.com，需要完整账单信息 + 优惠码，
+    一旦码失效「Pay now」仍然可按，**有付错钱的风险**。所以只给数据 + 优惠码，让人自己下单。
+    """
+
+    name = "unity_api"
+    URL = "https://assetstore.unity.com/publisher-sale"
+    BASE = "https://assetstore.unity.com"
+
+    COUPON_RE = re.compile(r"coupon code\s+([A-Z0-9][A-Z0-9_-]{3,24})", re.I)
+    NAME_RE = re.compile(r"PUBLISHER ASSET GIVEAWAY\s+(.+?)\s+Add this week", re.I)
+    LINK_RE = re.compile(r"<a[^>]+href=\"([^\"]*?/packages/[^\"]+)\"[^>]*>(.*?)</a>", re.S | re.I)
+
+    def __init__(self, session: requests.Session):
+        self.session = session
+
+    def collect(self) -> List[Dict[str, Any]]:
+        try:
+            resp = self.session.get(self.URL, timeout=30, headers={"Accept-Language": "en-US,en;q=0.9"})
+            resp.raise_for_status()
+            html = resp.text
+        except Exception as exc:  # noqa: BLE001
+            print(f"  unity: 页面取不到：{exc}")
+            return []
+
+        text = re.sub(r"<script.*?</script>", " ", html, flags=re.S | re.I)
+        text = re.sub(r"<style.*?</style>", " ", text, flags=re.S | re.I)
+        text = re.sub(r"<[^>]+>", " ", text)
+        text = re.sub(r"\s+", " ", text)
+
+        coupon_match = self.COUPON_RE.search(text)
+        name_match = self.NAME_RE.search(text)
+        gift_links = [
+            href for href, inner in self.LINK_RE.findall(html)
+            if re.search(r"free gift|free asset", re.sub(r"<[^>]+>", " ", inner), re.I)
+        ]
+
+        # 三件缺一不可：只有价格看着像 0 不代表能领
+        if not (coupon_match and name_match and gift_links):
+            print(
+                "  unity: 本周没有可识别的赠品"
+                f"（码={bool(coupon_match)} 名称={bool(name_match)} 链接={len(gift_links)}）"
+            )
+            return []
+
+        href = gift_links[0]
+        url = href if href.startswith("http") else self.BASE + href
+        slug = url.rstrip("/").rsplit("/", 1)[-1]
+        package_id = re.search(r"(?:^|-)(\d+)$", slug)
+
+        return [
+            make_item(
+                platform="unity",
+                uid=slug,
+                title=name_match.group(1).strip(),
+                url=url,
+                free_type="keep",
+                source=self.name,
+                confidence="high",
+                claim_channel="manual",
+                coupon=coupon_match.group(1).strip(),
+                image=self._og_image(url),
+            )
+        ]
+
+    def _og_image(self, url: str) -> Optional[str]:
+        """素材页的 og:image，拿不到就留空（App 有占位）。"""
+        try:
+            resp = self.session.get(url, timeout=25, headers={"Accept-Language": "en-US,en;q=0.9"})
+            match = re.search(
+                r'property="og:image"\s+content="([^"]+)"', resp.text, re.I
+            ) or re.search(r'content="([^"]+)"\s+property="og:image"', resp.text, re.I)
+            return match.group(1) if match else None
+        except Exception:  # noqa: BLE001
+            return None
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="喜加一喵采集端")
     parser.add_argument("--out", default="data", help="输出目录")
@@ -1200,6 +1286,8 @@ def main() -> int:
         results.append(run("cheapshark", lambda: CheapSharkSource(session).collect()))
     if not args.only or args.only == "fab":
         results.append(run("fab", lambda: FabSource(session).collect()))
+    if not args.only or args.only == "unity":
+        results.append(run("unity", lambda: UnitySource(session).collect()))
 
     items = mark_expired(merge(*results), now_utc())
 
