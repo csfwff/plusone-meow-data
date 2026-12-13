@@ -10,7 +10,7 @@
     "end_at": "2026-12-17T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-12T08:22:34Z",
+    "fetched_at": "2026-12-13T02:35:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -32,7 +32,7 @@
     "end_at": "2026-12-14T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-12T08:22:36Z",
+    "fetched_at": "2026-12-13T02:35:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -54,7 +54,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-12T08:22:35Z",
+    "fetched_at": "2026-12-13T02:35:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -76,7 +76,7 @@
     "end_at": "2026-12-17T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-12T08:22:34Z",
+    "fetched_at": "2026-12-13T02:35:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -98,7 +98,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-12T08:22:35Z",
+    "fetched_at": "2026-12-13T02:35:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -120,7 +120,7 @@
     "end_at": "2026-12-14T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-12T08:22:35Z",
+    "fetched_at": "2026-12-13T02:35:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -128,6 +128,72 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/6b16def33d391.jpg",
+      "is_mobile": false
+    }
+  },
+  {
+    "id": "fab-99cf1f16-23a4-4a61-9e66-bd86ccfa44c2",
+    "platform": "fab",
+    "title": "Modular Subway Tunnels",
+    "url": "https://www.fab.com/listings/99cf1f16-23a4-4a61-9e66-bd86ccfa44c2",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": null,
+    "end_at": "2026-12-15T14:59:00Z",
+    "source": "fab_api",
+    "confidence": "high",
+    "fetched_at": "2026-12-13T02:35:20Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "59.99 USD",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://media.fab.com/image_previews/gallery_images/e59947d0-f90e-4a1e-b2a2-8f42a828d089/a2b0d864-b7bf-486b-a087-f98b68dbc05f.jpg",
+      "is_mobile": false
+    }
+  },
+  {
+    "id": "fab-6b54716a-dd21-414d-b78f-384068de14b7",
+    "platform": "fab",
+    "title": "NPC Eyes Sight System PRO – Accurate NPC Vision with Light, Shadow, Body Points",
+    "url": "https://www.fab.com/listings/6b54716a-dd21-414d-b78f-384068de14b7",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": null,
+    "end_at": "2026-12-15T14:59:00Z",
+    "source": "fab_api",
+    "confidence": "high",
+    "fetched_at": "2026-12-13T02:35:20Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "24.99 USD",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://media.fab.com/image_previews/gallery_images/ba3c6c4c-b008-4aa1-96e4-e0dd846f9473/a2df5e13-78ea-4014-b416-fd797261d7b9.jpg",
+      "is_mobile": false
+    }
+  },
+  {
+    "id": "fab-c8189b81-15f5-466a-b70d-e0958b0f6209",
+    "platform": "fab",
+    "title": "Toy Maker's Workshop Environment",
+    "url": "https://www.fab.com/listings/c8189b81-15f5-466a-b70d-e0958b0f6209",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": null,
+    "end_at": "2026-12-15T14:59:00Z",
+    "source": "fab_api",
+    "confidence": "high",
+    "fetched_at": "2026-12-13T02:35:20Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "39.99 USD",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://media.fab.com/image_previews/gallery_images/481e3c40-ad92-4a1b-9a36-991e767496ca/72e64eea-5a69-4d94-b1c3-db1f98f41c59.jpg",
       "is_mobile": false
     }
   },
@@ -142,7 +208,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-12T08:22:37Z",
+    "fetched_at": "2026-12-13T02:35:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -164,7 +230,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-12T08:22:39Z",
+    "fetched_at": "2026-12-13T02:35:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -186,7 +252,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-12T08:22:37Z",
+    "fetched_at": "2026-12-13T02:35:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -208,7 +274,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-12T08:22:37Z",
+    "fetched_at": "2026-12-13T02:35:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -230,7 +296,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-12T08:22:39Z",
+    "fetched_at": "2026-12-13T02:35:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -252,7 +318,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-12T08:22:37Z",
+    "fetched_at": "2026-12-13T02:35:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -274,7 +340,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-12T08:22:36Z",
+    "fetched_at": "2026-12-13T02:35:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -296,7 +362,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-12T08:22:42Z",
+    "fetched_at": "2026-12-13T02:35:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -318,7 +384,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-12T08:22:36Z",
+    "fetched_at": "2026-12-13T02:35:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -340,7 +406,7 @@
     "end_at": "2027-01-05T23:59:59Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-12T08:22:34Z",
+    "fetched_at": "2026-12-13T02:35:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -362,7 +428,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-12T08:22:41Z",
+    "fetched_at": "2026-12-13T02:35:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -384,7 +450,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-12T08:22:39Z",
+    "fetched_at": "2026-12-13T02:35:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -406,7 +472,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-12T08:22:40Z",
+    "fetched_at": "2026-12-13T02:35:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -428,7 +494,7 @@
     "end_at": "2026-12-22T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-12T08:22:35Z",
+    "fetched_at": "2026-12-13T02:35:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,

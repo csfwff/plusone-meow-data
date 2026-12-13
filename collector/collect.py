@@ -846,9 +846,16 @@ def _parse_dt(value: Optional[str]) -> Optional[datetime]:
     """GamerPower 用 "2026-12-14 23:59:00"（UTC，无时区标记）。"""
     if not value or value == "N/A":
         return None
+    raw = value.strip()
+    # Fab 等接口给的是 ISO 8601（2026-12-15T14:59:00Z）
+    if "T" in raw:
+        try:
+            return datetime.fromisoformat(raw.replace("Z", "+00:00"))
+        except ValueError:
+            pass
     for fmt in ("%Y-%m-%d %H:%M:%S", "%Y-%m-%d"):
         try:
-            return datetime.strptime(value.strip(), fmt).replace(tzinfo=timezone.utc)
+            return datetime.strptime(raw, fmt).replace(tzinfo=timezone.utc)
         except ValueError:
             continue
     return None
@@ -871,7 +878,7 @@ def business_hash(items: List[Dict[str, Any]]) -> str:
 # 同一款游戏被多个源同时收录时，谁的数据更可信就用谁的。
 # 注意 GamerPower 排在 CheapShark 之前：它的跳转能解析出**真实商品页**，
 # 而 cheapshark 的 redirect 是浏览器跳转，服务端跟不到（实测）。
-SOURCE_RANK = {"steam_api": 5, "epic_api": 4, "keylol": 3, "gamerpower": 2, "cheapshark": 1}
+SOURCE_RANK = {"steam_api": 6, "epic_api": 5, "fab_api": 4, "keylol": 3, "gamerpower": 2, "cheapshark": 1}
 
 
 def norm_title(title: str) -> str:
@@ -1071,6 +1078,83 @@ class CheapSharkSource:
         return name
 
 
+class FabSource:
+    """
+    一手源：Epic 的 Fab 素材市场「限时免费」。
+
+    官方 blade 接口（普通客户端会被 Cloudflare 拦，必须带浏览器 UA）：
+        https://www.fab.com/i/blades/free_content_blade
+    判据只认 Fab 自己标的 `isLimitedFreeContent == true` + `blockContentType == "listings"`，
+    **不从价格推断**——blade 也可能换成别的推广位。
+
+    领取写在 App 里：Fab 走 Epic 账号 + Epic 结算 iframe，和 Epic 商品页同样的验证码边界。
+    """
+
+    name = "fab_api"
+    URL = "https://www.fab.com/i/blades/free_content_blade"
+    LISTING = "https://www.fab.com/listings/{uid}"
+
+    def __init__(self, session: requests.Session):
+        self.session = session
+
+    def collect(self) -> List[Dict[str, Any]]:
+        blade = get_json(self.session, self.URL)
+        if not isinstance(blade, dict):
+            return []
+        if blade.get("isLimitedFreeContent") is not True:
+            print("  fab: 当前不是限免推广位，跳过")
+            return []
+        if blade.get("blockContentType") != "listings":
+            print(f"  fab: blade 装的是 {blade.get('blockContentType')!r}，跳过")
+            return []
+
+        tiles = blade.get("tiles") or []
+        print(f"  fab: 候选 {len(tiles)} 条")
+        items: List[Dict[str, Any]] = []
+        for tile in tiles:
+            listing = (tile or {}).get("listing") or {}
+            uid = str(listing.get("uid") or "").strip()
+            title = str(listing.get("title") or "").strip()
+            if not uid or not title:
+                continue
+
+            license_ = (listing.get("licenses") or [{}])[0]
+            tier = license_.get("priceTier") or {}
+            discount = tier.get("discountSettings") or {}
+
+            items.append(
+                make_item(
+                    platform="fab",
+                    uid=uid,
+                    title=title,
+                    url=self.LISTING.format(uid=uid),
+                    free_type="keep",
+                    source=self.name,
+                    confidence="high",
+                    # 领取要过 Epic 结算 + 人机验证，交给人
+                    claim_channel="manual",
+                    end_at=_parse_dt(
+                        tier.get("discountEndDate") or discount.get("discountEndDate")
+                    ),
+                    original_price=(
+                        f"{tier.get('price')} USD" if tier.get("price") else None
+                    ),
+                    image=_fab_image(listing),
+                )
+            )
+        return items
+
+
+def _fab_image(listing: Dict[str, Any]) -> Optional[str]:
+    """挑一张够大的缩略图（640 起，优先 960）。"""
+    thumbs = listing.get("thumbnails") or []
+    images = ((thumbs[0] or {}).get("images") or []) if thumbs else []
+    by_width = {int(img.get("width") or 0): img.get("url") for img in images if img.get("url")}
+    for width in (960, 640, 320, 1280):
+        if width in by_width:
+            return by_width[width]
+    return next(iter(by_width.values()), None)
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="喜加一喵采集端")
     parser.add_argument("--out", default="data", help="输出目录")
@@ -1114,6 +1198,8 @@ def main() -> int:
 
     if not args.only or args.only == "cheapshark":
         results.append(run("cheapshark", lambda: CheapSharkSource(session).collect()))
+    if not args.only or args.only == "fab":
+        results.append(run("fab", lambda: FabSource(session).collect()))
 
     items = mark_expired(merge(*results), now_utc())
 
