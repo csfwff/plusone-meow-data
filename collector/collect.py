@@ -469,6 +469,33 @@ class EpicSource:
 # ---------------------------------------------------------------- Keylol
 
 
+RE_CN_DATE = re.compile(r"(\d{1,2})\s*月\s*(\d{1,2})\s*[日号]")
+
+
+def cn_date_to_utc(text: str, now: Optional[datetime] = None) -> Optional[datetime]:
+    """
+    从中文标题里取"12月19日"这种日期，当作**北京时间当天 23:59** 的截止时刻。
+
+    用途：Keylol 的"《X》将于12月19日转为付费"这类帖子，日期就是全部价值——
+    没有它，列表里只剩一个没有截止时间的条目，提醒不到人。
+    """
+    match = RE_CN_DATE.search(text or "")
+    if not match:
+        return None
+    now = now or now_utc()
+    month, day = int(match.group(1)), int(match.group(2))
+    if not (1 <= month <= 12 and 1 <= day <= 31):
+        return None
+    cst = timezone(timedelta(hours=8))
+    for year in (now.year, now.year + 1):
+        try:
+            moment = datetime(year, month, day, 23, 59, tzinfo=cst)
+        except ValueError:
+            return None
+        if moment >= now:
+            return moment.astimezone(timezone.utc)
+    return None
+
 class KeylolSource:
     """社区线索源：只负责"可能有限免"，必须回查 appdetails 才能升级。"""
 
@@ -491,7 +518,7 @@ class KeylolSource:
             if not title or not any(k.lower() in title.lower() for k in self.KEYWORDS):
                 continue
             for game_name in _extract_game_names(title):
-                item = self._resolve(game_name)
+                item = self._resolve(game_name, title)
                 if item:
                     items.append(item)
                 time.sleep(0.5)
@@ -499,7 +526,7 @@ class KeylolSource:
                     return items
         return items
 
-    def _resolve(self, game_name: str) -> Optional[Dict[str, Any]]:
+    def _resolve(self, game_name: str, post_title: str = "") -> Optional[Dict[str, Any]]:
         search = get_json(
             self.session,
             "https://store.steampowered.com/api/storesearch/"
@@ -563,6 +590,9 @@ class KeylolSource:
             sub_id=sub_id,
             original_price=_fmt_price(price.get("initial"), price.get("currency")),
             is_f2p_conversion=is_free and discount != 100,
+            # 帖子标题里的日期就是截止时间（"将于12月19日转为付费"），
+            # 没有它这条只剩一个没有期限的条目，提醒不到人。
+            end_at=cn_date_to_utc(post_title),
             image=data.get("header_image"),
         )
 
