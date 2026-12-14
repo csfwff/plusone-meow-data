@@ -10,7 +10,7 @@
     "end_at": "2026-12-17T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-14T02:46:56Z",
+    "fetched_at": "2026-12-14T22:00:53Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -33,7 +33,7 @@
     "end_at": "2026-12-14T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-14T02:46:56Z",
+    "fetched_at": "2026-12-14T22:00:55Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -56,7 +56,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-14T02:46:56Z",
+    "fetched_at": "2026-12-14T22:00:55Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -79,7 +79,7 @@
     "end_at": "2026-12-17T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-14T02:46:56Z",
+    "fetched_at": "2026-12-14T22:00:53Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -102,7 +102,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-14T02:46:56Z",
+    "fetched_at": "2026-12-14T22:00:55Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -125,7 +125,7 @@
     "end_at": "2026-12-14T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-14T02:46:56Z",
+    "fetched_at": "2026-12-14T22:00:55Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -148,7 +148,7 @@
     "end_at": "2026-12-15T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-14T02:47:09Z",
+    "fetched_at": "2026-12-14T22:01:04Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -171,7 +171,7 @@
     "end_at": "2026-12-15T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-14T02:47:09Z",
+    "fetched_at": "2026-12-14T22:01:04Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -194,7 +194,7 @@
     "end_at": "2026-12-15T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-14T02:47:09Z",
+    "fetched_at": "2026-12-14T22:01:04Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -202,6 +202,29 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://media.fab.com/image_previews/gallery_images/481e3c40-ad92-4a1b-9a36-991e767496ca/72e64eea-5a69-4d94-b1c3-db1f98f41c59.jpg",
+      "is_mobile": false,
+      "coupon": null
+    }
+  },
+  {
+    "id": "fanatical-3843",
+    "platform": "fanatical",
+    "title": "Letter Quest: Grimm's Journey Remastered Steam",
+    "url": "https://www.fanatical.com/en/game/letter-quest-grimms-journey-remastered",
+    "free_type": "key",
+    "status": "active",
+    "start_at": "2026-12-14T09:06:46Z",
+    "end_at": "2026-12-15T23:59:00Z",
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-14T22:00:53Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$6.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/6aeb27dbc0e38.jpg",
       "is_mobile": false,
       "coupon": null
     }
@@ -217,7 +240,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-14T02:46:56Z",
+    "fetched_at": "2026-12-14T22:00:57Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -240,7 +263,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-14T02:46:56Z",
+    "fetched_at": "2026-12-14T22:00:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -263,7 +286,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-14T02:46:56Z",
+    "fetched_at": "2026-12-14T22:00:57Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -286,7 +309,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-14T02:46:56Z",
+    "fetched_at": "2026-12-14T22:00:57Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -309,7 +332,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-14T02:46:56Z",
+    "fetched_at": "2026-12-14T22:00:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -332,7 +355,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-14T02:46:56Z",
+    "fetched_at": "2026-12-14T22:00:56Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -355,7 +378,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-14T02:46:56Z",
+    "fetched_at": "2026-12-14T22:00:56Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -378,7 +401,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-14T02:46:56Z",
+    "fetched_at": "2026-12-14T22:00:59Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -401,7 +424,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-14T02:46:56Z",
+    "fetched_at": "2026-12-14T22:00:56Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -424,7 +447,7 @@
     "end_at": "2027-01-05T23:59:59Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-14T02:46:56Z",
+    "fetched_at": "2026-12-14T22:00:53Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -447,7 +470,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-14T02:46:56Z",
+    "fetched_at": "2026-12-14T22:00:59Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -455,6 +478,29 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/689aece93310e.jpg",
+      "is_mobile": false,
+      "coupon": null
+    }
+  },
+  {
+    "id": "steam-780270",
+    "platform": "steam",
+    "title": "Brimstone Brawlers - Early Access",
+    "url": "https://store.steampowered.com/app/780270/",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": null,
+    "end_at": "2026-12-19T15:59:00Z",
+    "source": "keylol",
+    "confidence": "low",
+    "fetched_at": "2026-12-14T22:00:46Z",
+    "extra": {
+      "app_id": "780270",
+      "sub_id": null,
+      "original_price": null,
+      "is_f2p_conversion": true,
+      "claim_channel": "page",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/780270/header.jpg?t=1745664247",
       "is_mobile": false,
       "coupon": null
     }
@@ -470,7 +516,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-14T02:46:56Z",
+    "fetched_at": "2026-12-14T22:00:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -493,7 +539,7 @@
     "end_at": "2026-12-19T15:59:00Z",
     "source": "keylol",
     "confidence": "low",
-    "fetched_at": "2026-12-14T02:46:46Z",
+    "fetched_at": "2026-12-14T22:00:47Z",
     "extra": {
       "app_id": "2640720",
       "sub_id": null,
@@ -516,7 +562,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-14T02:46:56Z",
+    "fetched_at": "2026-12-14T22:00:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -539,7 +585,7 @@
     "end_at": "2026-12-22T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-14T02:46:56Z",
+    "fetched_at": "2026-12-14T22:00:55Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -562,7 +608,7 @@
     "end_at": null,
     "source": "unity_api",
     "confidence": "high",
-    "fetched_at": "2026-12-14T02:47:13Z",
+    "fetched_at": "2026-12-14T22:01:05Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
