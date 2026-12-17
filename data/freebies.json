@@ -10,7 +10,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-17T14:00:15Z",
+    "fetched_at": "2026-12-17T18:56:45Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -26,14 +26,14 @@
     "id": "epic-3887",
     "platform": "epic",
     "title": "Courier of the Dead",
-    "url": "https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway",
+    "url": "https://store.epicgames.com/p/courier-of-the-dead-a4dcd9",
     "free_type": "keep",
     "status": "active",
     "start_at": "2026-12-15T18:42:05Z",
     "end_at": "2027-01-03T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-17T14:00:15Z",
+    "fetched_at": "2026-12-17T18:56:45Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -46,25 +46,25 @@
     }
   },
   {
-    "id": "epic-3880",
+    "id": "epic-my-time-at-sandrock",
     "platform": "epic",
-    "title": "Horn",
-    "url": "https://www.gamerpower.com/open/horn-mobile-giveaway",
-    "free_type": "unknown",
+    "title": "My Time at Sandrock",
+    "url": "https://store.epicgames.com/zh-CN/p/my-time-at-sandrock",
+    "free_type": "keep",
     "status": "active",
-    "start_at": "2026-12-10T11:19:19Z",
-    "end_at": "2026-12-17T23:59:00Z",
-    "source": "gamerpower",
-    "confidence": "low",
-    "fetched_at": "2026-12-17T14:00:15Z",
+    "start_at": "2026-12-17T16:00:00Z",
+    "end_at": "2026-12-18T16:00:00Z",
+    "source": "epic_api",
+    "confidence": "medium",
+    "fetched_at": "2026-12-17T18:56:34Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
-      "original_price": "N/A",
+      "original_price": null,
       "is_f2p_conversion": false,
       "claim_channel": "manual",
-      "image": "https://www.gamerpower.com/offers/1b/6b1ad107b29d4.jpg",
-      "is_mobile": true,
+      "image": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
+      "is_mobile": false,
       "coupon": null
     }
   },
@@ -79,7 +79,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-17T14:00:16Z",
+    "fetched_at": "2026-12-17T18:56:47Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -92,25 +92,25 @@
     }
   },
   {
-    "id": "epic-3879",
+    "id": "epic-3889",
     "platform": "epic",
-    "title": "Skull and Bones Deluxe Edition",
-    "url": "https://store.epicgames.com/p/skull-and-bones--deluxe-edition",
+    "title": "The Dark Meadow",
+    "url": "https://www.gamerpower.com/open/the-dark-meadow-mobile-giveaway",
     "free_type": "keep",
     "status": "active",
-    "start_at": "2026-12-10T11:04:49Z",
-    "end_at": "2026-12-17T23:59:00Z",
+    "start_at": "2026-12-17T12:48:11Z",
+    "end_at": "2026-12-24T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-17T14:00:15Z",
+    "fetched_at": "2026-12-17T18:56:44Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
-      "original_price": "$39.99",
+      "original_price": "$5.99",
       "is_f2p_conversion": false,
       "claim_channel": "manual",
-      "image": "https://www.gamerpower.com/offers/1b/6b1acda17369a.jpg",
-      "is_mobile": false,
+      "image": "https://www.gamerpower.com/offers/1b/6b24205b9fe59.jpg",
+      "is_mobile": true,
       "coupon": null
     }
   },
@@ -125,7 +125,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-17T14:00:16Z",
+    "fetched_at": "2026-12-17T18:56:47Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -148,7 +148,7 @@
     "end_at": "2026-12-29T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-17T14:00:27Z",
+    "fetched_at": "2026-12-17T18:56:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -171,7 +171,7 @@
     "end_at": "2026-12-29T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-17T14:00:27Z",
+    "fetched_at": "2026-12-17T18:56:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -194,7 +194,7 @@
     "end_at": "2026-12-29T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-17T14:00:27Z",
+    "fetched_at": "2026-12-17T18:56:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -217,7 +217,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-17T14:00:17Z",
+    "fetched_at": "2026-12-17T18:56:48Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -240,7 +240,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-17T14:00:18Z",
+    "fetched_at": "2026-12-17T18:56:49Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -263,7 +263,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-17T14:00:18Z",
+    "fetched_at": "2026-12-17T18:56:49Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -286,7 +286,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-17T14:00:17Z",
+    "fetched_at": "2026-12-17T18:56:49Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -309,7 +309,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-17T14:00:18Z",
+    "fetched_at": "2026-12-17T18:56:49Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -332,7 +332,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-17T14:00:17Z",
+    "fetched_at": "2026-12-17T18:56:48Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -355,7 +355,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-17T14:00:16Z",
+    "fetched_at": "2026-12-17T18:56:48Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -378,7 +378,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-17T14:00:22Z",
+    "fetched_at": "2026-12-17T18:56:53Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -401,7 +401,7 @@
     "end_at": "2026-12-20T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-17T14:00:17Z",
+    "fetched_at": "2026-12-17T18:56:48Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -424,7 +424,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-17T14:00:16Z",
+    "fetched_at": "2026-12-17T18:56:48Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -447,7 +447,7 @@
     "end_at": "2027-01-05T23:59:59Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-17T14:00:15Z",
+    "fetched_at": "2026-12-17T18:56:45Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -470,7 +470,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-17T14:00:22Z",
+    "fetched_at": "2026-12-17T18:56:52Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -478,29 +478,6 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/689aece93310e.jpg",
-      "is_mobile": false,
-      "coupon": null
-    }
-  },
-  {
-    "id": "steam-780270",
-    "platform": "steam",
-    "title": "Brimstone Brawlers - Early Access",
-    "url": "https://store.steampowered.com/app/780270/",
-    "free_type": "keep",
-    "status": "active",
-    "start_at": null,
-    "end_at": "2026-12-19T15:59:00Z",
-    "source": "keylol",
-    "confidence": "low",
-    "fetched_at": "2026-12-17T14:00:13Z",
-    "extra": {
-      "app_id": "780270",
-      "sub_id": null,
-      "original_price": null,
-      "is_f2p_conversion": true,
-      "claim_channel": "page",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/780270/header.jpg?t=1745664247",
       "is_mobile": false,
       "coupon": null
     }
@@ -516,7 +493,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-17T14:00:18Z",
+    "fetched_at": "2026-12-17T18:56:50Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -539,7 +516,7 @@
     "end_at": null,
     "source": "keylol",
     "confidence": "low",
-    "fetched_at": "2026-12-17T14:00:10Z",
+    "fetched_at": "2026-12-17T18:56:43Z",
     "extra": {
       "app_id": "3549310",
       "sub_id": null,
@@ -562,7 +539,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-17T14:00:21Z",
+    "fetched_at": "2026-12-17T18:56:51Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -585,7 +562,7 @@
     "end_at": "2026-12-22T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-17T14:00:16Z",
+    "fetched_at": "2026-12-17T18:56:47Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -598,26 +575,26 @@
     }
   },
   {
-    "id": "unity-aar-horror-sfx-pack-278809",
+    "id": "unity-spells-pack-2-shadow-spells-335792",
     "platform": "unity",
-    "title": "AAR Horror SFX Pack",
-    "url": "https://assetstore.unity.com/packages/audio/sound-fx/aar-horror-sfx-pack-278809",
+    "title": "Spells Pack 2 - Shadow Spells",
+    "url": "https://assetstore.unity.com/packages/vfx/particles/spells/spells-pack-2-shadow-spells-335792",
     "free_type": "keep",
     "status": "active",
     "start_at": null,
     "end_at": null,
     "source": "unity_api",
     "confidence": "high",
-    "fetched_at": "2026-12-17T14:00:28Z",
+    "fetched_at": "2026-12-17T18:56:59Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
       "original_price": null,
       "is_f2p_conversion": false,
       "claim_channel": "manual",
-      "image": "https://assetstorev1-prd-cdn.unity3d.com/key-image/4f7704a9-c013-4575-b2cd-e01d9fd07a05.jpg?v=1",
+      "image": "https://assetstorev1-prd-cdn.unity3d.com/key-image/6a5bf964-386f-41dc-be74-5337b7f8d0ab.jpg?v=1",
       "is_mobile": false,
-      "coupon": "AUDIOALCHEMYROOM"
+      "coupon": "ZAKHAN"
     }
   }
 ]
