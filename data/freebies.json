@@ -10,7 +10,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T01:58:25Z",
+    "fetched_at": "2026-12-18T08:00:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -26,14 +26,14 @@
     "id": "epic-3887",
     "platform": "epic",
     "title": "Courier of the Dead",
-    "url": "https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway",
+    "url": "https://store.epicgames.com/p/courier-of-the-dead-a4dcd9",
     "free_type": "keep",
     "status": "active",
     "start_at": "2026-12-15T18:42:05Z",
     "end_at": "2027-01-03T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T01:58:25Z",
+    "fetched_at": "2026-12-18T08:00:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -56,7 +56,7 @@
     "end_at": "2026-12-18T16:00:00Z",
     "source": "epic_api",
     "confidence": "medium",
-    "fetched_at": "2026-12-18T01:58:13Z",
+    "fetched_at": "2026-12-18T08:00:00Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -79,7 +79,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T01:58:26Z",
+    "fetched_at": "2026-12-18T08:00:15Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -102,7 +102,7 @@
     "end_at": "2026-12-24T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T01:58:23Z",
+    "fetched_at": "2026-12-18T08:00:12Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -125,7 +125,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T01:58:26Z",
+    "fetched_at": "2026-12-18T08:00:15Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -148,7 +148,7 @@
     "end_at": "2026-12-29T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-18T01:58:37Z",
+    "fetched_at": "2026-12-18T08:00:25Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -171,7 +171,7 @@
     "end_at": "2026-12-29T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-18T01:58:37Z",
+    "fetched_at": "2026-12-18T08:00:25Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -194,7 +194,7 @@
     "end_at": "2026-12-29T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-18T01:58:37Z",
+    "fetched_at": "2026-12-18T08:00:25Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -217,7 +217,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T01:58:28Z",
+    "fetched_at": "2026-12-18T08:00:16Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -240,7 +240,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T01:58:29Z",
+    "fetched_at": "2026-12-18T08:00:17Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -263,7 +263,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T01:58:28Z",
+    "fetched_at": "2026-12-18T08:00:17Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -286,7 +286,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T01:58:28Z",
+    "fetched_at": "2026-12-18T08:00:17Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -309,7 +309,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T01:58:29Z",
+    "fetched_at": "2026-12-18T08:00:17Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -332,7 +332,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T01:58:27Z",
+    "fetched_at": "2026-12-18T08:00:16Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -355,7 +355,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T01:58:27Z",
+    "fetched_at": "2026-12-18T08:00:16Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -378,7 +378,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T01:58:32Z",
+    "fetched_at": "2026-12-18T08:00:20Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -401,7 +401,7 @@
     "end_at": "2026-12-20T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T01:58:28Z",
+    "fetched_at": "2026-12-18T08:00:16Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -424,7 +424,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T01:58:27Z",
+    "fetched_at": "2026-12-18T08:00:15Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -447,7 +447,7 @@
     "end_at": "2027-01-05T23:59:59Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T01:58:25Z",
+    "fetched_at": "2026-12-18T08:00:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -470,7 +470,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T01:58:32Z",
+    "fetched_at": "2026-12-18T08:00:20Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -493,7 +493,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T01:58:29Z",
+    "fetched_at": "2026-12-18T08:00:17Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -501,29 +501,6 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/6a59119a8eb8d.jpg",
-      "is_mobile": false,
-      "coupon": null
-    }
-  },
-  {
-    "id": "steam-3549310",
-    "platform": "steam",
-    "title": "Magic Madness VR",
-    "url": "https://store.steampowered.com/app/3549310/",
-    "free_type": "keep",
-    "status": "active",
-    "start_at": null,
-    "end_at": null,
-    "source": "keylol",
-    "confidence": "low",
-    "fetched_at": "2026-12-18T01:58:22Z",
-    "extra": {
-      "app_id": "3549310",
-      "sub_id": null,
-      "original_price": null,
-      "is_f2p_conversion": true,
-      "claim_channel": "page",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3549310/1c99797605c0f9c5c6c9bc8cc0cd8520204c998a/header.jpg?t=1796206482",
       "is_mobile": false,
       "coupon": null
     }
@@ -539,7 +516,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T01:58:31Z",
+    "fetched_at": "2026-12-18T08:00:19Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -562,7 +539,7 @@
     "end_at": "2026-12-22T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T01:58:26Z",
+    "fetched_at": "2026-12-18T08:00:15Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -585,7 +562,7 @@
     "end_at": null,
     "source": "unity_api",
     "confidence": "high",
-    "fetched_at": "2026-12-18T01:58:38Z",
+    "fetched_at": "2026-12-18T08:00:26Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
