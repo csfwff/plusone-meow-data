@@ -1,5 +1,28 @@
 [
   {
+    "id": "epic-1000xresist-fd0537",
+    "platform": "epic",
+    "title": "1000xRESIST",
+    "url": "https://store.epicgames.com/zh-CN/p/1000xresist-fd0537",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2026-12-19T16:00:00Z",
+    "end_at": "2026-12-20T16:00:00Z",
+    "source": "epic_api",
+    "confidence": "medium",
+    "fetched_at": "2026-12-19T19:00:27Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": null,
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg",
+      "is_mobile": false,
+      "coupon": null
+    }
+  },
+  {
     "id": "epic-3886",
     "platform": "epic",
     "title": "Bunnyhop",
@@ -10,7 +33,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T19:32:57Z",
+    "fetched_at": "2026-12-19T19:00:36Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -33,7 +56,7 @@
     "end_at": "2027-01-03T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T19:32:57Z",
+    "fetched_at": "2026-12-19T19:00:36Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -56,7 +79,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T19:32:59Z",
+    "fetched_at": "2026-12-19T19:00:36Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -64,29 +87,6 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/6b1a077733ee3.jpg",
-      "is_mobile": false,
-      "coupon": null
-    }
-  },
-  {
-    "id": "epic-plateup-a99631",
-    "platform": "epic",
-    "title": "PlateUp!",
-    "url": "https://store.epicgames.com/zh-CN/p/plateup-a99631",
-    "free_type": "keep",
-    "status": "active",
-    "start_at": "2026-12-18T16:00:00Z",
-    "end_at": "2026-12-19T16:00:00Z",
-    "source": "epic_api",
-    "confidence": "medium",
-    "fetched_at": "2026-12-18T19:32:48Z",
-    "extra": {
-      "app_id": null,
-      "sub_id": null,
-      "original_price": null,
-      "is_f2p_conversion": false,
-      "claim_channel": "manual",
-      "image": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png",
       "is_mobile": false,
       "coupon": null
     }
@@ -102,7 +102,7 @@
     "end_at": "2026-12-24T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T19:32:57Z",
+    "fetched_at": "2026-12-19T19:00:36Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -125,7 +125,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T19:32:59Z",
+    "fetched_at": "2026-12-19T19:00:36Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -148,7 +148,7 @@
     "end_at": "2026-12-29T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-18T19:33:07Z",
+    "fetched_at": "2026-12-19T19:00:57Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -171,7 +171,7 @@
     "end_at": "2026-12-29T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-18T19:33:07Z",
+    "fetched_at": "2026-12-19T19:00:57Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -194,7 +194,7 @@
     "end_at": "2026-12-29T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-18T19:33:07Z",
+    "fetched_at": "2026-12-19T19:00:57Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -202,29 +202,6 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://media.fab.com/image_previews/gallery_images/0da4a4e9-4dd9-49fe-be0b-1892ec24bbeb/31684545-e491-4dec-9059-18466eaea8e9.jpg",
-      "is_mobile": false,
-      "coupon": null
-    }
-  },
-  {
-    "id": "fanatical-2994",
-    "platform": "fanatical",
-    "title": "Breathedge",
-    "url": "https://www.fanatical.com/en/game/breathedge",
-    "free_type": "key",
-    "status": "active",
-    "start_at": "2026-12-18T09:00:56Z",
-    "end_at": "2026-12-19T23:59:00Z",
-    "source": "gamerpower",
-    "confidence": "low",
-    "fetched_at": "2026-12-18T19:32:57Z",
-    "extra": {
-      "app_id": null,
-      "sub_id": null,
-      "original_price": "$24.99",
-      "is_f2p_conversion": false,
-      "claim_channel": "manual",
-      "image": "https://www.gamerpower.com/offers/1b/6747512096284.jpg",
       "is_mobile": false,
       "coupon": null
     }
@@ -240,7 +217,7 @@
     "end_at": "2026-12-21T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T19:32:56Z",
+    "fetched_at": "2026-12-19T19:00:36Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -263,7 +240,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T19:33:00Z",
+    "fetched_at": "2026-12-19T19:00:43Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -286,7 +263,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T19:33:01Z",
+    "fetched_at": "2026-12-19T19:00:45Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -309,7 +286,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T19:33:00Z",
+    "fetched_at": "2026-12-19T19:00:45Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -332,7 +309,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T19:33:00Z",
+    "fetched_at": "2026-12-19T19:00:44Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -355,7 +332,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T19:33:01Z",
+    "fetched_at": "2026-12-19T19:00:45Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -378,7 +355,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T19:32:59Z",
+    "fetched_at": "2026-12-19T19:00:40Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -401,7 +378,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T19:32:59Z",
+    "fetched_at": "2026-12-19T19:00:40Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -424,7 +401,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T19:33:02Z",
+    "fetched_at": "2026-12-19T19:00:52Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -447,7 +424,7 @@
     "end_at": "2026-12-20T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T19:33:00Z",
+    "fetched_at": "2026-12-19T19:00:43Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -470,7 +447,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T19:32:59Z",
+    "fetched_at": "2026-12-19T19:00:39Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -493,7 +470,7 @@
     "end_at": "2027-01-05T23:59:59Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T19:32:57Z",
+    "fetched_at": "2026-12-19T19:00:36Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -516,7 +493,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T19:33:02Z",
+    "fetched_at": "2026-12-19T19:00:46Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -539,7 +516,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T19:33:01Z",
+    "fetched_at": "2026-12-19T19:00:45Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -562,7 +539,7 @@
     "end_at": null,
     "source": "keylol",
     "confidence": "low",
-    "fetched_at": "2026-12-18T19:32:52Z",
+    "fetched_at": "2026-12-19T19:00:32Z",
     "extra": {
       "app_id": "2077310",
       "sub_id": null,
@@ -585,7 +562,7 @@
     "end_at": "2026-12-20T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T19:32:56Z",
+    "fetched_at": "2026-12-19T19:00:35Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -608,7 +585,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T19:33:01Z",
+    "fetched_at": "2026-12-19T19:00:45Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -631,7 +608,7 @@
     "end_at": "2026-12-22T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-18T19:32:59Z",
+    "fetched_at": "2026-12-19T19:00:36Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -639,6 +616,29 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/6b1a0b99b867e.jpg",
+      "is_mobile": false,
+      "coupon": null
+    }
+  },
+  {
+    "id": "stove-3898",
+    "platform": "stove",
+    "title": "Town of illustive",
+    "url": "https://store.onstove.com/en/games/101450",
+    "free_type": "unknown",
+    "status": "active",
+    "start_at": "2026-12-19T11:00:47Z",
+    "end_at": "2026-12-20T23:59:00Z",
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-19T19:00:35Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$9.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/6b26a318536cc.jpg",
       "is_mobile": false,
       "coupon": null
     }
@@ -654,7 +654,7 @@
     "end_at": null,
     "source": "unity_api",
     "confidence": "high",
-    "fetched_at": "2026-12-18T19:33:08Z",
+    "fetched_at": "2026-12-19T19:00:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
