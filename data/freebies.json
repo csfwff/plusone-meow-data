@@ -1,28 +1,5 @@
 [
   {
-    "id": "epic-1000xresist-fd0537",
-    "platform": "epic",
-    "title": "1000xRESIST",
-    "url": "https://store.epicgames.com/zh-CN/p/1000xresist-fd0537",
-    "free_type": "keep",
-    "status": "active",
-    "start_at": "2026-12-19T16:00:00Z",
-    "end_at": "2026-12-20T16:00:00Z",
-    "source": "epic_api",
-    "confidence": "medium",
-    "fetched_at": "2026-12-20T13:04:56Z",
-    "extra": {
-      "app_id": null,
-      "sub_id": null,
-      "original_price": null,
-      "is_f2p_conversion": false,
-      "claim_channel": "manual",
-      "image": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg",
-      "is_mobile": false,
-      "coupon": null
-    }
-  },
-  {
     "id": "epic-3886",
     "platform": "epic",
     "title": "Bunnyhop",
@@ -33,7 +10,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-20T13:05:04Z",
+    "fetched_at": "2026-12-20T17:53:19Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -56,7 +33,7 @@
     "end_at": "2027-01-03T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-20T13:05:04Z",
+    "fetched_at": "2026-12-20T17:53:19Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -64,6 +41,29 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/6b21cfbee416f.jpg",
+      "is_mobile": false,
+      "coupon": null
+    }
+  },
+  {
+    "id": "epic-graveyard-keeper-fa5116",
+    "platform": "epic",
+    "title": "Graveyard Keeper",
+    "url": "https://store.epicgames.com/zh-CN/p/graveyard-keeper-fa5116",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2026-12-20T16:00:00Z",
+    "end_at": "2026-12-21T16:00:00Z",
+    "source": "epic_api",
+    "confidence": "medium",
+    "fetched_at": "2026-12-20T17:53:07Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": null,
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png",
       "is_mobile": false,
       "coupon": null
     }
@@ -79,7 +79,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-20T13:05:06Z",
+    "fetched_at": "2026-12-20T17:53:19Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -102,7 +102,7 @@
     "end_at": "2026-12-24T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-20T13:05:04Z",
+    "fetched_at": "2026-12-20T17:53:19Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -125,7 +125,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-20T13:05:06Z",
+    "fetched_at": "2026-12-20T17:53:19Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -148,7 +148,7 @@
     "end_at": "2026-12-29T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-20T13:05:29Z",
+    "fetched_at": "2026-12-20T17:53:28Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -171,7 +171,7 @@
     "end_at": "2026-12-29T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-20T13:05:29Z",
+    "fetched_at": "2026-12-20T17:53:28Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -194,7 +194,7 @@
     "end_at": "2026-12-29T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-20T13:05:29Z",
+    "fetched_at": "2026-12-20T17:53:28Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -217,7 +217,7 @@
     "end_at": "2026-12-21T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-20T13:05:04Z",
+    "fetched_at": "2026-12-20T17:53:19Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -240,7 +240,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-20T13:05:19Z",
+    "fetched_at": "2026-12-20T17:53:20Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -263,7 +263,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-20T13:05:20Z",
+    "fetched_at": "2026-12-20T17:53:21Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -286,7 +286,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-20T13:05:20Z",
+    "fetched_at": "2026-12-20T17:53:21Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -309,7 +309,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-20T13:05:20Z",
+    "fetched_at": "2026-12-20T17:53:21Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -332,7 +332,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-20T13:05:21Z",
+    "fetched_at": "2026-12-20T17:53:22Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -355,7 +355,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-20T13:05:18Z",
+    "fetched_at": "2026-12-20T17:53:20Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -378,7 +378,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-20T13:05:07Z",
+    "fetched_at": "2026-12-20T17:53:20Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -401,7 +401,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-20T13:05:24Z",
+    "fetched_at": "2026-12-20T17:53:23Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -409,29 +409,6 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/63c6f67bb9c8b.jpg",
-      "is_mobile": false,
-      "coupon": null
-    }
-  },
-  {
-    "id": "itch-3829",
-    "platform": "itch",
-    "title": "MOLOKAUST",
-    "url": "https://elp3luca.itch.io/molokaust",
-    "free_type": "keep",
-    "status": "active",
-    "start_at": "2026-10-28T16:45:37Z",
-    "end_at": "2026-12-20T23:59:00Z",
-    "source": "gamerpower",
-    "confidence": "low",
-    "fetched_at": "2026-12-20T13:05:19Z",
-    "extra": {
-      "app_id": null,
-      "sub_id": null,
-      "original_price": "$10.00",
-      "is_f2p_conversion": false,
-      "claim_channel": "manual",
-      "image": "https://www.gamerpower.com/offers/1b/6ae25ef1a9917.jpg",
       "is_mobile": false,
       "coupon": null
     }
@@ -447,7 +424,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-20T13:05:07Z",
+    "fetched_at": "2026-12-20T17:53:20Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -470,7 +447,7 @@
     "end_at": "2027-01-05T23:59:59Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-20T13:05:05Z",
+    "fetched_at": "2026-12-20T17:53:19Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -493,7 +470,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-20T13:05:03Z",
+    "fetched_at": "2026-12-20T17:53:18Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -516,7 +493,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-20T13:05:24Z",
+    "fetched_at": "2026-12-20T17:53:22Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -539,7 +516,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-20T13:05:21Z",
+    "fetched_at": "2026-12-20T17:53:22Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -547,52 +524,6 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/6a59119a8eb8d.jpg",
-      "is_mobile": false,
-      "coupon": null
-    }
-  },
-  {
-    "id": "steam-2077310",
-    "platform": "steam",
-    "title": "GogMagog",
-    "url": "https://store.steampowered.com/app/2077310/",
-    "free_type": "keep",
-    "status": "active",
-    "start_at": null,
-    "end_at": null,
-    "source": "keylol",
-    "confidence": "low",
-    "fetched_at": "2026-12-20T13:05:02Z",
-    "extra": {
-      "app_id": "2077310",
-      "sub_id": null,
-      "original_price": null,
-      "is_f2p_conversion": true,
-      "claim_channel": "page",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2077310/header.jpg?t=1675175904",
-      "is_mobile": false,
-      "coupon": null
-    }
-  },
-  {
-    "id": "steam-3896",
-    "platform": "steam",
-    "title": "Vampire Party",
-    "url": "https://store.steampowered.com/app/5711280/Vampire_Party/",
-    "free_type": "keep",
-    "status": "active",
-    "start_at": "2026-12-18T12:18:18Z",
-    "end_at": "2026-12-20T23:59:00Z",
-    "source": "gamerpower",
-    "confidence": "low",
-    "fetched_at": "2026-12-20T13:05:04Z",
-    "extra": {
-      "app_id": null,
-      "sub_id": null,
-      "original_price": "$1.99",
-      "is_f2p_conversion": false,
-      "claim_channel": "manual",
-      "image": "https://www.gamerpower.com/offers/1b/6b256a77eb1bf.jpg",
       "is_mobile": false,
       "coupon": null
     }
@@ -608,7 +539,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-20T13:05:23Z",
+    "fetched_at": "2026-12-20T17:53:22Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -631,7 +562,7 @@
     "end_at": "2026-12-22T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-20T13:05:06Z",
+    "fetched_at": "2026-12-20T17:53:19Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -654,7 +585,7 @@
     "end_at": null,
     "source": "unity_api",
     "confidence": "high",
-    "fetched_at": "2026-12-20T13:05:33Z",
+    "fetched_at": "2026-12-20T17:53:29Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
