@@ -10,7 +10,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-22T19:06:47Z",
+    "fetched_at": "2026-12-22T23:55:52Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -33,7 +33,7 @@
     "end_at": "2027-01-03T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-22T19:06:47Z",
+    "fetched_at": "2026-12-22T23:55:51Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -56,7 +56,7 @@
     "end_at": "2026-12-23T16:00:00Z",
     "source": "epic_api",
     "confidence": "medium",
-    "fetched_at": "2026-12-22T19:06:41Z",
+    "fetched_at": "2026-12-22T23:55:45Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -79,7 +79,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-22T19:06:48Z",
+    "fetched_at": "2026-12-22T23:55:54Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -102,7 +102,7 @@
     "end_at": "2026-12-24T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-22T19:06:47Z",
+    "fetched_at": "2026-12-22T23:55:51Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -125,7 +125,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-22T19:06:48Z",
+    "fetched_at": "2026-12-22T23:55:54Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -148,7 +148,7 @@
     "end_at": "2026-12-29T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-22T19:08:11Z",
+    "fetched_at": "2026-12-22T23:56:04Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -171,7 +171,7 @@
     "end_at": "2026-12-29T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-22T19:08:11Z",
+    "fetched_at": "2026-12-22T23:56:04Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -194,7 +194,7 @@
     "end_at": "2026-12-29T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-22T19:08:11Z",
+    "fetched_at": "2026-12-22T23:56:04Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -217,7 +217,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-22T19:07:29Z",
+    "fetched_at": "2026-12-22T23:55:55Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -233,14 +233,14 @@
     "id": "indiegala-3324",
     "platform": "indiegala",
     "title": "Battle Ram",
-    "url": "https://www.gamerpower.com/open/battle-ram-pc-giveaway",
+    "url": "https://freebies.indiegala.com/battle-ram?ref=gamerpower&tap_s=1069275-d1b8f4",
     "free_type": "keep",
     "status": "active",
     "start_at": "2026-09-02T09:51:31Z",
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-22T19:08:01Z",
+    "fetched_at": "2026-12-22T23:55:56Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -263,7 +263,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-22T19:07:45Z",
+    "fetched_at": "2026-12-22T23:55:56Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -279,14 +279,14 @@
     "id": "indiegala-3331",
     "platform": "indiegala",
     "title": "Last Room",
-    "url": "https://www.gamerpower.com/open/last-room-pc-giveaway",
+    "url": "https://freebies.indiegala.com/last-room",
     "free_type": "keep",
     "status": "active",
     "start_at": "2026-10-19T11:58:10Z",
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-22T19:07:44Z",
+    "fetched_at": "2026-12-22T23:55:56Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -309,7 +309,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-22T19:08:03Z",
+    "fetched_at": "2026-12-22T23:55:56Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -325,14 +325,14 @@
     "id": "indiegala-3346",
     "platform": "indiegala",
     "title": "My Darkest Witch",
-    "url": "https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway",
+    "url": "https://freebies.indiegala.com/my-darkest-witch",
     "free_type": "keep",
     "status": "active",
     "start_at": "2026-10-30T13:33:46Z",
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-22T19:07:17Z",
+    "fetched_at": "2026-12-22T23:55:55Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -355,7 +355,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-22T19:07:02Z",
+    "fetched_at": "2026-12-22T23:55:55Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -378,7 +378,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-22T19:08:06Z",
+    "fetched_at": "2026-12-22T23:55:59Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -401,7 +401,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-22T19:06:49Z",
+    "fetched_at": "2026-12-22T23:55:54Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -424,7 +424,7 @@
     "end_at": "2027-01-05T23:59:59Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-22T19:06:48Z",
+    "fetched_at": "2026-12-22T23:55:52Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -447,7 +447,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-22T19:08:05Z",
+    "fetched_at": "2026-12-22T23:55:59Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -455,6 +455,29 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/689aece93310e.jpg",
+      "is_mobile": false,
+      "coupon": null
+    }
+  },
+  {
+    "id": "steam-3751810",
+    "platform": "steam",
+    "title": "CyberArena",
+    "url": "https://store.steampowered.com/app/3751810/",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": null,
+    "end_at": null,
+    "source": "keylol",
+    "confidence": "low",
+    "fetched_at": "2026-12-22T23:55:46Z",
+    "extra": {
+      "app_id": "3751810",
+      "sub_id": null,
+      "original_price": null,
+      "is_f2p_conversion": true,
+      "claim_channel": "page",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3751810/63d586ef87e19d3f80bb076c44dd9173fcfe1b49/header_schinese.jpg?t=1770467330",
       "is_mobile": false,
       "coupon": null
     }
@@ -470,7 +493,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-22T19:08:04Z",
+    "fetched_at": "2026-12-22T23:55:57Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -493,7 +516,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-22T19:08:05Z",
+    "fetched_at": "2026-12-22T23:55:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -516,7 +539,7 @@
     "end_at": "2026-12-22T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-22T19:06:48Z",
+    "fetched_at": "2026-12-22T23:55:54Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -539,7 +562,7 @@
     "end_at": null,
     "source": "unity_api",
     "confidence": "high",
-    "fetched_at": "2026-12-22T19:08:14Z",
+    "fetched_at": "2026-12-22T23:56:05Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
