@@ -10,7 +10,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-21T23:28:44Z",
+    "fetched_at": "2026-12-22T19:06:47Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -33,7 +33,7 @@
     "end_at": "2027-01-03T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-21T23:28:44Z",
+    "fetched_at": "2026-12-22T19:06:47Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -46,24 +46,24 @@
     }
   },
   {
-    "id": "epic-demonic-mahjong-b2778d",
+    "id": "epic-dungeon-clawler-e9f16f",
     "platform": "epic",
-    "title": "Demonic Mahjong",
-    "url": "https://store.epicgames.com/zh-CN/p/demonic-mahjong-b2778d",
+    "title": "Dungeon Clawler",
+    "url": "https://store.epicgames.com/zh-CN/p/dungeon-clawler-e9f16f",
     "free_type": "keep",
     "status": "active",
-    "start_at": "2026-12-21T16:00:00Z",
-    "end_at": "2026-12-22T16:00:00Z",
+    "start_at": "2026-12-22T16:00:00Z",
+    "end_at": "2026-12-23T16:00:00Z",
     "source": "epic_api",
     "confidence": "medium",
-    "fetched_at": "2026-12-21T23:28:36Z",
+    "fetched_at": "2026-12-22T19:06:41Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
       "original_price": null,
       "is_f2p_conversion": false,
       "claim_channel": "manual",
-      "image": "https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-185x7.png",
+      "image": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png",
       "is_mobile": false,
       "coupon": null
     }
@@ -79,7 +79,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-21T23:28:46Z",
+    "fetched_at": "2026-12-22T19:06:48Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -102,7 +102,7 @@
     "end_at": "2026-12-24T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-21T23:28:44Z",
+    "fetched_at": "2026-12-22T19:06:47Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -125,7 +125,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-21T23:28:46Z",
+    "fetched_at": "2026-12-22T19:06:48Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -148,7 +148,7 @@
     "end_at": "2026-12-29T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-21T23:28:55Z",
+    "fetched_at": "2026-12-22T19:08:11Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -171,7 +171,7 @@
     "end_at": "2026-12-29T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-21T23:28:55Z",
+    "fetched_at": "2026-12-22T19:08:11Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -194,7 +194,7 @@
     "end_at": "2026-12-29T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-21T23:28:55Z",
+    "fetched_at": "2026-12-22T19:08:11Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -217,7 +217,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-21T23:28:47Z",
+    "fetched_at": "2026-12-22T19:07:29Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -233,14 +233,14 @@
     "id": "indiegala-3324",
     "platform": "indiegala",
     "title": "Battle Ram",
-    "url": "https://freebies.indiegala.com/battle-ram?ref=gamerpower&tap_s=1069275-d1b8f4",
+    "url": "https://www.gamerpower.com/open/battle-ram-pc-giveaway",
     "free_type": "keep",
     "status": "active",
     "start_at": "2026-09-02T09:51:31Z",
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-21T23:28:48Z",
+    "fetched_at": "2026-12-22T19:08:01Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -263,7 +263,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-21T23:28:48Z",
+    "fetched_at": "2026-12-22T19:07:45Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -279,14 +279,14 @@
     "id": "indiegala-3331",
     "platform": "indiegala",
     "title": "Last Room",
-    "url": "https://freebies.indiegala.com/last-room",
+    "url": "https://www.gamerpower.com/open/last-room-pc-giveaway",
     "free_type": "keep",
     "status": "active",
     "start_at": "2026-10-19T11:58:10Z",
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-21T23:28:47Z",
+    "fetched_at": "2026-12-22T19:07:44Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -309,7 +309,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-21T23:28:48Z",
+    "fetched_at": "2026-12-22T19:08:03Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -325,14 +325,14 @@
     "id": "indiegala-3346",
     "platform": "indiegala",
     "title": "My Darkest Witch",
-    "url": "https://freebies.indiegala.com/my-darkest-witch",
+    "url": "https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway",
     "free_type": "keep",
     "status": "active",
     "start_at": "2026-10-30T13:33:46Z",
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-21T23:28:47Z",
+    "fetched_at": "2026-12-22T19:07:17Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -355,7 +355,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-21T23:28:47Z",
+    "fetched_at": "2026-12-22T19:07:02Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -378,7 +378,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-21T23:28:50Z",
+    "fetched_at": "2026-12-22T19:08:06Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -401,7 +401,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-21T23:28:47Z",
+    "fetched_at": "2026-12-22T19:06:49Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -424,7 +424,7 @@
     "end_at": "2027-01-05T23:59:59Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-21T23:28:44Z",
+    "fetched_at": "2026-12-22T19:06:48Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -432,29 +432,6 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/626ffdf25e02f.jpg",
-      "is_mobile": false,
-      "coupon": null
-    }
-  },
-  {
-    "id": "other-3900",
-    "platform": "other",
-    "title": "Bebok Invasion",
-    "url": "https://www.xbox.com/en-US/games/store/bebok-invasion/9nmsm9fhgqx4",
-    "free_type": "unknown",
-    "status": "active",
-    "start_at": "2026-12-19T18:55:28Z",
-    "end_at": null,
-    "source": "gamerpower",
-    "confidence": "low",
-    "fetched_at": "2026-12-21T23:28:43Z",
-    "extra": {
-      "app_id": null,
-      "sub_id": null,
-      "original_price": "$4.49",
-      "is_f2p_conversion": false,
-      "claim_channel": "manual",
-      "image": "https://www.gamerpower.com/offers/1b/6b27162120ac1.jpg",
       "is_mobile": false,
       "coupon": null
     }
@@ -470,7 +447,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-21T23:28:50Z",
+    "fetched_at": "2026-12-22T19:08:05Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -493,7 +470,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-21T23:28:48Z",
+    "fetched_at": "2026-12-22T19:08:04Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -516,7 +493,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-21T23:28:50Z",
+    "fetched_at": "2026-12-22T19:08:05Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -539,7 +516,7 @@
     "end_at": "2026-12-22T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-21T23:28:46Z",
+    "fetched_at": "2026-12-22T19:06:48Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -562,7 +539,7 @@
     "end_at": null,
     "source": "unity_api",
     "confidence": "high",
-    "fetched_at": "2026-12-21T23:28:56Z",
+    "fetched_at": "2026-12-22T19:08:14Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
