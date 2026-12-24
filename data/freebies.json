@@ -10,7 +10,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T12:43:34Z",
+    "fetched_at": "2026-12-24T19:25:56Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -19,6 +19,29 @@
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg",
       "is_mobile": false,
+      "coupon": null
+    }
+  },
+  {
+    "id": "epic-3909",
+    "platform": "epic",
+    "title": "Calico",
+    "url": "https://www.gamerpower.com/open/calico-mobile-giveaway",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2026-12-24T11:13:22Z",
+    "end_at": "2026-12-31T23:59:00Z",
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-24T19:25:56Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$11.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/6b2d4400c38b7.jpg",
+      "is_mobile": true,
       "coupon": null
     }
   },
@@ -33,7 +56,7 @@
     "end_at": "2027-01-03T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T12:43:34Z",
+    "fetched_at": "2026-12-24T19:25:56Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -41,29 +64,6 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/6b21cfbee416f.jpg",
-      "is_mobile": false,
-      "coupon": null
-    }
-  },
-  {
-    "id": "epic-fortune-seller-218103",
-    "platform": "epic",
-    "title": "Fortune Seller",
-    "url": "https://store.epicgames.com/zh-CN/p/fortune-seller-218103",
-    "free_type": "keep",
-    "status": "active",
-    "start_at": "2026-12-23T16:00:00Z",
-    "end_at": "2026-12-24T16:00:00Z",
-    "source": "epic_api",
-    "confidence": "medium",
-    "fetched_at": "2026-12-24T12:43:28Z",
-    "extra": {
-      "app_id": null,
-      "sub_id": null,
-      "original_price": null,
-      "is_f2p_conversion": false,
-      "claim_channel": "manual",
-      "image": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg",
       "is_mobile": false,
       "coupon": null
     }
@@ -79,7 +79,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T12:43:34Z",
+    "fetched_at": "2026-12-24T19:25:56Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -92,25 +92,25 @@
     }
   },
   {
-    "id": "epic-3889",
+    "id": "epic-sea-of-stars-sunset-edition-c9cf97",
     "platform": "epic",
-    "title": "The Dark Meadow",
-    "url": "https://www.gamerpower.com/open/the-dark-meadow-mobile-giveaway",
+    "title": "Sea of Stars: Sunset Edition",
+    "url": "https://store.epicgames.com/zh-CN/p/sea-of-stars-sunset-edition-c9cf97",
     "free_type": "keep",
     "status": "active",
-    "start_at": "2026-12-17T12:48:11Z",
-    "end_at": "2026-12-24T23:59:00Z",
-    "source": "gamerpower",
-    "confidence": "low",
-    "fetched_at": "2026-12-24T12:43:34Z",
+    "start_at": "2026-12-24T16:00:00Z",
+    "end_at": "2026-12-25T16:00:00Z",
+    "source": "epic_api",
+    "confidence": "medium",
+    "fetched_at": "2026-12-24T19:25:50Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
-      "original_price": "$5.99",
+      "original_price": null,
       "is_f2p_conversion": false,
       "claim_channel": "manual",
-      "image": "https://www.gamerpower.com/offers/1b/6b24205b9fe59.jpg",
-      "is_mobile": true,
+      "image": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg",
+      "is_mobile": false,
       "coupon": null
     }
   },
@@ -125,7 +125,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T12:43:34Z",
+    "fetched_at": "2026-12-24T19:25:56Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -148,7 +148,7 @@
     "end_at": "2026-12-29T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-24T12:43:43Z",
+    "fetched_at": "2026-12-24T19:26:06Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -171,7 +171,7 @@
     "end_at": "2026-12-29T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-24T12:43:43Z",
+    "fetched_at": "2026-12-24T19:26:06Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -194,7 +194,7 @@
     "end_at": "2026-12-29T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-24T12:43:43Z",
+    "fetched_at": "2026-12-24T19:26:06Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -217,7 +217,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T12:43:37Z",
+    "fetched_at": "2026-12-24T19:25:57Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -240,7 +240,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T12:43:37Z",
+    "fetched_at": "2026-12-24T19:25:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -263,7 +263,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T12:43:37Z",
+    "fetched_at": "2026-12-24T19:25:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -286,7 +286,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T12:43:37Z",
+    "fetched_at": "2026-12-24T19:25:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -309,7 +309,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T12:43:38Z",
+    "fetched_at": "2026-12-24T19:25:58Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -332,7 +332,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T12:43:35Z",
+    "fetched_at": "2026-12-24T19:25:57Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -355,7 +355,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T12:43:35Z",
+    "fetched_at": "2026-12-24T19:25:57Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -378,7 +378,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T12:43:38Z",
+    "fetched_at": "2026-12-24T19:26:01Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -401,7 +401,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T12:43:34Z",
+    "fetched_at": "2026-12-24T19:25:56Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -424,7 +424,7 @@
     "end_at": "2027-01-05T23:59:59Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T12:43:34Z",
+    "fetched_at": "2026-12-24T19:25:56Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -447,7 +447,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T12:43:38Z",
+    "fetched_at": "2026-12-24T19:26:01Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -470,7 +470,7 @@
     "end_at": null,
     "source": "keylol",
     "confidence": "low",
-    "fetched_at": "2026-12-24T12:43:29Z",
+    "fetched_at": "2026-12-24T19:25:53Z",
     "extra": {
       "app_id": "3751810",
       "sub_id": null,
@@ -493,7 +493,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T12:43:38Z",
+    "fetched_at": "2026-12-24T19:25:59Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -516,7 +516,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T12:43:38Z",
+    "fetched_at": "2026-12-24T19:26:01Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -526,29 +526,6 @@
       "image": "https://www.gamerpower.com/offers/1b/69567c4ee0fa3.jpg",
       "is_mobile": false,
       "coupon": null
-    }
-  },
-  {
-    "id": "unity-spells-pack-2-shadow-spells-335792",
-    "platform": "unity",
-    "title": "Spells Pack 2 - Shadow Spells",
-    "url": "https://assetstore.unity.com/packages/vfx/particles/spells/spells-pack-2-shadow-spells-335792",
-    "free_type": "keep",
-    "status": "active",
-    "start_at": null,
-    "end_at": null,
-    "source": "unity_api",
-    "confidence": "high",
-    "fetched_at": "2026-12-24T12:43:44Z",
-    "extra": {
-      "app_id": null,
-      "sub_id": null,
-      "original_price": null,
-      "is_f2p_conversion": false,
-      "claim_channel": "manual",
-      "image": "https://assetstorev1-prd-cdn.unity3d.com/key-image/6a5bf964-386f-41dc-be74-5337b7f8d0ab.jpg?v=1",
-      "is_mobile": false,
-      "coupon": "ZAKHAN"
     }
   }
 ]
