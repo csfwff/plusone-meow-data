@@ -10,7 +10,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T19:25:56Z",
+    "fetched_at": "2026-12-25T18:56:03Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -33,7 +33,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T19:25:56Z",
+    "fetched_at": "2026-12-25T18:56:00Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -56,7 +56,7 @@
     "end_at": "2027-01-03T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T19:25:56Z",
+    "fetched_at": "2026-12-25T18:56:03Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -64,6 +64,29 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/6b21cfbee416f.jpg",
+      "is_mobile": false,
+      "coupon": null
+    }
+  },
+  {
+    "id": "epic-deathloop",
+    "platform": "epic",
+    "title": "DEATHLOOP",
+    "url": "https://store.epicgames.com/zh-CN/p/deathloop",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2026-12-25T16:00:00Z",
+    "end_at": "2026-12-26T16:00:00Z",
+    "source": "epic_api",
+    "confidence": "medium",
+    "fetched_at": "2026-12-25T18:55:54Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": null,
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93",
       "is_mobile": false,
       "coupon": null
     }
@@ -79,7 +102,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T19:25:56Z",
+    "fetched_at": "2026-12-25T18:56:03Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -87,29 +110,6 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/6b1a077733ee3.jpg",
-      "is_mobile": false,
-      "coupon": null
-    }
-  },
-  {
-    "id": "epic-sea-of-stars-sunset-edition-c9cf97",
-    "platform": "epic",
-    "title": "Sea of Stars: Sunset Edition",
-    "url": "https://store.epicgames.com/zh-CN/p/sea-of-stars-sunset-edition-c9cf97",
-    "free_type": "keep",
-    "status": "active",
-    "start_at": "2026-12-24T16:00:00Z",
-    "end_at": "2026-12-25T16:00:00Z",
-    "source": "epic_api",
-    "confidence": "medium",
-    "fetched_at": "2026-12-24T19:25:50Z",
-    "extra": {
-      "app_id": null,
-      "sub_id": null,
-      "original_price": null,
-      "is_f2p_conversion": false,
-      "claim_channel": "manual",
-      "image": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg",
       "is_mobile": false,
       "coupon": null
     }
@@ -125,7 +125,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T19:25:56Z",
+    "fetched_at": "2026-12-25T18:56:03Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -148,7 +148,7 @@
     "end_at": "2026-12-29T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-24T19:26:06Z",
+    "fetched_at": "2026-12-25T18:56:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -171,7 +171,7 @@
     "end_at": "2026-12-29T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-24T19:26:06Z",
+    "fetched_at": "2026-12-25T18:56:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -194,7 +194,7 @@
     "end_at": "2026-12-29T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-24T19:26:06Z",
+    "fetched_at": "2026-12-25T18:56:13Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -202,6 +202,29 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://media.fab.com/image_previews/gallery_images/0da4a4e9-4dd9-49fe-be0b-1892ec24bbeb/31684545-e491-4dec-9059-18466eaea8e9.jpg",
+      "is_mobile": false,
+      "coupon": null
+    }
+  },
+  {
+    "id": "gog-3910",
+    "platform": "gog",
+    "title": "Memoria",
+    "url": "https://www.gog.com/en/game/memoria",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2026-12-25T09:38:18Z",
+    "end_at": "2026-12-28T23:59:00Z",
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-25T18:55:58Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$19.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/6b2e7f484d570.jpg",
       "is_mobile": false,
       "coupon": null
     }
@@ -217,7 +240,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T19:25:57Z",
+    "fetched_at": "2026-12-25T18:56:04Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -240,7 +263,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T19:25:58Z",
+    "fetched_at": "2026-12-25T18:56:05Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -263,7 +286,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T19:25:58Z",
+    "fetched_at": "2026-12-25T18:56:05Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -271,6 +294,29 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/68f40b259de93.jpg",
+      "is_mobile": false,
+      "coupon": null
+    }
+  },
+  {
+    "id": "indiegala-819",
+    "platform": "indiegala",
+    "title": "Exit Limbo: Opening",
+    "url": "https://freebies.indiegala.com/exit-limbo-opening?ref=gamerpower",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2026-12-25T08:36:43Z",
+    "end_at": null,
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-25T18:56:00Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$6.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/6079878af2b57.jpg",
       "is_mobile": false,
       "coupon": null
     }
@@ -286,7 +332,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T19:25:58Z",
+    "fetched_at": "2026-12-25T18:56:04Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -294,29 +340,6 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/68f91bd81c328.jpg",
-      "is_mobile": false,
-      "coupon": null
-    }
-  },
-  {
-    "id": "indiegala-3316",
-    "platform": "indiegala",
-    "title": "Leaper",
-    "url": "https://freebies.indiegala.com/leaper",
-    "free_type": "keep",
-    "status": "active",
-    "start_at": "2026-08-26T07:55:48Z",
-    "end_at": null,
-    "source": "gamerpower",
-    "confidence": "low",
-    "fetched_at": "2026-12-24T19:25:58Z",
-    "extra": {
-      "app_id": null,
-      "sub_id": null,
-      "original_price": "$4.99",
-      "is_f2p_conversion": false,
-      "claim_channel": "manual",
-      "image": "https://www.gamerpower.com/offers/1b/68e6513c31514.jpg",
       "is_mobile": false,
       "coupon": null
     }
@@ -332,7 +355,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T19:25:57Z",
+    "fetched_at": "2026-12-25T18:56:04Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -355,7 +378,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T19:25:57Z",
+    "fetched_at": "2026-12-25T18:56:03Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -363,6 +386,52 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/68fcca241e9d0.jpg",
+      "is_mobile": false,
+      "coupon": null
+    }
+  },
+  {
+    "id": "itch-1669",
+    "platform": "itch",
+    "title": "Assassin at Crimson Keep",
+    "url": "https://shadowglass.itch.io/assassin-at-crimson-keep",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2026-12-23T09:20:43Z",
+    "end_at": "2027-01-05T23:59:59Z",
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-25T18:56:01Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$4.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/62e41a3c35b09.jpg",
+      "is_mobile": false,
+      "coupon": null
+    }
+  },
+  {
+    "id": "itch-3676",
+    "platform": "itch",
+    "title": "Dire Echo (itchio)",
+    "url": "https://truegamesstudio.itch.io/dire-echo",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2026-12-23T14:53:19Z",
+    "end_at": "2026-12-31T23:59:00Z",
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-25T18:56:00Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$5.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/6a27eafa35794.jpg",
       "is_mobile": false,
       "coupon": null
     }
@@ -378,7 +447,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T19:26:01Z",
+    "fetched_at": "2026-12-25T18:56:08Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -386,6 +455,213 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/63c6f67bb9c8b.jpg",
+      "is_mobile": false,
+      "coupon": null
+    }
+  },
+  {
+    "id": "itch-3911",
+    "platform": "itch",
+    "title": "Easy as Pi",
+    "url": "https://snugpig.itch.io/easy-as-pi",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2026-12-23T09:42:34Z",
+    "end_at": "2027-01-05T23:59:00Z",
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-25T18:56:01Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$3.14",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/6b2e80da49f74.jpg",
+      "is_mobile": false,
+      "coupon": null
+    }
+  },
+  {
+    "id": "itch-3913",
+    "platform": "itch",
+    "title": "Hotdog Killer",
+    "url": "https://imranaziz.itch.io/hotdogkiller",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2026-12-25T09:37:18Z",
+    "end_at": "2027-01-01T23:59:00Z",
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-25T18:55:59Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$3.50",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/6b2e83d619786.jpg",
+      "is_mobile": false,
+      "coupon": null
+    }
+  },
+  {
+    "id": "itch-3914",
+    "platform": "itch",
+    "title": "Labyrinthine Dreams",
+    "url": "https://artbane.itch.io/labyrinthine-dreams",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2026-12-25T09:37:18Z",
+    "end_at": "2027-01-05T23:59:00Z",
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-25T18:55:59Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$5.00",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/6b2e85f969f1b.jpg",
+      "is_mobile": false,
+      "coupon": null
+    }
+  },
+  {
+    "id": "itch-3628",
+    "platform": "itch",
+    "title": "Liminal Lane",
+    "url": "https://ravenhome.itch.io/liminal-lane",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2026-12-23T14:20:40Z",
+    "end_at": "2027-01-01T23:59:00Z",
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-25T18:56:01Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$1.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/69fe517a04b6a.jpg",
+      "is_mobile": false,
+      "coupon": null
+    }
+  },
+  {
+    "id": "itch-3771",
+    "platform": "itch",
+    "title": "Liminal Space Holiday",
+    "url": "https://ravenhome.itch.io/liminal-space-holiday",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2026-12-23T09:13:46Z",
+    "end_at": "2027-01-01T23:59:00Z",
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-25T18:56:02Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$3.00",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/6aa2ad0a69420.jpg",
+      "is_mobile": false,
+      "coupon": null
+    }
+  },
+  {
+    "id": "itch-3096",
+    "platform": "itch",
+    "title": "Madness Inside",
+    "url": "https://zv-games.itch.io/madness-inside",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2026-12-23T09:03:43Z",
+    "end_at": "2026-12-31T23:59:59Z",
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-25T18:56:02Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$6.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/67c76007697b3.jpg",
+      "is_mobile": false,
+      "coupon": null
+    }
+  },
+  {
+    "id": "itch-3386",
+    "platform": "itch",
+    "title": "Maze Burrow",
+    "url": "https://kimimaru.itch.io/maze-burrow",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2026-12-23T08:01:47Z",
+    "end_at": "2027-01-05T23:59:00Z",
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-25T18:56:03Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$2.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/69299d3b3bc10.jpg",
+      "is_mobile": false,
+      "coupon": null
+    }
+  },
+  {
+    "id": "itch-3697",
+    "platform": "itch",
+    "title": "NIGHTBELL",
+    "url": "https://truegamesstudio.itch.io/nightbell",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2026-12-23T15:49:40Z",
+    "end_at": "2026-12-31T23:59:00Z",
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-25T18:56:00Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$3.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/6a456f543d3c9.jpg",
+      "is_mobile": false,
+      "coupon": null
+    }
+  },
+  {
+    "id": "itch-3765",
+    "platform": "itch",
+    "title": "Poubelle City",
+    "url": "https://rono-ok.itch.io/poubelle-city",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2026-12-23T11:22:34Z",
+    "end_at": "2026-12-25T23:59:00Z",
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-25T18:56:01Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$3.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/6a9990ba771d1.jpg",
       "is_mobile": false,
       "coupon": null
     }
@@ -401,7 +677,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T19:25:56Z",
+    "fetched_at": "2026-12-25T18:56:03Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -409,6 +685,98 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
+      "is_mobile": false,
+      "coupon": null
+    }
+  },
+  {
+    "id": "itch-3432",
+    "platform": "itch",
+    "title": "Saga of the Moon Priestess",
+    "url": "https://pixel-trash.itch.io/saga-of-the-moon-priestess",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2026-12-25T09:07:06Z",
+    "end_at": "2026-12-25T23:59:00Z",
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-25T18:55:59Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$5.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/694d5a27e244c.jpg",
+      "is_mobile": false,
+      "coupon": null
+    }
+  },
+  {
+    "id": "itch-3553",
+    "platform": "itch",
+    "title": "Sleep Demon (Itchio)",
+    "url": "https://ravenhome.itch.io/sleep-demon",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2026-07-01T20:24:19Z",
+    "end_at": "2027-01-01T23:59:00Z",
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-25T18:56:05Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$1.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/69ca788f5d0d4.jpg",
+      "is_mobile": false,
+      "coupon": null
+    }
+  },
+  {
+    "id": "itch-3595",
+    "platform": "itch",
+    "title": "The Lost Painter (itchio)",
+    "url": "https://ravenhome.itch.io/the-lost-painter",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2026-12-23T08:07:10Z",
+    "end_at": "2027-01-01T23:59:00Z",
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-25T18:56:02Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$2.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/69e7686e9561b.jpg",
+      "is_mobile": false,
+      "coupon": null
+    }
+  },
+  {
+    "id": "itch-3912",
+    "platform": "itch",
+    "title": "What Happened to Squad 7",
+    "url": "https://bluescarfgames.itch.io/what-happened-to-squad-7",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2026-12-25T08:37:00Z",
+    "end_at": "2027-01-05T23:59:00Z",
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-25T18:56:00Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$1.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/6b2e829d24553.jpg",
       "is_mobile": false,
       "coupon": null
     }
@@ -424,7 +792,7 @@
     "end_at": "2027-01-05T23:59:59Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T19:25:56Z",
+    "fetched_at": "2026-12-25T18:56:03Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -447,7 +815,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T19:26:01Z",
+    "fetched_at": "2026-12-25T18:56:08Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -470,7 +838,7 @@
     "end_at": null,
     "source": "keylol",
     "confidence": "low",
-    "fetched_at": "2026-12-24T19:25:53Z",
+    "fetched_at": "2026-12-25T18:55:57Z",
     "extra": {
       "app_id": "3751810",
       "sub_id": null,
@@ -493,7 +861,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T19:25:59Z",
+    "fetched_at": "2026-12-25T18:56:05Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -516,7 +884,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-24T19:26:01Z",
+    "fetched_at": "2026-12-25T18:56:07Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
