@@ -10,7 +10,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:10Z",
+    "fetched_at": "2026-12-27T22:47:46Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -33,7 +33,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:06Z",
+    "fetched_at": "2026-12-27T22:47:42Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -56,7 +56,7 @@
     "end_at": "2027-01-03T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:09Z",
+    "fetched_at": "2026-12-27T22:47:46Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -79,7 +79,7 @@
     "end_at": "2026-12-28T16:00:00Z",
     "source": "epic_api",
     "confidence": "medium",
-    "fetched_at": "2026-12-27T18:43:57Z",
+    "fetched_at": "2026-12-27T22:47:31Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -102,7 +102,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:10Z",
+    "fetched_at": "2026-12-27T22:47:46Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -125,7 +125,7 @@
     "end_at": "2026-12-29T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:04Z",
+    "fetched_at": "2026-12-27T22:47:40Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -148,7 +148,7 @@
     "end_at": "2027-01-02T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:04Z",
+    "fetched_at": "2026-12-27T22:47:40Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -171,7 +171,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:10Z",
+    "fetched_at": "2026-12-27T22:47:46Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -194,7 +194,7 @@
     "end_at": "2026-12-29T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-27T18:44:52Z",
+    "fetched_at": "2026-12-27T22:47:56Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -217,7 +217,7 @@
     "end_at": "2026-12-29T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-27T18:44:52Z",
+    "fetched_at": "2026-12-27T22:47:56Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -240,7 +240,7 @@
     "end_at": "2026-12-29T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-27T18:44:52Z",
+    "fetched_at": "2026-12-27T22:47:56Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -263,7 +263,7 @@
     "end_at": "2026-12-28T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:05Z",
+    "fetched_at": "2026-12-27T22:47:40Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -286,7 +286,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:27Z",
+    "fetched_at": "2026-12-27T22:47:47Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -309,7 +309,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:44Z",
+    "fetched_at": "2026-12-27T22:47:48Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -325,14 +325,14 @@
     "id": "indiegala-3328",
     "platform": "indiegala",
     "title": "Best Plumber",
-    "url": "https://www.gamerpower.com/open/best-plumber-pc-giveaway",
+    "url": "https://freebies.indiegala.com/best-plumber",
     "free_type": "keep",
     "status": "active",
     "start_at": "2026-09-25T13:41:01Z",
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:43Z",
+    "fetched_at": "2026-12-27T22:47:48Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -355,7 +355,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:06Z",
+    "fetched_at": "2026-12-27T22:47:41Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -378,7 +378,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:28Z",
+    "fetched_at": "2026-12-27T22:47:48Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -394,14 +394,14 @@
     "id": "indiegala-3346",
     "platform": "indiegala",
     "title": "My Darkest Witch",
-    "url": "https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway",
+    "url": "https://freebies.indiegala.com/my-darkest-witch",
     "free_type": "keep",
     "status": "active",
     "start_at": "2026-10-30T13:33:46Z",
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:26Z",
+    "fetched_at": "2026-12-27T22:47:47Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -424,7 +424,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:11Z",
+    "fetched_at": "2026-12-27T22:47:47Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -447,7 +447,7 @@
     "end_at": "2027-01-05T23:59:59Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:07Z",
+    "fetched_at": "2026-12-27T22:47:44Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -470,7 +470,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:07Z",
+    "fetched_at": "2026-12-27T22:47:43Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -493,7 +493,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:47Z",
+    "fetched_at": "2026-12-27T22:47:51Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -516,7 +516,7 @@
     "end_at": "2027-01-05T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:07Z",
+    "fetched_at": "2026-12-27T22:47:44Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -539,7 +539,7 @@
     "end_at": "2027-01-01T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:05Z",
+    "fetched_at": "2026-12-27T22:47:41Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -562,7 +562,7 @@
     "end_at": "2027-01-05T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:06Z",
+    "fetched_at": "2026-12-27T22:47:41Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -585,7 +585,7 @@
     "end_at": "2027-01-01T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:07Z",
+    "fetched_at": "2026-12-27T22:47:44Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -608,7 +608,7 @@
     "end_at": "2027-01-01T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:08Z",
+    "fetched_at": "2026-12-27T22:47:45Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -631,7 +631,7 @@
     "end_at": "2026-12-31T23:59:59Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:08Z",
+    "fetched_at": "2026-12-27T22:47:45Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -654,7 +654,7 @@
     "end_at": "2027-01-05T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:09Z",
+    "fetched_at": "2026-12-27T22:47:46Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -677,7 +677,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:06Z",
+    "fetched_at": "2026-12-27T22:47:42Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -700,7 +700,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:10Z",
+    "fetched_at": "2026-12-27T22:47:46Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -723,7 +723,7 @@
     "end_at": "2027-01-01T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:44Z",
+    "fetched_at": "2026-12-27T22:47:48Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -746,7 +746,7 @@
     "end_at": "2027-01-01T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:09Z",
+    "fetched_at": "2026-12-27T22:47:46Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -769,7 +769,7 @@
     "end_at": "2027-01-05T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:06Z",
+    "fetched_at": "2026-12-27T22:47:41Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -792,7 +792,7 @@
     "end_at": "2027-01-05T23:59:59Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:10Z",
+    "fetched_at": "2026-12-27T22:47:46Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -815,7 +815,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:47Z",
+    "fetched_at": "2026-12-27T22:47:50Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -838,7 +838,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:44Z",
+    "fetched_at": "2026-12-27T22:47:48Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -861,7 +861,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-27T18:44:46Z",
+    "fetched_at": "2026-12-27T22:47:50Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
