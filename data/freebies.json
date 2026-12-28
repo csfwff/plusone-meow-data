@@ -1,5 +1,28 @@
 [
   {
+    "id": "epic-alien-isolation",
+    "platform": "epic",
+    "title": "Alien: Isolation",
+    "url": "https://store.epicgames.com/zh-CN/p/alien-isolation",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2026-12-28T16:00:00Z",
+    "end_at": "2026-12-29T16:00:00Z",
+    "source": "epic_api",
+    "confidence": "medium",
+    "fetched_at": "2026-12-28T21:25:12Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": null,
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg",
+      "is_mobile": false,
+      "coupon": null
+    }
+  },
+  {
     "id": "epic-3886",
     "platform": "epic",
     "title": "Bunnyhop",
@@ -10,7 +33,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:43:01Z",
+    "fetched_at": "2026-12-28T21:25:24Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -33,7 +56,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:42:58Z",
+    "fetched_at": "2026-12-28T21:25:22Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -56,7 +79,7 @@
     "end_at": "2027-01-03T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:43:01Z",
+    "fetched_at": "2026-12-28T21:25:24Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -64,29 +87,6 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/6b21cfbee416f.jpg",
-      "is_mobile": false,
-      "coupon": null
-    }
-  },
-  {
-    "id": "epic-monument-valley-3-e8f642",
-    "platform": "epic",
-    "title": "Monument Valley 3",
-    "url": "https://store.epicgames.com/zh-CN/p/monument-valley-3-e8f642",
-    "free_type": "keep",
-    "status": "active",
-    "start_at": "2026-12-27T16:00:00Z",
-    "end_at": "2026-12-28T16:00:00Z",
-    "source": "epic_api",
-    "confidence": "medium",
-    "fetched_at": "2026-12-28T02:42:47Z",
-    "extra": {
-      "app_id": null,
-      "sub_id": null,
-      "original_price": null,
-      "is_f2p_conversion": false,
-      "claim_channel": "manual",
-      "image": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png",
       "is_mobile": false,
       "coupon": null
     }
@@ -102,7 +102,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:43:03Z",
+    "fetched_at": "2026-12-28T21:25:25Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -125,7 +125,7 @@
     "end_at": "2026-12-29T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:42:56Z",
+    "fetched_at": "2026-12-28T21:25:21Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -148,7 +148,7 @@
     "end_at": "2027-01-02T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:42:56Z",
+    "fetched_at": "2026-12-28T21:25:21Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -171,7 +171,7 @@
     "end_at": "2027-01-10T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:42:55Z",
+    "fetched_at": "2026-12-28T21:25:21Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -194,7 +194,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:43:03Z",
+    "fetched_at": "2026-12-28T21:25:25Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -217,7 +217,7 @@
     "end_at": "2026-12-29T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-28T02:43:14Z",
+    "fetched_at": "2026-12-28T21:25:33Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -240,7 +240,7 @@
     "end_at": "2026-12-29T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-28T02:43:14Z",
+    "fetched_at": "2026-12-28T21:25:33Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -263,7 +263,7 @@
     "end_at": "2026-12-29T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-28T02:43:14Z",
+    "fetched_at": "2026-12-28T21:25:33Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -271,29 +271,6 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://media.fab.com/image_previews/gallery_images/0da4a4e9-4dd9-49fe-be0b-1892ec24bbeb/31684545-e491-4dec-9059-18466eaea8e9.jpg",
-      "is_mobile": false,
-      "coupon": null
-    }
-  },
-  {
-    "id": "gog-3910",
-    "platform": "gog",
-    "title": "Memoria",
-    "url": "https://www.gog.com/en/game/memoria",
-    "free_type": "keep",
-    "status": "active",
-    "start_at": "2026-12-25T09:38:18Z",
-    "end_at": "2026-12-28T23:59:00Z",
-    "source": "gamerpower",
-    "confidence": "low",
-    "fetched_at": "2026-12-28T02:42:56Z",
-    "extra": {
-      "app_id": null,
-      "sub_id": null,
-      "original_price": "$19.99",
-      "is_f2p_conversion": false,
-      "claim_channel": "manual",
-      "image": "https://www.gamerpower.com/offers/1b/6b2e7f484d570.jpg",
       "is_mobile": false,
       "coupon": null
     }
@@ -309,7 +286,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:43:04Z",
+    "fetched_at": "2026-12-28T21:25:26Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -332,7 +309,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:43:05Z",
+    "fetched_at": "2026-12-28T21:25:27Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -355,7 +332,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:43:05Z",
+    "fetched_at": "2026-12-28T21:25:27Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -378,7 +355,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:42:57Z",
+    "fetched_at": "2026-12-28T21:25:22Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -401,7 +378,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:43:05Z",
+    "fetched_at": "2026-12-28T21:25:26Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -424,7 +401,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:43:04Z",
+    "fetched_at": "2026-12-28T21:25:26Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -447,7 +424,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:43:04Z",
+    "fetched_at": "2026-12-28T21:25:25Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -470,7 +447,7 @@
     "end_at": "2027-01-05T23:59:59Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:42:59Z",
+    "fetched_at": "2026-12-28T21:25:23Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -493,7 +470,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:42:58Z",
+    "fetched_at": "2026-12-28T21:25:23Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -516,7 +493,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:43:09Z",
+    "fetched_at": "2026-12-28T21:25:28Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -539,7 +516,7 @@
     "end_at": "2027-01-05T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:42:58Z",
+    "fetched_at": "2026-12-28T21:25:23Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -562,7 +539,7 @@
     "end_at": "2027-01-01T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:42:56Z",
+    "fetched_at": "2026-12-28T21:25:21Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -585,7 +562,7 @@
     "end_at": "2027-01-05T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:42:57Z",
+    "fetched_at": "2026-12-28T21:25:22Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -608,7 +585,7 @@
     "end_at": "2027-01-01T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:42:58Z",
+    "fetched_at": "2026-12-28T21:25:23Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -631,7 +608,7 @@
     "end_at": "2027-01-01T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:42:59Z",
+    "fetched_at": "2026-12-28T21:25:24Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -654,7 +631,7 @@
     "end_at": "2026-12-31T23:59:59Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:42:59Z",
+    "fetched_at": "2026-12-28T21:25:24Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -677,7 +654,7 @@
     "end_at": "2027-01-05T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:43:01Z",
+    "fetched_at": "2026-12-28T21:25:24Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -700,7 +677,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:42:58Z",
+    "fetched_at": "2026-12-28T21:25:23Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -723,7 +700,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:43:03Z",
+    "fetched_at": "2026-12-28T21:25:25Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -746,7 +723,7 @@
     "end_at": "2027-01-01T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:43:06Z",
+    "fetched_at": "2026-12-28T21:25:27Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -769,7 +746,7 @@
     "end_at": "2027-01-01T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:42:59Z",
+    "fetched_at": "2026-12-28T21:25:24Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -792,7 +769,7 @@
     "end_at": "2027-01-05T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:42:57Z",
+    "fetched_at": "2026-12-28T21:25:22Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -815,7 +792,7 @@
     "end_at": "2027-01-05T23:59:59Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:43:03Z",
+    "fetched_at": "2026-12-28T21:25:24Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -838,7 +815,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:43:09Z",
+    "fetched_at": "2026-12-28T21:25:28Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -861,7 +838,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:43:05Z",
+    "fetched_at": "2026-12-28T21:25:27Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -884,7 +861,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-28T02:43:08Z",
+    "fetched_at": "2026-12-28T21:25:27Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
