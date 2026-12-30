@@ -1,5 +1,28 @@
 [
   {
+    "id": "epic-another-crabs-treasure-643c46",
+    "platform": "epic",
+    "title": "Another Crab's Treasure",
+    "url": "https://store.epicgames.com/zh-CN/p/another-crabs-treasure-643c46",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2026-12-30T16:00:00Z",
+    "end_at": "2026-12-31T16:00:00Z",
+    "source": "epic_api",
+    "confidence": "medium",
+    "fetched_at": "2026-12-30T16:27:10Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": null,
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg",
+      "is_mobile": false,
+      "coupon": null
+    }
+  },
+  {
     "id": "epic-3886",
     "platform": "epic",
     "title": "Bunnyhop",
@@ -10,7 +33,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:24Z",
+    "fetched_at": "2026-12-30T16:27:19Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -33,7 +56,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:21Z",
+    "fetched_at": "2026-12-30T16:27:17Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -56,7 +79,7 @@
     "end_at": "2027-01-03T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:24Z",
+    "fetched_at": "2026-12-30T16:27:19Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -79,7 +102,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:25Z",
+    "fetched_at": "2026-12-30T16:27:19Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -87,29 +110,6 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/6b1a077733ee3.jpg",
-      "is_mobile": false,
-      "coupon": null
-    }
-  },
-  {
-    "id": "epic-the-survivalists-a43bfc",
-    "platform": "epic",
-    "title": "The Survivalists",
-    "url": "https://store.epicgames.com/zh-CN/p/the-survivalists-a43bfc",
-    "free_type": "keep",
-    "status": "active",
-    "start_at": "2026-12-29T16:00:00Z",
-    "end_at": "2026-12-30T16:00:00Z",
-    "source": "epic_api",
-    "confidence": "medium",
-    "fetched_at": "2026-12-30T01:28:12Z",
-    "extra": {
-      "app_id": null,
-      "sub_id": null,
-      "original_price": null,
-      "is_f2p_conversion": false,
-      "claim_channel": "manual",
-      "image": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png",
       "is_mobile": false,
       "coupon": null
     }
@@ -125,7 +125,7 @@
     "end_at": "2027-01-02T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:20Z",
+    "fetched_at": "2026-12-30T16:27:16Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -148,7 +148,7 @@
     "end_at": "2027-01-10T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:20Z",
+    "fetched_at": "2026-12-30T16:27:16Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -171,7 +171,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:25Z",
+    "fetched_at": "2026-12-30T16:27:20Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -194,7 +194,7 @@
     "end_at": "2027-01-12T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-30T01:28:32Z",
+    "fetched_at": "2026-12-30T16:27:28Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -217,7 +217,7 @@
     "end_at": "2027-01-12T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-30T01:28:32Z",
+    "fetched_at": "2026-12-30T16:27:28Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -240,7 +240,7 @@
     "end_at": "2027-01-12T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-30T01:28:32Z",
+    "fetched_at": "2026-12-30T16:27:28Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -248,6 +248,29 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://media.fab.com/image_previews/gallery_images/d5716146-17e0-4b12-945f-5150fdcc8917/18bdc527-8e68-44c6-bba5-7abeeba6fe8e.jpg",
+      "is_mobile": false,
+      "coupon": null
+    }
+  },
+  {
+    "id": "gog-3921",
+    "platform": "gog",
+    "title": "Anna's Quest",
+    "url": "https://www.gog.com/en/game/annas_quest",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2026-12-30T09:12:17Z",
+    "end_at": "2027-01-02T23:59:00Z",
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-30T16:27:16Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$19.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/6b3510a9390fa.jpg",
       "is_mobile": false,
       "coupon": null
     }
@@ -263,7 +286,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:26Z",
+    "fetched_at": "2026-12-30T16:27:21Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -286,7 +309,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:26Z",
+    "fetched_at": "2026-12-30T16:27:21Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -309,7 +332,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:26Z",
+    "fetched_at": "2026-12-30T16:27:21Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -332,7 +355,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:21Z",
+    "fetched_at": "2026-12-30T16:27:17Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -355,7 +378,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:26Z",
+    "fetched_at": "2026-12-30T16:27:21Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -378,7 +401,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:25Z",
+    "fetched_at": "2026-12-30T16:27:20Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -401,7 +424,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:25Z",
+    "fetched_at": "2026-12-30T16:27:20Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -424,7 +447,7 @@
     "end_at": "2027-01-05T23:59:59Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:23Z",
+    "fetched_at": "2026-12-30T16:27:18Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -447,7 +470,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:22Z",
+    "fetched_at": "2026-12-30T16:27:18Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -470,7 +493,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:27Z",
+    "fetched_at": "2026-12-30T16:27:23Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -493,7 +516,7 @@
     "end_at": "2027-01-05T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:23Z",
+    "fetched_at": "2026-12-30T16:27:18Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -516,7 +539,7 @@
     "end_at": "2027-01-01T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:21Z",
+    "fetched_at": "2026-12-30T16:27:16Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -539,7 +562,7 @@
     "end_at": "2027-01-05T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:21Z",
+    "fetched_at": "2026-12-30T16:27:16Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -562,7 +585,7 @@
     "end_at": "2027-01-01T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:22Z",
+    "fetched_at": "2026-12-30T16:27:18Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -585,7 +608,7 @@
     "end_at": "2027-01-01T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:23Z",
+    "fetched_at": "2026-12-30T16:27:18Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -608,7 +631,7 @@
     "end_at": "2026-12-31T23:59:59Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:24Z",
+    "fetched_at": "2026-12-30T16:27:19Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -631,7 +654,7 @@
     "end_at": "2027-01-05T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:24Z",
+    "fetched_at": "2026-12-30T16:27:19Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -654,7 +677,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:22Z",
+    "fetched_at": "2026-12-30T16:27:18Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -677,7 +700,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:25Z",
+    "fetched_at": "2026-12-30T16:27:20Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -700,7 +723,7 @@
     "end_at": "2027-01-01T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:26Z",
+    "fetched_at": "2026-12-30T16:27:22Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -723,7 +746,7 @@
     "end_at": "2027-01-01T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:24Z",
+    "fetched_at": "2026-12-30T16:27:19Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -746,7 +769,7 @@
     "end_at": "2027-01-05T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:21Z",
+    "fetched_at": "2026-12-30T16:27:17Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -769,7 +792,7 @@
     "end_at": "2027-01-05T23:59:59Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:25Z",
+    "fetched_at": "2026-12-30T16:27:19Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -792,7 +815,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:27Z",
+    "fetched_at": "2026-12-30T16:27:22Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -800,6 +823,29 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/689aece93310e.jpg",
+      "is_mobile": false,
+      "coupon": null
+    }
+  },
+  {
+    "id": "steam-4777880",
+    "platform": "steam",
+    "title": "Deep Drift Signal Below",
+    "url": "https://store.steampowered.com/app/4777880/",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": null,
+    "end_at": "2027-01-15T15:59:00Z",
+    "source": "keylol",
+    "confidence": "low",
+    "fetched_at": "2026-12-30T16:27:12Z",
+    "extra": {
+      "app_id": "4777880",
+      "sub_id": null,
+      "original_price": null,
+      "is_f2p_conversion": true,
+      "claim_channel": "page",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4777880/c7c049b19b6fa5e5b41740b44d2bda50ea511d5b/header.jpg?t=1798022186",
       "is_mobile": false,
       "coupon": null
     }
@@ -815,7 +861,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:26Z",
+    "fetched_at": "2026-12-30T16:27:22Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -838,7 +884,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-30T01:28:26Z",
+    "fetched_at": "2026-12-30T16:27:22Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
