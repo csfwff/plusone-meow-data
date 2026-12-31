@@ -1,28 +1,5 @@
 [
   {
-    "id": "epic-another-crabs-treasure-643c46",
-    "platform": "epic",
-    "title": "Another Crab's Treasure",
-    "url": "https://store.epicgames.com/zh-CN/p/another-crabs-treasure-643c46",
-    "free_type": "keep",
-    "status": "active",
-    "start_at": "2026-12-30T16:00:00Z",
-    "end_at": "2026-12-31T16:00:00Z",
-    "source": "epic_api",
-    "confidence": "medium",
-    "fetched_at": "2026-12-31T02:55:50Z",
-    "extra": {
-      "app_id": null,
-      "sub_id": null,
-      "original_price": null,
-      "is_f2p_conversion": false,
-      "claim_channel": "manual",
-      "image": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg",
-      "is_mobile": false,
-      "coupon": null
-    }
-  },
-  {
     "id": "epic-3886",
     "platform": "epic",
     "title": "Bunnyhop",
@@ -33,7 +10,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:55:58Z",
+    "fetched_at": "2026-12-31T18:01:51Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -42,29 +19,6 @@
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg",
       "is_mobile": false,
-      "coupon": null
-    }
-  },
-  {
-    "id": "epic-3909",
-    "platform": "epic",
-    "title": "Calico",
-    "url": "https://www.gamerpower.com/open/calico-mobile-giveaway",
-    "free_type": "keep",
-    "status": "active",
-    "start_at": "2026-12-24T11:13:22Z",
-    "end_at": "2026-12-31T23:59:00Z",
-    "source": "gamerpower",
-    "confidence": "low",
-    "fetched_at": "2026-12-31T02:55:56Z",
-    "extra": {
-      "app_id": null,
-      "sub_id": null,
-      "original_price": "$11.99",
-      "is_f2p_conversion": false,
-      "claim_channel": "manual",
-      "image": "https://www.gamerpower.com/offers/1b/6b2d4400c38b7.jpg",
-      "is_mobile": true,
       "coupon": null
     }
   },
@@ -79,7 +33,7 @@
     "end_at": "2027-01-03T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:55:58Z",
+    "fetched_at": "2026-12-31T18:01:51Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -87,6 +41,52 @@
       "is_f2p_conversion": false,
       "claim_channel": "manual",
       "image": "https://www.gamerpower.com/offers/1b/6b21cfbee416f.jpg",
+      "is_mobile": false,
+      "coupon": null
+    }
+  },
+  {
+    "id": "epic-3924",
+    "platform": "epic",
+    "title": "Mark of the Deep",
+    "url": "https://www.gamerpower.com/open/mark-of-the-deep-mobile-epic-games-giveaway",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2026-12-31T11:35:48Z",
+    "end_at": "2027-01-07T23:59:00Z",
+    "source": "gamerpower",
+    "confidence": "low",
+    "fetched_at": "2026-12-31T18:01:48Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": "$19.99",
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://www.gamerpower.com/offers/1b/6b3683c6f3c55.jpg",
+      "is_mobile": true,
+      "coupon": null
+    }
+  },
+  {
+    "id": "epic-payday-3",
+    "platform": "epic",
+    "title": "PAYDAY 3",
+    "url": "https://store.epicgames.com/zh-CN/p/payday-3",
+    "free_type": "keep",
+    "status": "active",
+    "start_at": "2026-12-31T16:00:00Z",
+    "end_at": "2027-01-07T16:00:00Z",
+    "source": "epic_api",
+    "confidence": "medium",
+    "fetched_at": "2026-12-31T18:01:43Z",
+    "extra": {
+      "app_id": null,
+      "sub_id": null,
+      "original_price": null,
+      "is_f2p_conversion": false,
+      "claim_channel": "manual",
+      "image": "https://cdn1.epicgames.com/spt-assets/9e95cc2275034ed6b2e3786f8d50110e/payday-3-xcwwt.jpg",
       "is_mobile": false,
       "coupon": null
     }
@@ -102,7 +102,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:55:58Z",
+    "fetched_at": "2026-12-31T18:01:51Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -125,7 +125,7 @@
     "end_at": "2027-01-02T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:55:55Z",
+    "fetched_at": "2026-12-31T18:01:48Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -148,7 +148,7 @@
     "end_at": "2027-01-10T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:55:55Z",
+    "fetched_at": "2026-12-31T18:01:48Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -171,7 +171,7 @@
     "end_at": "2027-01-09T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:55:58Z",
+    "fetched_at": "2026-12-31T18:01:51Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -194,7 +194,7 @@
     "end_at": "2027-01-12T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-31T02:56:07Z",
+    "fetched_at": "2026-12-31T18:01:59Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -217,7 +217,7 @@
     "end_at": "2027-01-12T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-31T02:56:07Z",
+    "fetched_at": "2026-12-31T18:01:59Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -240,7 +240,7 @@
     "end_at": "2027-01-12T14:59:00Z",
     "source": "fab_api",
     "confidence": "high",
-    "fetched_at": "2026-12-31T02:56:07Z",
+    "fetched_at": "2026-12-31T18:01:59Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -263,7 +263,7 @@
     "end_at": "2027-01-02T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:55:55Z",
+    "fetched_at": "2026-12-31T18:01:48Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -286,7 +286,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:56:00Z",
+    "fetched_at": "2026-12-31T18:01:52Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -309,7 +309,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:56:00Z",
+    "fetched_at": "2026-12-31T18:01:52Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -332,7 +332,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:56:00Z",
+    "fetched_at": "2026-12-31T18:01:52Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -355,7 +355,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:55:56Z",
+    "fetched_at": "2026-12-31T18:01:49Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -378,7 +378,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:56:00Z",
+    "fetched_at": "2026-12-31T18:01:52Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -401,7 +401,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:56:00Z",
+    "fetched_at": "2026-12-31T18:01:52Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -424,7 +424,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:55:59Z",
+    "fetched_at": "2026-12-31T18:01:51Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -447,7 +447,7 @@
     "end_at": "2027-01-05T23:59:59Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:55:57Z",
+    "fetched_at": "2026-12-31T18:01:50Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -470,7 +470,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:55:57Z",
+    "fetched_at": "2026-12-31T18:01:49Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -493,7 +493,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:56:02Z",
+    "fetched_at": "2026-12-31T18:01:54Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -516,7 +516,7 @@
     "end_at": "2027-01-05T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:55:57Z",
+    "fetched_at": "2026-12-31T18:01:50Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -539,7 +539,7 @@
     "end_at": "2027-01-01T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:55:55Z",
+    "fetched_at": "2026-12-31T18:01:48Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -562,7 +562,7 @@
     "end_at": "2027-01-05T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:55:55Z",
+    "fetched_at": "2026-12-31T18:01:49Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -585,7 +585,7 @@
     "end_at": "2027-01-01T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:55:57Z",
+    "fetched_at": "2026-12-31T18:01:50Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -608,7 +608,7 @@
     "end_at": "2027-01-01T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:55:57Z",
+    "fetched_at": "2026-12-31T18:01:50Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -631,7 +631,7 @@
     "end_at": "2026-12-31T23:59:59Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:55:58Z",
+    "fetched_at": "2026-12-31T18:01:50Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -654,7 +654,7 @@
     "end_at": "2027-01-05T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:55:58Z",
+    "fetched_at": "2026-12-31T18:01:51Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -677,7 +677,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:55:56Z",
+    "fetched_at": "2026-12-31T18:01:49Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -700,7 +700,7 @@
     "end_at": "2026-12-31T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:55:59Z",
+    "fetched_at": "2026-12-31T18:01:51Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -723,7 +723,7 @@
     "end_at": "2027-01-01T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:56:00Z",
+    "fetched_at": "2026-12-31T18:01:53Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -746,7 +746,7 @@
     "end_at": "2027-01-01T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:55:58Z",
+    "fetched_at": "2026-12-31T18:01:50Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -769,7 +769,7 @@
     "end_at": "2027-01-05T23:59:00Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:55:56Z",
+    "fetched_at": "2026-12-31T18:01:49Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -792,7 +792,7 @@
     "end_at": "2027-01-05T23:59:59Z",
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:55:58Z",
+    "fetched_at": "2026-12-31T18:01:51Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -815,7 +815,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:56:01Z",
+    "fetched_at": "2026-12-31T18:01:54Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
@@ -838,7 +838,7 @@
     "end_at": "2027-01-15T15:59:00Z",
     "source": "keylol",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:55:52Z",
+    "fetched_at": "2026-12-31T18:01:46Z",
     "extra": {
       "app_id": "4777880",
       "sub_id": null,
@@ -861,7 +861,7 @@
     "end_at": null,
     "source": "gamerpower",
     "confidence": "low",
-    "fetched_at": "2026-12-31T02:56:01Z",
+    "fetched_at": "2026-12-31T18:01:53Z",
     "extra": {
       "app_id": null,
       "sub_id": null,
